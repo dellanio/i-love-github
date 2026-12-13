@@ -1,0 +1,3222 @@
+[
+  {
+    "name": "Ecossistema Hermes",
+    "icon": "rede",
+    "color": "verde",
+    "repos": [
+      {
+        "name": "agentic-os",
+        "slug": "aporb/agentic-os",
+        "tech": "Hermes",
+        "desc": "Inspirado no repositório MIT (código/layout permitidos com atribuição) e no \"Agent OS\" do Julian Goldie (fechado e pago; sem repositório público — só a descrição das funções foi usada, sem copiar código.",
+        "source": "[[Matrix — Central do Hermes]]"
+      },
+      {
+        "name": "ai-manju-skills",
+        "slug": "zhanghao123vip/ai-manju-skills",
+        "tech": "Skill",
+        "desc": "Fontes: ; README.md, LICENSE, skills/xingji-manju/SKILL.md, skills/xuanyi-manju/SKILL.md e skills/minsu-manju/SKILL.md nessa revisão.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "ai-monitor",
+        "slug": "dellanio/ai-monitor",
+        "tech": "ESP32",
+        "desc": "O repositório público do AI Monitor é.",
+        "source": "[[AI Monitor — Robô de Mesa (StackChan)]]"
+      },
+      {
+        "name": "ai-startup-skills",
+        "slug": "huaxialucaicaizi/ai-startup-skills",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "archify",
+        "slug": "tt-a1i/archify",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "awesome-hermes-agent",
+        "slug": "0xNyk/awesome-hermes-agent",
+        "tech": "Skill",
+        "desc": "Lista curada da comunidade (★5,8 mil) com skills, plugins, provedores de memória, interfaces e guias do Hermes Agent, marcados como production/beta/experimental.",
+        "source": "[[Repo — awesome-hermes-agent Lista Curada do Ecossistema Hermes]]"
+      },
+      {
+        "name": "Awesome-REA",
+        "slug": "reacher-z/Awesome-REA",
+        "tech": "MCP",
+        "desc": "Veredito: monitorar como referência sob demanda; não instalar skill/MCP nem importar o catálogo para os agentes. Primeira ocorrência deste owner/repo nas buscas do SB/índice.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "awesome-reverse-engineered",
+        "slug": "alexgaoth/awesome-reverse-engineered",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "bama",
+        "slug": "daveebbelaar/bama",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "blender-procedural-animation-skill",
+        "slug": "remi-kailli/blender-procedural-animation-skill",
+        "tech": "Blender",
+        "desc": "O repositório remi-kailli/blender-procedural-animation-skill reúne nove skills de animação procedural no Blender escritas para Hermes.",
+        "source": "[[Repo — Skills de Animação Procedural no Blender para Hermes]]"
+      },
+      {
+        "name": "browser-use",
+        "slug": "browser-use/browser-use",
+        "tech": "Ecossistema Hermes",
+        "desc": "Fontes: ; ; ; ; . API e uv tool list consultados nesta rodada.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "Claude-Guardian",
+        "slug": "DUNHKpcc/Claude-Guardian",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "cleanyourtv",
+        "slug": "Gathin23/cleanyourtv",
+        "tech": "Ecossistema Hermes",
+        "desc": "Limites/riscos: desligar dependência errada pode afetar Wi-Fi, casting, botões ou Home.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "codebase-memory-mcp",
+        "slug": "DeusData/codebase-memory-mcp",
+        "tech": "MCP",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "dellanio",
+        "slug": "planoplus/dellanio",
+        "tech": "Skill",
+        "desc": "AWS Gestor Dellanio (Skill Hermes).",
+        "source": "[[AWS Gestor Dellanio (Skill Hermes)]]"
+      },
+      {
+        "name": "earshot",
+        "slug": "Leonxlnx/earshot",
+        "tech": "Ecossistema Hermes",
+        "desc": "Fontes: ; pyproject.toml, LICENSE, CHANGELOG.md e earshot/forge/sfx.py locais nesse SHA; ; .",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "echo-dot-assist",
+        "slug": "Gamer92000/echo-dot-assist",
+        "tech": "Skill",
+        "desc": "Mantém contexto com identificador de sessão e permite respostas em streaming. O projeto inclui integração do Home Assistant, skill de preparação e modelo de ativação “Hey Hermes”.",
+        "source": "[[Repo — Repo — Hermes Voice com Home Assistant e Echo Dot]]"
+      },
+      {
+        "name": "fast-jev-compaction",
+        "slug": "tamaratran/fast-jev-compaction",
+        "tech": "Hermes",
+        "desc": "Projeto listado em AI Factory Dellanio.",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "firecrawl",
+        "slug": "firecrawl/firecrawl",
+        "tech": "Rust",
+        "desc": "Local é um binário Rust sob AGPL-3.0 que executa scrape, crawl, map, batch e parse de PDF/Office localmente, sem Docker, Redis ou Postgres.",
+        "source": "[[Repo — Firecrawl Local Binário Rust Conectado ao web_extract do Hermes]]"
+      },
+      {
+        "name": "florilegium",
+        "slug": "kevinraymond/florilegium",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "fonts",
+        "slug": "google/fonts",
+        "tech": "Hermes",
+        "desc": "Projeto listado em AI Factory Dellanio.",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "free-my-tv",
+        "slug": "simbasjungles/free-my-tv",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "gemini-cli",
+        "slug": "google-gemini/gemini-cli",
+        "tech": "Ecossistema Hermes",
+        "desc": "Veredito: instalar como ferramenta opcional de host (feito); sem rollout. Não confundir com google-gemini/gemini-cli (agente de terminal, avaliado abaixo).",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "graphify",
+        "slug": "Graphify-Labs/graphify",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "heartbeat2",
+        "slug": "electricsheephq/heartbeat2",
+        "tech": "Plugin",
+        "desc": "Retornos na mesma conversa/modelo, com ferramenta pulse e watchers de arquivos, processos, URLs e comandos de leitura.",
+        "source": "[[Plugins do Hermes — Memória, Voz, Disco, Office e HeartBeat]]"
+      },
+      {
+        "name": "hermes-antigravity-oauth",
+        "slug": "neerazz/hermes-antigravity-oauth",
+        "tech": "Plugin",
+        "desc": "CLI apontado pela documentação.",
+        "source": "[[Artigo — Artigo — Hermes com Assinaturas GPT e Gemini via Antigravity OAuth]]"
+      },
+      {
+        "name": "hermes-browser-extension",
+        "slug": "abundantbeing/hermes-browser-extension",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-cua-spaces",
+        "slug": "trycua/hermes-cua-spaces",
+        "tech": "Hermes",
+        "desc": "Documentação oficial Hermes.",
+        "source": "[[Repo — Cua Spaces para Hermes]]"
+      },
+      {
+        "name": "hermes-dellanio",
+        "slug": "dellanio/hermes-dellanio",
+        "tech": "Hermes",
+        "desc": "Complementa o backup GitHub (dellanio/hermes-dellanio, crons hermes-backup 23:30 + vigia diário 22:00: configuração versionada e segredos cifrados, sem sessões/state.db).",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-fabrica",
+        "slug": "dellanio/hermes-fabrica",
+        "tech": "Hermes",
+        "desc": "Publicação confirmada por git ls-remote: main e1952dbfce4376f1e55bdaa0d50e847395692c39 em dellanio/hermes-fabrica.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-fabrica-3",
+        "slug": "dellanio/hermes-fabrica-3",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-footprint",
+        "slug": "BkashJEE/hermes-footprint",
+        "tech": "Plugin",
+        "desc": "Mapa de uso do disco do Hermes, caches e worktrees; apresenta mudanças Git, commits sem cópia remota e stashes.",
+        "source": "[[Plugins do Hermes — Memória, Voz, Disco, Office e HeartBeat]]"
+      },
+      {
+        "name": "hermes-gadget-sdk",
+        "slug": "Adolanium/hermes-gadget-sdk",
+        "tech": "ESP32",
+        "desc": "Depende do Hermes Gadget SDK (MIT, 406 ★, criado em 03/10/2026, ativo hoje), projeto da comunidade, não oficial da Nous.",
+        "source": "[[Assistente de Voz da Sala (ESP32)]]"
+      },
+      {
+        "name": "hermes-headroom-proxy",
+        "slug": "dellanio/hermes-headroom-proxy",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-jarvis",
+        "slug": "praharshbhatt/hermes-jarvis",
+        "tech": "Plugin",
+        "desc": "Interface de voz para Home Assistant Voice Preview Edition; o backend roda em computador/NAS, sem exigir Home Assistant.",
+        "source": "[[Plugins do Hermes — Memória, Voz, Disco, Office e HeartBeat]]"
+      },
+      {
+        "name": "hermes-kanban-empowered",
+        "slug": "dellanio/hermes-kanban-empowered",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-memory-pane",
+        "slug": "Adolanium/hermes-memory-pane",
+        "tech": "Plugin",
+        "desc": "Painel no Hermes Desktop com alterações de memória por conversa, edição, exclusão e desfazer.",
+        "source": "[[Plugins do Hermes — Memória, Voz, Disco, Office e HeartBeat]]"
+      },
+      {
+        "name": "hermes-mobile-app",
+        "slug": "omarqaterge/hermes-mobile-app",
+        "tech": "Android",
+        "desc": "Projeto listado em Hermes Mobile App Agente no Android.",
+        "source": "[[Repo — Hermes Mobile App Agente no Android]]"
+      },
+      {
+        "name": "hermes-office",
+        "slug": "DECRUX9812/hermes-office",
+        "tech": "Plugin",
+        "desc": "Identificador do plugin: office-desk (não confundir com outro plugin chamado hermes-office).",
+        "source": "[[Plugins do Hermes — Memória, Voz, Disco, Office e HeartBeat]]"
+      },
+      {
+        "name": "hermes-official-plugins",
+        "slug": "NousResearch/hermes-official-plugins",
+        "tech": "Plugin",
+        "desc": "Requer Hermes Agent 0.21.5 ou posterior e instala chatxdk fixado em 0.4.1, mais httpx.",
+        "source": "[[Repo — advanced-delegation (plugin oficial do Hermes para delegar por modelo ou perfil)]]"
+      },
+      {
+        "name": "hermes-plugin-post-cortex",
+        "slug": "julymetodiev/hermes-plugin-post-cortex",
+        "tech": "Python",
+        "desc": "Plugin: julymetodiev/hermes-plugin-post-cortex (MIT, Python, 0 estrelas, criado em 18/10/2026). Exige Hermes 0.22.2 ou mais novo e daemon 0.4.0+ (cartões, autoria e captura pedem 0.5.0).",
+        "source": "[[Plugin Hermes — post-cortex memória com daemon próprio]]"
+      },
+      {
+        "name": "hermes-plugin-qdrant-memory",
+        "slug": "cnkang/hermes-plugin-qdrant-memory",
+        "tech": "Plugin",
+        "desc": "No catálogo oficial de plugins (community): hermes plugins install qdrant-memory → repo (MIT).",
+        "source": "[[Artigo — Qdrant Memory Plugin para Hermes]]"
+      },
+      {
+        "name": "hermes-skills",
+        "slug": "dellanio/hermes-skills",
+        "tech": "Skill",
+        "desc": "Tarde: Hermes na OCI (usuário hermes, hermes-gateway.service de sistema, bot @dellanioopenclawbot \"Lagosta Bronzeada\", Claude por CLAUDECODEOAUTHTOKEN, segredos no Bitwarden Secrets Manager projeto.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-superfactory",
+        "slug": "dellanio/hermes-superfactory",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermes-voice",
+        "slug": "majorminorlabs/hermes-voice",
+        "tech": "Hermes",
+        "desc": "README consultado na revisão 17b1ba3f83834179a0a7ae81c6c3069ea9f2d6f1.",
+        "source": "[[Repo — Repo — Hermes Voice com Home Assistant e Echo Dot]]"
+      },
+      {
+        "name": "hermes-watch",
+        "slug": "bruceleroyjr/hermes-watch",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Hermes Watch e Possível Adaptação para Galaxy Watch.",
+        "source": "[[Repo — Hermes Watch e Possível Adaptação para Galaxy Watch]]"
+      },
+      {
+        "name": "Hermes3D",
+        "slug": "dellanio/Hermes3D",
+        "tech": "Hermes",
+        "desc": "Git: fork dellanio/Hermes3D, remote fork, branch feat/kanban-worker-activity (checkout local fica nela). PR.",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "Hermes3D",
+        "slug": "iamlukethedev/Hermes3D",
+        "tech": "Hermes",
+        "desc": "Git: fork dellanio/Hermes3D, remote fork, branch feat/kanban-worker-activity (checkout local fica nela). PR.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "hermex",
+        "slug": "uzairansaruzi/hermex",
+        "tech": "Swift",
+        "desc": "Aplicativo nativo iOS (SwiftUI) para controle remoto de instâncias do Hermes.",
+        "source": "[[Repo — Hermex Cliente iPhone para Hermes]]"
+      },
+      {
+        "name": "humanizer",
+        "slug": "blader/humanizer",
+        "tech": "Skill",
+        "desc": "Fontes: ; ; arquivos locais creative/humanizer/SKILL.md (operador/diretor), profiles/diretor/fabrica-profile.json, profiles/diretor/SOUL.md e skills/fabrica/fabrica-entrega/SKILL.md.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "inventario-oci",
+        "slug": "dellanio/inventario-oci",
+        "tech": "Hermes",
+        "desc": "Inventário canônico da OCI: repo dellanio/inventario-oci. A ponte DOT ↔ Hermes continua documentada em Ponte DOT Hermes e OpenClaw (nome histórico).",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "kanzo",
+        "slug": "emanuele-em/kanzo",
+        "tech": "Skill",
+        "desc": "Fontes: ; ; ; ; skills/fabrica/fabrica-verificacao/SKILL.md da fábrica.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "mcd-saver-strategist",
+        "slug": "hujjun/mcd-saver-strategist",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "openclaw",
+        "slug": "openclaw/openclaw",
+        "tech": "Ecossistema Hermes",
+        "desc": "Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "openfilm",
+        "slug": "openfilm/openfilm",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "openjutsu",
+        "slug": "D3voz/openjutsu",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "OpenMontage",
+        "slug": "calesthio/OpenMontage",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "phone-harness",
+        "slug": "ShawnPana/phone-harness",
+        "tech": "Android",
+        "desc": "Integração com o Hermes: hermes plugins install ShawnPana/phone-harness/integrations/hermes adiciona a ferramenta phoneexec e uma skill.",
+        "source": "[[Repo — Phone Harness Agente de IA Controlando o Celular]]"
+      },
+      {
+        "name": "physical-hermes",
+        "slug": "RegeneratusLabs/physical-hermes",
+        "tech": "ESP32",
+        "desc": "O repositório favorito de Dellanio para integração com Hermes é o \"RegeneratusLabs/physical-hermes\", que fornece um guia dedicado à integração com ESP32.",
+        "source": "[[Assistente de Voz da Sala (ESP32)]]"
+      },
+      {
+        "name": "post-cortex",
+        "slug": "julymetodiev/post-cortex",
+        "tech": "Rust",
+        "desc": "Provedor de memória do Hermes que liga o agente ao post-cortex, um daemon em Rust (MIT, RocksDB ou SurrealDB, embeddings locais) que guarda registros tipados (decisões, problemas resolvidos, mudanças de.",
+        "source": "[[Plugin Hermes — post-cortex memória com daemon próprio]]"
+      },
+      {
+        "name": "printfilm",
+        "slug": "yi1108/printfilm",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "rakazo",
+        "slug": "elie222/rakazo",
+        "tech": "Hermes",
+        "desc": "Plataforma open source (Apache-2.0) e self-hosted de agentes pessoais, apresentada como alternativa ao Grok Bot, Meta Muse, OpenAI Dots, OpenClaw, Hermes Agent e Claude Duet.",
+        "source": "[[Repo — Rakazo — Alternativa Open Source ao Grok Bot e Limites da Integração com o Hermes]]"
+      },
+      {
+        "name": "revenue-centric-design",
+        "slug": "heliocosta-dev/revenue-centric-design",
+        "tech": "Ecossistema Hermes",
+        "desc": "Fontes fixadas (prefixo de cada arquivo.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "sapper-v2",
+        "slug": "N1nEmAn/sapper-v2",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "scrcpy",
+        "slug": "Genymobile/scrcpy",
+        "tech": "Hermes",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "solid-glass",
+        "slug": "deeplethe/solid-glass",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "stack-diagram",
+        "slug": "caru-ini/stack-diagram",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "stickman-video-director",
+        "slug": "kaomei/stickman-video-director",
+        "tech": "Ecossistema Hermes",
+        "desc": "Fontes fixas: ; runtime e checker nos caminhos acima. Metadados/releases/issues consultados pela API GitHub nesta rodada.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "teardown",
+        "slug": "elvarofficial/teardown",
+        "tech": "Hermes",
+        "desc": "Projeto listado em AI Factory Dellanio.",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "Toonflow-app",
+        "slug": "HBAI-Ltd/Toonflow-app",
+        "tech": "Ecossistema Hermes",
+        "desc": "Fontes: ; ; caminhos concretos citados acima nessa revisão.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "twring",
+        "slug": "saasagelabs/twring",
+        "tech": "Hermes",
+        "desc": "Twring adiciona chamadas em tempo real a agentes já executados pelo usuário, incluindo Hermes, Claude Code, Codex e Gemini CLI.",
+        "source": "[[Repo — Twring para Chamadas de Voz com Agentes]]"
+      },
+      {
+        "name": "uncensored-nsfw-ai-video-api",
+        "slug": "wideeyededi/uncensored-nsfw-ai-video-api",
+        "tech": "Skill",
+        "desc": "Projeto listado em Fábrica Hermes — Repos e Skills Avaliados.",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
+        "name": "unslop-ui",
+        "slug": "felipebasurto/unslop-ui",
+        "tech": "Python",
+        "desc": "Cópias conferidas; hermes skills list mostra habilitada; loader Python usa regras embutidas sem pstack. Uso explícito: /unslop-ui no Hermes e Claude Code; $unslop-ui no Codex.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      }
+    ]
+  },
+  {
+    "name": "Design e interfaces",
+    "icon": "pena",
+    "color": "ocre",
+    "repos": [
+      {
+        "name": "Claude-Fable-5.2-HTML-Files",
+        "slug": "miaai-lab/Claude-Fable-5.2-HTML-Files",
+        "tech": "Design e interfaces",
+        "desc": "Outros experimentos do mesmo autor (mesmo formato com GLM, GPT, MiniMax, Hy4 etc.): mia-ai.net/lab.",
+        "source": "[[Repo — Claude Fable 5.2 — Galeria de 76 Exemplos HTML]]"
+      },
+      {
+        "name": "claude-quickstarts",
+        "slug": "anthropics/claude-quickstarts",
+        "tech": "Design e interfaces",
+        "desc": "Exemplo de knowledge wiki citado pelo artigo.",
+        "source": "[[Artigo — Anthropic Componentes da Memória de Agentes e Dreaming]]"
+      },
+      {
+        "name": "craft-anything",
+        "slug": "storytold/craft-anything",
+        "tech": "Design e interfaces",
+        "desc": "Pedido de Dell: registrar storytold/craft-anything como o repositório de clonar sites. Nota existente atualizada, sem duplicar a captura.",
+        "source": "[[Post — Post X — Craft Anything Reprodução de Interfaces a Partir de URLs]]"
+      },
+      {
+        "name": "modern-web-guidance",
+        "slug": "GoogleChrome/modern-web-guidance",
+        "tech": "Design e interfaces",
+        "desc": "Documentação oficial.",
+        "source": "[[Repo — Modern Web Guidance para a Fábrica]]"
+      },
+      {
+        "name": "modern-web-guidance-src",
+        "slug": "GoogleChrome/modern-web-guidance-src",
+        "tech": "Design e interfaces",
+        "desc": "Projeto listado em Modern Web Guidance para a Fábrica.",
+        "source": "[[Repo — Modern Web Guidance para a Fábrica]]"
+      },
+      {
+        "name": "obscura",
+        "slug": "h4ckf0r0day/obscura",
+        "tech": "Rust",
+        "desc": "Descreve um motor de navegação em Rust/V8 sem Chromium, com interfaces CLI, CDP e MCP, conforme a documentação do projeto.",
+        "source": "[[Repo — Obscura — Navegador para Agentes e Isolamento de Sessões]]"
+      },
+      {
+        "name": "openui",
+        "slug": "wandb/openui",
+        "tech": "Design e interfaces",
+        "desc": "Geração de Interfaces com IA.",
+        "source": "[[Artigo — Post X — OpenUI Geração de Interfaces com IA]]"
+      },
+      {
+        "name": "paperclip",
+        "slug": "paperclipai/paperclip",
+        "tech": "TypeScript",
+        "desc": "Um \"escritório\" para empresas de IA: painel (servidor Node.js/TypeScript com interface web) onde você monta um organograma de agentes, define uma meta de negócio e acompanha tarefas, custos e aprovações.",
+        "source": "[[Repo — Paperclip Escritório para Empresas de Agentes de IA]]"
+      },
+      {
+        "name": "public-apis",
+        "slug": "public-apis/public-apis",
+        "tech": "Go",
+        "desc": "Projeto listado em Public APIs Catálogo Público de APIs.",
+        "source": "[[Repo — Public APIs Catálogo Público de APIs]]"
+      },
+      {
+        "name": "reui",
+        "slug": "keenthemes/reui",
+        "tech": "React",
+        "desc": "Componentes shadcn e MCP para Agentes.",
+        "source": "[[Repo — ReUI Componentes shadcn e MCP para Agentes]]"
+      },
+      {
+        "name": "second-brain-os",
+        "slug": "undefined-ui/second-brain-os",
+        "tech": "Design e interfaces",
+        "desc": "Avaliação do repositório e discussão nesta conversa do Telegram em 2026-10-22. Avaliação por documentação e código, sem instalação ou execução do projeto.",
+        "source": "[[Melhorias Futuras da Arquitetura do Second Brain]]"
+      },
+      {
+        "name": "Spec-Driven-Development",
+        "slug": "FredAntB/Spec-Driven-Development",
+        "tech": "Skill",
+        "desc": "Projeto listado em Spec Driven Development Requirements Design e Tasks.",
+        "source": "[[Repo — Spec Driven Development Requirements Design e Tasks]]"
+      },
+      {
+        "name": "talkinloop",
+        "slug": "codeinloop/talkinloop",
+        "tech": "Docker",
+        "desc": "Projeto listado em Talk in Loop para Apresentações Interativas.",
+        "source": "[[Repo — Talk in Loop para Apresentações Interativas]]"
+      },
+      {
+        "name": "templates-web",
+        "slug": "dellanio/templates-web",
+        "tech": "Go",
+        "desc": "O catálogo gratuito oferece prévias ao vivo e um arquivo DESIGN.md por template para orientar agentes de código a reproduzir o sistema visual.",
+        "source": "[[Templates Dellanio]]"
+      },
+      {
+        "name": "timon",
+        "slug": "ai-timon/timon",
+        "tech": "iOS",
+        "desc": "Timon é uma aplicação própria para coordenar agentes de código externos, não um fork do Hermes nem apenas uma interface sobre ele. Possui daemon, banco, interface e sistema de plugins próprios.",
+        "source": "[[Repo — Timon como Workstation e Orquestrador de Agentes]]"
+      },
+      {
+        "name": "twenty",
+        "slug": "twentyhq/twenty",
+        "tech": "TypeScript",
+        "desc": "Self-hosting. A stack inclui TypeScript, React, NestJS, PostgreSQL e Redis. O Compose oficial separa servidor, worker, banco e Redis, com armazenamento persistente.",
+        "source": "[[Repo — Twenty CRM Aberto e Plataforma de Dados]]"
+      },
+      {
+        "name": "Unlimited-OCR",
+        "slug": "baidu/Unlimited-OCR",
+        "tech": "OCR",
+        "desc": "Repo: — licença MIT, ~27,6k★, ativo (push 12/10/2026).",
+        "source": "[[Repo — Catálogo OCR — Baidu Unlimited-OCR]]"
+      },
+      {
+        "name": "uzu",
+        "slug": "trymirai/uzu",
+        "tech": "Rust",
+        "desc": "Motor de inferência da Mirai Labs, escrito em Rust, com kernels Metal e interfaces Swift, Python e TypeScript. Licença MIT.",
+        "source": "[[Repo — uzu — Inferência Local com Decodificação Especulativa em Apple Silicon]]"
+      }
+    ]
+  },
+  {
+    "name": "Vídeo, áudio e motion",
+    "icon": "onda",
+    "color": "coral",
+    "repos": [
+      {
+        "name": "ACE-Step",
+        "slug": "ace-step/ACE-Step",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Música com letra a partir de prompt; serve para trilhas de vídeo.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "ai-restaurant-cctv-monitoring",
+        "slug": "anuj1611/ai-restaurant-cctv-monitoring",
+        "tech": "iOS",
+        "desc": "A técnica é comum. Repositórios abertos que fazem o mesmo: sanaulislamzihad/Restaurant-Table-Occupancy-Detection (YOLO26s, ByteTrack, RTSP simulado com MediaMTX+ffmpeg, máquina de estados por mesa com.",
+        "source": "[[Artigo — Artigo — Monitoramento de Mesas de Restaurante via CFTV e YOLO]]"
+      },
+      {
+        "name": "anidoodle",
+        "slug": "alexgreensh/anidoodle",
+        "tech": "iOS",
+        "desc": "Arte e animação escritas como código (ilustrações, loops, arte web interativa, vídeos de lançamento e filmes com trilha), com render idêntico a cada execução.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "audiocraft",
+        "slug": "facebookresearch/audiocraft",
+        "tech": "OCR",
+        "desc": "Código MIT, pesos CC-BY-NC. Música e efeitos por texto; serve para trilhas de vídeo.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "awesome-opus5-5-videos",
+        "slug": "yihui-dev/awesome-opus5-5-videos",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "O Second Brain de Dellanio reúne uma seleção de prompts de vídeo do repositório yihui-dev/awesome-opus5-5-videos em uma nota datada de 2026-10-17.",
+        "source": "[[Banco de Prompts de Vídeo]]"
+      },
+      {
+        "name": "bird-ai",
+        "slug": "messagebird/bird-ai",
+        "tech": "MCP",
+        "desc": "Conhecimento relacionado: busca por bird.com e messagebird/bird-ai não encontrou nota equivalente; nenhuma outra nota consultada para estabelecer relações.",
+        "source": "[[Artigo — Bird Como Alternativa ao Twilio para Voz e Mensagens]]"
+      },
+      {
+        "name": "BOLADAO",
+        "slug": "aekasota/BOLADAO",
+        "tech": "Áudio/Vídeo",
+        "desc": "Projeto listado em BOLADÃO Downloader de Vídeo e Áudio para Windows.",
+        "source": "[[Repo — BOLADÃO Downloader de Vídeo e Áudio para Windows]]"
+      },
+      {
+        "name": "BotBod",
+        "slug": "kellyvv/BotBod",
+        "tech": "ESP32",
+        "desc": "BotBod é um \"corpo\" de mesa open-source para um agente de IA pessoal: tela redonda ou quadrada com um personagem animado, voz, toque e um botão físico para aprovar ações sensíveis.",
+        "source": "[[2026-12-10-repo-botbod]]"
+      },
+      {
+        "name": "chatterbox",
+        "slug": "resemble-ai/chatterbox",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "O único útil agora. O Multilingual V3 (0,5B) fala português e tem finetune dedicado ResembleAI/Chatterbox-Multilingual-pt-br. Clona voz a partir de um áudio curto e roda local e grátis.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "check-if-email-exists",
+        "slug": "reacherhq/check-if-email-exists",
+        "tech": "Rust",
+        "desc": "Criação: 25/04/2017; o vídeo apresenta como novidade, mas o projeto já existe há anos.",
+        "source": "[[Repo — Repo — Reacher Verificador de Alcançabilidade de E-mail em Rust]]"
+      },
+      {
+        "name": "cinetic",
+        "slug": "Leonxlnx/cinetic",
+        "tech": "iOS",
+        "desc": "Filmes de lançamento e motion design por código, dirigidos pelo agente. O link original tinha erro de digitação; o correto é Leonxlnx, com L minúsculo.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "Coopanion",
+        "slug": "Pal-AI-Lab/Coopanion",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Aplicativo de desktop com mascote que conversa por voz ou texto, mantém memória local em Markdown e cria lembretes.",
+        "source": "[[Repo — Coopanion — Mascote de Desktop com IA]]"
+      },
+      {
+        "name": "decisions-ai-demos",
+        "slug": "glaucia86/decisions-ai-demos",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Autora: Glaucia Lemos. Licença MIT. Consulta à API do GitHub: 0 estrelas, criado em 01/11/2026, último push em 01/11/2026, não arquivado.",
+        "source": "[[Repo — Repo — Decisions AI Demos — Chamados de TI por Voz]]"
+      },
+      {
+        "name": "editor-video-ia",
+        "slug": "nomicsadmin/editor-video-ia",
+        "tech": "Áudio/Vídeo",
+        "desc": "Projeto listado em Editor de Vídeo IA Nomics.",
+        "source": "[[Repo — Editor de Vídeo IA Nomics]]"
+      },
+      {
+        "name": "F5-TTS",
+        "slug": "SWivid/F5-TTS",
+        "tech": "iOS",
+        "desc": "Código MIT, mas os pesos oficiais são CC-BY-NC. Há finetunes comunitários em pt-BR. Reserva.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "fish-speech",
+        "slug": "fishaudio/fish-speech",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Fish Speech (★33 mil, Fish Audio Research License): multilíngue, com clonagem e boa qualidade. A licença restringe uso comercial e o modelo é pesado para 6 GB. Reserva.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "hex",
+        "slug": "anomalyco/hex",
+        "tech": "Android",
+        "desc": "App de ditado que roda local em Mac, Windows e Linux, com versões para iOS e Android (prévia).",
+        "source": "[[Repo — Hex — Ditado por Voz Local]]"
+      },
+      {
+        "name": "huashu-motion",
+        "slug": "alchaincyf/huashu-motion",
+        "tech": "Hermes",
+        "desc": "Repo tag v0.3.1, HEAD e git ls-remote origin refs/tags/v0.3.1: 52467f99c602b76ba86d511d37acdfe93fa1e16e.",
+        "source": "[[ai-factory-huashu-motion-README]]"
+      },
+      {
+        "name": "HybridAgent",
+        "slug": "togethercomputer/HybridAgent",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Paper: arXiv 2610.18861 (13/10/2026), Stanford, Together AI, UIUC e Meta; líder Jiaru Zou. Repo togethercomputer/HybridAgent.",
+        "source": "[[Vídeo — NCM The LLM Killer (Code Bear)]]"
+      },
+      {
+        "name": "interior",
+        "slug": "ddoemonn/interior",
+        "tech": "React",
+        "desc": "Interior.dev — · componentes React (registro shadcn) com micro-interações: botão copiar/publicar com estados, \"segure para confirmar\", rótulo flutuante, validação inline, força de senha, skeleton swap.",
+        "source": "[[Vídeo — Vídeo — 4 Open Source Tools That Feel Illegal To Be Free (OrcDev)]]"
+      },
+      {
+        "name": "librosa",
+        "slug": "librosa/librosa",
+        "tech": "Python",
+        "desc": "Python. Análise de áudio e música (batidas, ritmo, espectro); serve para sincronizar animação com a trilha.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "LongCat-Video",
+        "slug": "meituan-longcat/LongCat-Video",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Repo meituan-longcat/LongCat-Video: ~9,2 mil estrelas, criado em 2025-10-25, último push 2026-05-27, MIT, 83 issues abertas.",
+        "source": "[[Artigo — Post — LongCat Video Avatar 1.5 Criação de Avatares Falantes com Foto e Áudio]]"
+      },
+      {
+        "name": "LTX-Desktop",
+        "slug": "Lightricks/LTX-Desktop",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Projeto listado em LTX Desktop e Geração de Vídeo Local.",
+        "source": "[[Repo — LTX Desktop e Geração de Vídeo Local]]"
+      },
+      {
+        "name": "lumreels",
+        "slug": "lumtekvn/lumreels",
+        "tech": "MCP",
+        "desc": "Transforma um texto num vídeo vertical 1080×1920 em um de mais de 100 estilos. Cada estilo é um arquivo de texto (paleta, fontes, layout e ritmo, cena a cena), não um vídeo nem um modelo.",
+        "source": "[[2026-12-10-repo-lumreels-texto-em-video-vertical-por-estilos]]"
+      },
+      {
+        "name": "mg-styles-15",
+        "slug": "Vincentwei1021/mg-styles-15",
+        "tech": "iOS",
+        "desc": "15 estilos de motion design, cada um gerado por código a partir de um prompt; filmes, prompts e fonte abertos. Referência de estilo.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "MiniCPM-V",
+        "slug": "OpenBMB/MiniCPM-V",
+        "tech": "OCR",
+        "desc": "Roda em Ollama (openbmb/minicpm-v4.7), llama.cpp, vLLM e SGLang. Versões FP8, int4, AWQ, GPTQ e GGUF, mais cabeças DSpark de decodificação especulativa. Há demo no Hugging Face (openbmb/MiniCPM-V-4.7-Demo).",
+        "source": "[[Artigo — Vídeo — MiniCPM-V 4.7 Modelo de Visão Local em Hardware Leve]]"
+      },
+      {
+        "name": "mortiflix-oss",
+        "slug": "gtkottman/mortiflix-oss",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Projeto listado em Mortiflix estúdio de motion design local.",
+        "source": "[[Repo — Mortiflix estúdio de motion design local]]"
+      },
+      {
+        "name": "Motion2MixamoRig",
+        "slug": "MaxLiu22/Motion2MixamoRig",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Pega o movimento de uma pessoa em vídeo (ou a pose de uma foto) e aplica a um personagem com o rig do Mixamo.",
+        "source": "[[Repo — Motion2MixamoRig (movimento de vídeo para personagem Mixamo)]]"
+      },
+      {
+        "name": "motionmaxxing",
+        "slug": "Tejashmakwana/motionmaxxing",
+        "tech": "iOS",
+        "desc": "Projeto listado em Biblioteca de Repositórios para Vídeo e Motion Design.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "NullMotion",
+        "slug": "blixvip/NullMotion",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Os prompts do NullMotion foram reescritos em português: o repositório ( data/template-catalog.json) não tem licença.",
+        "source": "[[Banco de Prompts de Vídeo]]"
+      },
+      {
+        "name": "oasis",
+        "slug": "camel-ai/oasis",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Vídeo demo Bilibili 1.",
+        "source": "[[Repo — MiroFish Motor de Inteligência de Enxame para Prever Qualquer Coisa via Agentes Simulando Sociedade]]"
+      },
+      {
+        "name": "OpenVoice",
+        "slug": "myshell-ai/OpenVoice",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "OpenVoice é um modelo de clonagem de voz instantânea e cross-lingual desenvolvido por pesquisadores do MIT e Tsinghua.",
+        "source": "[[Repo — OpenVoice Clonagem de Voz Instantânea Open Source]]"
+      },
+      {
+        "name": "painel",
+        "slug": "matheusmongarde/painel",
+        "tech": "React",
+        "desc": "Painel web no computador e app Android (Expo/React Native) para TV Box ou TV Android mostrarem telas com playlists de imagens e vídeos.",
+        "source": "[[Repo — Painel Digital — TV de Recepção e Fila de Senha]]"
+      },
+      {
+        "name": "personaplex",
+        "slug": "NVIDIA/personaplex",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "O que é: modelo de conversa por voz full-duplex: ouve e fala ao mesmo tempo, aceita interrupção e dá respostas curtas de acompanhamento (\"uhum\"). Vai direto de fala para fala, sem texto no meio.",
+        "source": "[[Repo — PersonaPlex Conversa por Voz Full-Duplex da NVIDIA]]"
+      },
+      {
+        "name": "PixelRAG",
+        "slug": "StarTrail-org/PixelRAG",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Reel do Instagram (@marcinteodoru, \"comente AI\") diz que o PixelRAG \"mata o web scraping\". A transcrição do vídeo foi feita com Whisper e a análise confere o repo e o README.",
+        "source": "[[Repo — PixelRAG Screenshots no Lugar de Scraping]]"
+      },
+      {
+        "name": "ponytail",
+        "slug": "DietrichGebert/ponytail",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "· regras \"menor mudança completa\". Já adotado (3 regras no fabrica-build, 15/10). Comando ponytail audit varreria o repo atrás de excesso — opcional.",
+        "source": "[[Vídeo — Vídeo — 4 Open Source Tools That Feel Illegal To Be Free (OrcDev)]]"
+      },
+      {
+        "name": "reelmimic",
+        "slug": "edenfunf/reelmimic",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "O repositório 'reelmimic' ( foi aprovado para uso na fábrica para identificar cortes de vídeo, BPM e drops.",
+        "source": "[[Pipeline de Produção de Vídeo com IA]]"
+      },
+      {
+        "name": "Restaurant-Table-Occupancy-Detection",
+        "slug": "sanaulislamzihad/Restaurant-Table-Occupancy-Detection",
+        "tech": "iOS",
+        "desc": "A técnica é comum. Repositórios abertos que fazem o mesmo: sanaulislamzihad/Restaurant-Table-Occupancy-Detection (YOLO26s, ByteTrack, RTSP simulado com MediaMTX+ffmpeg, máquina de estados por mesa com.",
+        "source": "[[Artigo — Artigo — Monitoramento de Mesas de Restaurante via CFTV e YOLO]]"
+      },
+      {
+        "name": "Retrieval-based-Voice-Conversion-WebUI",
+        "slug": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "RVC (★38,7 mil, MIT): converte voz gravada ou canto. Não gera fala em tempo real.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "social-sdk",
+        "slug": "opencoredev/social-sdk",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Social SDK — · social.posts.publish(conteúdo, destino) para X, LinkedIn, Instagram, Threads, TikTok, YouTube, Bluesky, Facebook; checklist de integração para o agente. Autor posta no X e replica no resto.",
+        "source": "[[Vídeo — Vídeo — 4 Open Source Tools That Feel Illegal To Be Free (OrcDev)]]"
+      },
+      {
+        "name": "solanomusic",
+        "slug": "dellanio/solanomusic",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "stable-audio-tools",
+        "slug": "Stability-AI/stable-audio-tools",
+        "tech": "Go",
+        "desc": "Stable Audio Open (★3,9 mil): código MIT, pesos com licença da Stability. Efeitos e ambientes; talvez sons de interface.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "tortoise-tts",
+        "slug": "neonbjb/tortoise-tts",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Tortoise TTS (★14,9 mil, Apache-2.0): lento demais para conversa, só inglês, parado desde 2024.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "VoiceStudio",
+        "slug": "debpalash/VoiceStudio",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Debpalash/VoiceStudio — ~67,7k★, AGPL-3.0, criado em abr/2026, ativo (push em 15/10/2026).",
+        "source": "[[Repo — VoiceStudio Alternativa Local ao ElevenLabs]]"
+      },
+      {
+        "name": "voicestudio",
+        "slug": "voicestudio/voicestudio",
+        "tech": "MCP",
+        "desc": "Clone ElevenLabs com MCP Server Local.",
+        "source": "[[Repo — VoiceStudio Clone ElevenLabs com MCP Server Local]]"
+      },
+      {
+        "name": "WA-AKG",
+        "slug": "mrifqidaffaaditya/WA-AKG",
+        "tech": "iOS",
+        "desc": "Reel de 35 s, legenda \"Comenta WAKG\", ~2.430 comentários. Transcrito na OCI (faster-whisper).",
+        "source": "[[Post — WA-AKG WhatsApp Não Oficial com Baileys]]"
+      },
+      {
+        "name": "whisper",
+        "slug": "openai/whisper",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Já usado no Canal de Voz, via faster-whisper.",
+        "source": "[[Post X — 10 Repositórios de Áudio com IA (voz, música, transcrição)]]"
+      },
+      {
+        "name": "whisper.cpp",
+        "slug": "ggml-org/whisper.cpp",
+        "tech": "Vídeo, áudio e motion",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "whisperX",
+        "slug": "m-bain/whisperX",
+        "tech": "Python",
+        "desc": "Python. Transcrição com tempo por palavra e identificação de quem fala; útil para dar a duração real das falas (ex.: .voice.json do paperX) e legendas palavra a palavra.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      }
+    ]
+  },
+  {
+    "name": "Modelos locais, IA e GPU",
+    "icon": "camadas",
+    "color": "azul",
+    "repos": [
+      {
+        "name": "autodl-mcp-server",
+        "slug": "ygh11231/autodl-mcp-server",
+        "tech": "MCP",
+        "desc": "AutoDL também já tem caminho para agente: há MCP servers da comunidade (github.com/ygh11231/autodl-mcp-server; github.com/wuzihuang/AUTODL-PLUGIN, com 26 tools e suporte a elastic deployment).",
+        "source": "[[GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai]]"
+      },
+      {
+        "name": "AUTODL-PLUGIN",
+        "slug": "wuzihuang/AUTODL-PLUGIN",
+        "tech": "MCP",
+        "desc": "AutoDL também já tem caminho para agente: há MCP servers da comunidade (github.com/ygh11231/autodl-mcp-server; github.com/wuzihuang/AUTODL-PLUGIN, com 26 tools e suporte a elastic deployment).",
+        "source": "[[GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai]]"
+      },
+      {
+        "name": "autodl-setup",
+        "slug": "dellanio/autodl-setup",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "colibri",
+        "slug": "JustVugg/colibri",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Motor de inferência em C puro, sem dependências (Apache-2.0) que roda modelos abertos mixture-of-experts de centenas de bilhões de parâmetros no computador que você já tem; GPU opcional.",
+        "source": "[[Repo — colibri Rodar Modelos MoE Gigantes em Hardware Comum]]"
+      },
+      {
+        "name": "compshare-cli",
+        "slug": "compshare-cn/compshare-cli",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Projeto listado em GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai.",
+        "source": "[[GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai]]"
+      },
+      {
+        "name": "compshare-developer-examples",
+        "slug": "ucloud/compshare-developer-examples",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Projeto listado em GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai.",
+        "source": "[[GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai]]"
+      },
+      {
+        "name": "cross-platform-llm-client",
+        "slug": "orailnoor/cross-platform-llm-client",
+        "tech": "Android",
+        "desc": "Projeto listado em PrivateLM para Inferência Local no Android.",
+        "source": "[[Repo — PrivateLM para Inferência Local no Android]]"
+      },
+      {
+        "name": "DeepInfer",
+        "slug": "deepseek-ai/DeepInfer",
+        "tech": "Python",
+        "desc": "Framework de inferência que, segundo o README, alimenta os serviços de produção em larga escala da DeepSeek. Apache-2.0, Python com núcleos C++/CUDA.",
+        "source": "[[Repo — DeepInfer (motor de inferência da DeepSeek)]]"
+      },
+      {
+        "name": "deepseek-bot",
+        "slug": "rlaope/deepseek-bot",
+        "tech": "TypeScript",
+        "desc": "\"Colega de IA sempre ligado\" para Slack, Discord e Telegram, sobre o DeepSeek Harness (aplicativo da DeepSeek). MIT, TypeScript, sem dependências de execução segundo o README.",
+        "source": "[[Repo — deepseek-bot (rlaope) colega de IA sobre o DeepSeek Harness]]"
+      },
+      {
+        "name": "dsh-Go",
+        "slug": "ccch1mneyyy/dsh-Go",
+        "tech": "Android",
+        "desc": "Projeto listado em DSH Go — Cliente Android para o DeepSeek Harness.",
+        "source": "[[Repo — DSH Go — Cliente Android para o DeepSeek Harness]]"
+      },
+      {
+        "name": "featurize-haunter",
+        "slug": "LinDong123a/featurize-haunter",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Projeto listado em GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai.",
+        "source": "[[GPU na Nuvem — Kaggle e Alternativas ao AutoDL e Vast.ai]]"
+      },
+      {
+        "name": "freellmapi",
+        "slug": "tashfeenahmed/freellmapi",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Roteador autohospedado que agrega chaves próprias de provedores de LLM numa API compatível com OpenAI. Seleciona rotas, acompanha uso por chave e tenta outro modelo/provedor em caso de limite ou falha.",
+        "source": "[[Repo — FreeLLMAPI — Roteador de Cotas Gratuitas para Experimentos]]"
+      },
+      {
+        "name": "future-agi",
+        "slug": "future-agi/future-agi",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "Projeto listado em Future AGI Para Avaliação e Observabilidade de Aplicações com LLM.",
+        "source": "[[Repo — Future AGI Para Avaliação e Observabilidade de Aplicações com LLM]]"
+      },
+      {
+        "name": "llm-checker",
+        "slug": "Pavelevich/llm-checker",
+        "tech": "Rust",
+        "desc": "Menciona llm-checker.",
+        "source": "[[Repo — llmfit Descobrir Quais LLMs Cabem no Seu Hardware]]"
+      },
+      {
+        "name": "llmfit",
+        "slug": "AlexsJones/llmfit",
+        "tech": "Rust",
+        "desc": "Llmfit é uma ferramenta de terminal (Rust) que detecta automaticamente.",
+        "source": "[[Repo — llmfit Descobrir Quais LLMs Cabem no Seu Hardware]]"
+      },
+      {
+        "name": "OBLITERATUS",
+        "slug": "elder-plinius/OBLITERATUS",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "A abordagem descrita altera pesos ou usa adaptadores reversíveis sem retreinamento completo e inclui avaliações para comparar o modelo modificado ao original.",
+        "source": "[[Repo — OBLITERATUS — Análise e Alteração de Recusas em Modelos de Pesos Abertos]]"
+      },
+      {
+        "name": "SurfSense",
+        "slug": "MODSetter/SurfSense",
+        "tech": "Modelos locais, IA e GPU",
+        "desc": "App de desktop (Windows, macOS, Linux), estilo NotebookLM, que roda na sua máquina com o modelo que você escolher (local, ex. Ollama, ou qualquer API compatível com OpenAI). Sem conta; o índice fica no disco.",
+        "source": "[[Repo — SurfSense alternativa local ao NotebookLM]]"
+      }
+    ]
+  },
+  {
+    "name": "Jogos, 3D e VFX",
+    "icon": "cubo",
+    "color": "verde",
+    "repos": [
+      {
+        "name": "AnyPS5",
+        "slug": "boykopovar/AnyPS5",
+        "tech": "C++",
+        "desc": "Ferramenta open source (C++, GPL-2.0) que promete converter executáveis de jogos de PS5 em programas nativos de Windows/Linux — não é emulador: não há processo de runtime separado.",
+        "source": "[[Repo — AnyPS5 Port Nativo de Jogos de PS5 para Windows e Linux]]"
+      },
+      {
+        "name": "cangaco-game",
+        "slug": "dellanio/cangaco-game",
+        "tech": "Go",
+        "desc": "Código determinístico evitando Math.random, Date.now ou chamadas não determinísticas do Phaser; validação entre Node, Chromium, Firefox e WebKit com hashes idênticos em 24 checkpoints de simulação de.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "cangaco-game.git",
+        "slug": "dellanio/cangaco-game.git",
+        "tech": "TypeScript",
+        "desc": "Código determinístico evitando Math.random, Date.now ou chamadas não determinísticas do Phaser; validação entre Node, Chromium, Firefox e WebKit com hashes idênticos em 24 checkpoints de simulação de.",
+        "source": "[[Jogo Piancó]]"
+      },
+      {
+        "name": "cinderwatch",
+        "slug": "kevintngo/cinderwatch",
+        "tech": "Three.js",
+        "desc": "Jogo sob licença MIT, feito em Three.js r170 e empacotado em um único HTML que funciona offline, sem arquivos externos de modelos, texturas ou áudio.",
+        "source": "[[Repo — Cinderwatch — Jogo Isométrico 3D de Defesa de Torres em Three.js]]"
+      },
+      {
+        "name": "cinematic-deck-playbook",
+        "slug": "DontFretBrett/cinematic-deck-playbook",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Técnica de direção (documentada também no ): cada cena declara sua fatia do segundo (clock: [0.004, 0.071]) e sua escala física (scale), com viagens de câmera proporcionais à escala em cada corte.",
+        "source": "[[Artigo — The Longest Second — Filme Interativo 3D WebGL sobre Como uma Mensagem Atravessa um LLM em 0,8 Segundo]]"
+      },
+      {
+        "name": "dioramas",
+        "slug": "blendi-remade/dioramas",
+        "tech": "Three.js",
+        "desc": "576 estrelas; código MIT, modelos/imagens CC BY 4.0. Vinte sites-exemplo Three.js com câmera, luz e interações. Assets existentes acompanham o repo (~330 MB); gerar novos usa fal/Nano Banana/Meshy pagos.",
+        "source": "[[Artigo — Sete Repositórios de 3D e Vídeo — Triagem da Lista Viral]]"
+      },
+      {
+        "name": "Effekseer",
+        "slug": "effekseer/Effekseer",
+        "tech": "Godot",
+        "desc": "Editor de efeitos de partículas, com runtimes/plugins e suporte listado a WebGL e diversos motores.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "FastNoise2",
+        "slug": "Auburn/FastNoise2",
+        "tech": "Godot",
+        "desc": "Biblioteca C++17 de ruído procedural baseada em grafos de nós e SIMD, com editor visual e serialização das configurações; README aponta editor web WASM.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "game-ai-bomb",
+        "slug": "dellanio/game-ai-bomb",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "glsl-studies",
+        "slug": "gokayfem/glsl-studies",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "É a seção de 40 estudos volumétricos de um acervo com 307 estudos procedurais para GLSL ES 3.00 / WebGL 2. O projeto usa .",
+        "source": "[[Repo — GLSL Studies — Shaders Volumétricos para Experiências 3D]]"
+      },
+      {
+        "name": "godot_voxel",
+        "slug": "Zylann/godot_voxel",
+        "tech": "Godot",
+        "desc": "Voxel Tools for Godot.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "golden-line",
+        "slug": "starknightt/golden-line",
+        "tech": "Three.js",
+        "desc": "The Golden Line é uma viagem sem fim de trem a vapor pelo interior europeu, feita em Three.js com WebGPU.",
+        "source": "[[Artigo — Site — The Golden Line Viagem de Trem em Three.js e WebGPU]]"
+      },
+      {
+        "name": "haylen",
+        "slug": "haylen-org/haylen",
+        "tech": "C++",
+        "desc": "Engine com núcleo C++20 e API Lua por meio do runtime Varn. Aplicativos organizados em pacote com app.json, módulos Lua em source/ e assets em content/.",
+        "source": "[[Repo — Haylen Engine Experimental para Jogos e Aplicativos]]"
+      },
+      {
+        "name": "img2threejs",
+        "slug": "img2threejs/img2threejs",
+        "tech": "Hermes",
+        "desc": "Reconstrução procedural guiada por agente, não conversão neural como Meshy.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "JoltPhysics",
+        "slug": "jrouwe/JoltPhysics",
+        "tech": "Godot",
+        "desc": "Biblioteca C++ de física de corpos rígidos e colisão. O próprio projeto declara uso em Horizon Forbidden West e Death Stranding 2: On the Beach.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "KuroCat",
+        "slug": "qianyiai/KuroCat",
+        "tech": "Rust",
+        "desc": "Mascote de mesa transparente (gato 3D ou 2D) que reage ao teclado e ao mouse, feito em Rust com Tauri v2, para Windows, macOS, Linux e Android.",
+        "source": "[[Repo — KuroCat — Gato de Mesa que Digita e Acompanha Agentes de Código]]"
+      },
+      {
+        "name": "lemo-opuscar",
+        "slug": "lemomo-ai/lemo-opuscar",
+        "tech": "Go",
+        "desc": "8.048 estrelas; código MIT, README sinaliza também CC BY 4.0 para conteúdo, checar termos por asset. Biblioteca de estilos e produção por código Canvas/WebGL, áudio e TTS; ajustada para Claude Opus 5.5.",
+        "source": "[[Artigo — Sete Repositórios de 3D e Vídeo — Triagem da Lista Viral]]"
+      },
+      {
+        "name": "lingbot-map",
+        "slug": "Robbyant/lingbot-map",
+        "tech": "Hermes",
+        "desc": "Reconstrução 3D incremental a partir de vídeo ou sequência de imagens. Estima geometria e trajetória da câmera, com visualizador de nuvem de pontos e pipeline de vídeo de navegação.",
+        "source": "[[Repo — LingBot-Map]]"
+      },
+      {
+        "name": "manim",
+        "slug": "ManimCommunity/manim",
+        "tech": "Python",
+        "desc": "Python. Framework de animações matemáticas (estilo 3Blue1Brown); maduro, desde 2020.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "material-maker",
+        "slug": "RodZill4/material-maker",
+        "tech": "Godot",
+        "desc": "Ferramenta baseada em Godot para texturas procedurais por nós e pintura de modelos 3D.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "Matrix-Game",
+        "slug": "SkyworkAI/Matrix-Game",
+        "tech": "Go",
+        "desc": "Série de modelos de mundo interativos de código aberto da Skywork AI (1.0 em maio/2025, 2.0 em ago/2025, 3.0 em mar/2026, 4.0 em 15/10/2026).",
+        "source": "[[Repo — Matrix-Game 4.0 (Skywork) motor de jogo com renderização neural]]"
+      },
+      {
+        "name": "meshoptimizer",
+        "slug": "zeux/meshoptimizer",
+        "tech": "Godot",
+        "desc": "Otimização, simplificação e compressão de malhas. Inclui gltfpack e interface JavaScript para parte dos algoritmos.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "ohmygame",
+        "slug": "WhiteTowerAI/ohmygame",
+        "tech": "TypeScript",
+        "desc": "Estúdio sob licença Apache-2.0, construído em TypeScript com Electron, Vite e um daemon local Fastify.",
+        "source": "[[Repo — OhMyGame — Estúdio de Código Aberto para Criação de Jogos com IA]]"
+      },
+      {
+        "name": "open-dot",
+        "slug": "composio-community/open-dot",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Projeto listado em Open Dot (cópia aberta dos Dots da OpenAI para Mac).",
+        "source": "[[Repo — Open Dot (cópia aberta dos Dots da OpenAI para Mac)]]"
+      },
+      {
+        "name": "ozz-animation",
+        "slug": "guillaumeblanc/ozz-animation",
+        "tech": "Godot",
+        "desc": "Biblioteca C++ de animação esquelética: carregamento, amostragem e mistura, com ferramentas de conversão. README lista testes em WebAssembly, Windows, Linux e macOS.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "pixelfx",
+        "slug": "patch-gg/pixelfx",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Na consulta de 31/10/2026: 1.391 estrelas; criado em 30/10/2026, último push em 31/10/2026. Projeto muito recente; números são retrato da consulta.",
+        "source": "[[Repo — PixelFX Biblioteca de Efeitos Pixel Art]]"
+      },
+      {
+        "name": "portfolio-dellanio",
+        "slug": "dellanio/portfolio-dellanio",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Apresenta a trajetória profissional do Dellanio e 20 projetos pessoais em cinco categorias.",
+        "source": "[[Portfólio do Dellanio]]"
+      },
+      {
+        "name": "postprocessing",
+        "slug": "pmndrs/postprocessing",
+        "tech": "Three.js",
+        "desc": "Tutoriais gerais do próprio XorDev: GM Shaders. Para encadear pós-processamento no Three.js: documentação do EffectComposer, o manual How to use post-processing e a biblioteca .",
+        "source": "[[Mapa de Apelo e Custo de Efeitos Visuais para Jogos]]"
+      },
+      {
+        "name": "react-postprocessing",
+        "slug": "pmndrs/react-postprocessing",
+        "tech": "React",
+        "desc": "Pós-processamento para react-three-fiber (efeitos de imagem no 3D).",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "recastnavigation",
+        "slug": "recastnavigation/recastnavigation",
+        "tech": "Godot",
+        "desc": "Recast gera navmeshes; Detour oferece consultas/caminhos; módulos adicionais cobrem cache de tiles e multidões.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "sakuga-vfx",
+        "slug": "finktheartist/sakuga-vfx",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "A galeria demonstra 12 controles de interface, como botões, toggles, abas e toasts, que respondem às interações com efeitos inspirados em anime.",
+        "source": "[[Repo — Sakuga VFX — Efeitos de Anime para Interfaces Web]]"
+      },
+      {
+        "name": "sand3d",
+        "slug": "Sandflow-ai/sand3d",
+        "tech": "Python",
+        "desc": "Repo Sandflow-ai/sand3d conferido em 2026-11-06: 792 estrelas, Apache-2.0, criado 03/11, push 06/11, descrição '3D modeling in Python, built for LLMs'.",
+        "source": "[[Artigo — Sand3D — Modelagem 3D em Python para LLMs com Acervo de Assets]]"
+      },
+      {
+        "name": "Terrain3D",
+        "slug": "TokisanGames/Terrain3D",
+        "tech": "Godot",
+        "desc": "Terreno editável para Godot 4 via GDExtension C++, com escultura, pintura, heightmaps e LOD de terreno e folhagem.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "The-Forge",
+        "slug": "ConfettiFX/The-Forge",
+        "tech": "Godot",
+        "desc": "Framework multiplataforma para infraestrutura gráfica, recursos e animação; não é um motor completo. README declara ausência de física, rede e som, além de partes de cena/streaming não fornecidas.",
+        "source": "[[Repo — Dez Repositórios — Física, Terrenos, Materiais e Infraestrutura de Jogos 3D]]"
+      },
+      {
+        "name": "three-gpu-pathtracer",
+        "slug": "gkjohnson/three-gpu-pathtracer",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Biblioteca por trás: (gkjohnson).",
+        "source": "[[Mapa de Apelo e Custo de Efeitos Visuais para Jogos]]"
+      },
+      {
+        "name": "three.quarks",
+        "slug": "Alchemist0823/three.quarks",
+        "tech": "Three.js",
+        "desc": "Sistema de partículas e VFX de uso geral para three.js. Vizinhas de VFX no SB: Repo — VFX.LAB — Efeitos 3D Estilizados no Navegador, Repo — Spell VFX Pack — Oito Magias em Three.js com WebGPU e Repo —.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "Ultra-Water",
+        "slug": "Humpalumps/Ultra-Water",
+        "tech": "Three.js",
+        "desc": "Projeto listado em Three.js — Ultra Water — Mar e Oceano em 3D.",
+        "source": "[[Repo — Three.js — Ultra Water — Mar e Oceano em 3D]]"
+      },
+      {
+        "name": "vfx.lab",
+        "slug": "spellbound-labs/vfx.lab",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "Ferramenta web MIT para criar efeitos 3D estilizados de anime e jogo: o usuário traça um caminho no viewport e partículas, fitas e malhas de shader seguem o traço.",
+        "source": "[[Repo — VFX.LAB — Efeitos 3D Estilizados no Navegador]]"
+      },
+      {
+        "name": "VFXPlayground2Gen2ThreeJS",
+        "slug": "achrefelouafi/VFXPlayground2Gen2ThreeJS",
+        "tech": "WebGPU",
+        "desc": "Adiciona 10 novas magias cinematográficas (totalizando 20 magias somadas ao Volume 1), mantendo a arquitetura de tempo determinístico por frame (app.seekTo(id, seconds) a 1/60 s com PRNG de semente fixa).",
+        "source": "[[Repo — VFX Playground Volume 2 — Dez Magias e Efeitos em Three.js]]"
+      },
+      {
+        "name": "VFXPlaygroundGen2ThreeJS",
+        "slug": "achrefelouafi/VFXPlaygroundGen2ThreeJS",
+        "tech": "WebGPU",
+        "desc": "Reúne 10 magias cinematográficas completas em tempo real (com modo Showcase e modo MOBA com personagem conjurador e mira no chão), 9 módulos reutilizáveis de efeitos de combate (src/effects/), motor de.",
+        "source": "[[Repo — VFXPlaygroundGen2ThreeJS — Catálogo de 10 Magias VFX e Componentes para Jogos em Three.js (WebGPU e TSL)]]"
+      },
+      {
+        "name": "video-shotcraft",
+        "slug": "Vincentwei1021/video-shotcraft",
+        "tech": "Jogos, 3D e VFX",
+        "desc": "13.812 estrelas; código/docs Apache-2.0, áudio com licenças próprias, Remotion com termos separados.",
+        "source": "[[Artigo — Sete Repositórios de 3D e Vídeo — Triagem da Lista Viral]]"
+      }
+    ]
+  },
+  {
+    "name": "Catálogos e utilitários",
+    "icon": "bussola",
+    "color": "ocre",
+    "repos": [
+      {
+        "name": "ascii-lab-public",
+        "slug": "sapozhkov/ascii-lab-public",
+        "tech": "Python",
+        "desc": "README, projetos 01 e 02, metadados da API).",
+        "source": "[[Repo — ASCII Lab — Arte ASCII Animada Procedural em Python]]"
+      },
+      {
+        "name": "calculadora-rtc-regime-regular",
+        "slug": "ReceitaFederal/calculadora-rtc-regime-regular",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Calculadora da Reforma Tributária da Receita Federal.",
+        "source": "[[Repo — Calculadora da Reforma Tributária da Receita Federal]]"
+      },
+      {
+        "name": "dellanio.com",
+        "slug": "dellanio/dellanio.com",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "inventario-aws",
+        "slug": "dellanio/inventario-aws",
+        "tech": "Catálogos e utilitários",
+        "desc": "Rede criada na OCI (VCN dellanio-host-vcn 10.0.0.0/16, IGW, subnet pública 10.0.0.0/24, security list só 22/80/443) por scripts/ocicriarvm.py (repo dellanio/inventario-aws; cópia em.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "kam_remake",
+        "slug": "reyandme/kam_remake",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "KuroCat",
+        "slug": "dellanio/KuroCat",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "Main",
+        "slug": "ScoopInstaller/Main",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "mind-vault",
+        "slug": "dellanio/mind-vault",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "orca-ensemble",
+        "slug": "DueGin/orca-ensemble",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "pisco-assistant",
+        "slug": "dellanio/pisco-assistant",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "plano-concilia",
+        "slug": "planoplus/plano-concilia",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "plano-concilia-conector",
+        "slug": "planoplus/plano-concilia-conector",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "plano-datachat",
+        "slug": "planoplus/plano-datachat",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "plugins",
+        "slug": "openai/plugins",
+        "tech": "Plugin",
+        "desc": "Avaliado em 2026-10-13 a pedido do Dellanio, a partir de um post viral (\"ChatGPT agora lê o banco de dados da sua empresa…\").",
+        "source": "[[Repo — OpenAI Data Analytics plugin]]"
+      },
+      {
+        "name": "porto-adb",
+        "slug": "dellanio/porto-adb",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "pretext",
+        "slug": "chenglou/pretext",
+        "tech": "TypeScript",
+        "desc": "Biblioteca TypeScript (npm @chenglou/pretext) que mede e quebra texto em linhas sem tocar no DOM. Evita offsetHeight/getBoundingClientRect, que disparam reflow, uma das operações mais caras do navegador.",
+        "source": "[[Repo — Pretext Medição e Layout de Texto sem DOM]]"
+      },
+      {
+        "name": "read-to-me",
+        "slug": "dellanio/read-to-me",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "scoop-bucket",
+        "slug": "dellanio/scoop-bucket",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "tech-woman",
+        "slug": "dellanio/tech-woman",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "whatsapp-sb",
+        "slug": "dellanio/whatsapp-sb",
+        "tech": "Catálogos e utilitários",
+        "desc": "Projeto listado em Notebook Dell-ryzen — Inventário.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "WhoShitsOnMyC",
+        "slug": "Kami958/WhoShitsOnMyC",
+        "tech": "Catálogos e utilitários",
+        "desc": "Utilitário Windows para comparar snapshots de uso de disco e identificar crescimento.",
+        "source": "[[Repo — WhoShitsOnMyC — Comparação de Espaço em Disco no Windows]]"
+      }
+    ]
+  },
+  {
+    "name": "Skills e Claude Code",
+    "icon": "terminal",
+    "color": "coral",
+    "repos": [
+      {
+        "name": "agent-skills",
+        "slug": "vercel-labs/agent-skills",
+        "tech": "React",
+        "desc": "Projeto listado em Vercel Composition Patterns Componentes React Compostos.",
+        "source": "[[Repo — Vercel Composition Patterns Componentes React Compostos]]"
+      },
+      {
+        "name": "agentrun",
+        "slug": "Parcha-ai/agentrun",
+        "tech": "Skills e Claude Code",
+        "desc": "Plataforma open source (Apache-2.0) de gestão, execução durável e auto-aprendizado que roda sobre Claude Code, Codex, OpenCode e Pi.",
+        "source": "[[Artigo — Site — AgentRun — Referência Visual de Developer Site e Plano de Controle para Agentes]]"
+      },
+      {
+        "name": "aidlc-harness",
+        "slug": "roqueribeiro/aidlc-harness",
+        "tech": "Skills e Claude Code",
+        "desc": "Harness de qualidade para desenvolver software com agentes de IA seguindo o ciclo AI-DLC: a IA propõe, a equipe valida e nada é \"pronto\" sem evidência. Funciona com Claude Code, Kiro e GitHub Copilot.",
+        "source": "[[Repo — aidlc-harness (kit de qualidade para desenvolver com agentes no ciclo AI-DLC)]]"
+      },
+      {
+        "name": "allium",
+        "slug": "juxt/allium",
+        "tech": "Skill",
+        "desc": "Especificações Comportamentais Junto do Código.",
+        "source": "[[Repo — Allium Especificações Comportamentais Junto do Código]]"
+      },
+      {
+        "name": "andrej-karpathy-skills",
+        "slug": "multica-ai/andrej-karpathy-skills",
+        "tech": "Skill",
+        "desc": "Projeto listado em Karpathy Guidelines Simplicidade e Mudanças Cirúrgicas.",
+        "source": "[[Repo — Karpathy Guidelines Simplicidade e Mudanças Cirúrgicas]]"
+      },
+      {
+        "name": "arena-skill",
+        "slug": "Jakeschincariol/arena-skill",
+        "tech": "Skill",
+        "desc": "Skill do Claude Code (/arena) para quando a resposta do Claude não agradou: em vez de pedir de novo, gera N sub-agentes (padrão 100; --quick = 16) com a mesma tarefa e uma \"carta de estratégia\" diferente cada.",
+        "source": "[[Repo — arena-skill Torneio de Sub-agentes no Claude Code]]"
+      },
+      {
+        "name": "awesome-gamedev-agent-skills",
+        "slug": "gamedev-skills/awesome-gamedev-agent-skills",
+        "tech": "Skill",
+        "desc": "Projeto listado em GameDev Agent Skills — Referência para a Fábrica de Games.",
+        "source": "[[Repo — GameDev Agent Skills — Referência para a Fábrica de Games]]"
+      },
+      {
+        "name": "Axiom",
+        "slug": "CharlesWiltgen/Axiom",
+        "tech": "Swift",
+        "desc": "Números do README: 276 skills, 42 agentes (auditores autônomos de memória, concorrência, build), 17 comandos.",
+        "source": "[[Repo — Axiom Desenvolvimento Apple com Swift]]"
+      },
+      {
+        "name": "blender-plugin",
+        "slug": "scenario-labs/blender-plugin",
+        "tech": "Blender",
+        "desc": "O complementa o Blender MCP que Dellanio já usa. A extensão usa uma imagem, uma captura da viewport ou uma malha selecionada como referência, gera um ativo no Scenario e traz o resultado de volta ao Blender.",
+        "source": "[[Integração do Scenario com Blender e Claude Code]]"
+      },
+      {
+        "name": "blender-skills",
+        "slug": "EL4CTEO/blender-skills",
+        "tech": "Blender",
+        "desc": "Fluxos profissionais de Blender 5.3 como Agent Skills para Claude Code, Codex, Gemini CLI, Copilot e Cursor (modelagem, UV, PBR, bake, rig, animação, exportação, QA).",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "bookforge-skills",
+        "slug": "bookforge-ai/bookforge-skills",
+        "tech": "Skill",
+        "desc": "Projeto listado em Insights de Curadoria para o Money Hunter.",
+        "source": "[[Insights de Curadoria para o Money Hunter]]"
+      },
+      {
+        "name": "caveman",
+        "slug": "JuliusBrussee/caveman",
+        "tech": "Skill",
+        "desc": "Corta verbosidade, força respostas técnicas curtas e diretas.",
+        "source": "[[Repo — Caveman Respostas Curtas e Diretas]]"
+      },
+      {
+        "name": "Charakuru",
+        "slug": "nanocle/Charakuru",
+        "tech": "Blender",
+        "desc": "O kit usa uma imagem de corpo inteiro para produzir um avatar VRM 1.0, com um aplicativo local e skills para Claude Code ou Codex no Windows ou macOS.",
+        "source": "[[Repo — Charakuru — Avatar VRM a Partir de uma Imagem com Tripo]]"
+      },
+      {
+        "name": "ChatGPT-Persona-Voice",
+        "slug": "miuuyy/ChatGPT-Persona-Voice",
+        "tech": "MCP",
+        "desc": "Projeto listado em codex-chatgpt-web ChatGPT Web Pro como Modelo Nativo no Codex.",
+        "source": "[[Repo — codex-chatgpt-web ChatGPT Web Pro como Modelo Nativo no Codex]]"
+      },
+      {
+        "name": "claude-ai-music-skills",
+        "slug": "bitwize-music-studio/claude-ai-music-skills",
+        "tech": "Skill",
+        "desc": "Skills, chamadas por /bitwize-music:<nome>, com modelo por camada: 7 em Opus (letras, prompts Suno, conceito), 30 em Sonnet (coordenação, pronúncia), 16 em Haiku (importação, validação).",
+        "source": "[[Repo — Claude AI Music Skills Criação Musical]]"
+      },
+      {
+        "name": "claude-art-skill",
+        "slug": "aplaceforallmystuff/claude-art-skill",
+        "tech": "Skill",
+        "desc": "Aplaceforallmystuff/claude-art-skill — retorna 404 em 2026-10-10 (removido ou privado).",
+        "source": "[[Repo — Claude Art Skill Direção Visual]]"
+      },
+      {
+        "name": "Claude-BugHunter",
+        "slug": "elementalsouls/Claude-BugHunter",
+        "tech": "Skill",
+        "desc": "Pacote de 85 skills, 16 comandos de barra, motor de engajamento e CLI cbh para agentes atuarem como pesquisador de bug bounty ou red team externo, segundo o README.",
+        "source": "[[Repo — Claude-BugHunter — Skills de Caça a Bugs e Red Team Externo]]"
+      },
+      {
+        "name": "claude-code-bmad-skills",
+        "slug": "aj-geddes/claude-code-bmad-skills",
+        "tech": "Skill",
+        "desc": "Contribuição principal: uma arquitetura única evita conflito semântico; histórias com arquivos disjuntos, ordenadas por dependência em \"ondas\" paralelas, evitam conflito de merge; o manifesto permite que.",
+        "source": "[[Repo — BMAD Skills Método BMAD no Claude Code]]"
+      },
+      {
+        "name": "claude-code-kit",
+        "slug": "blencorp/claude-code-kit",
+        "tech": "React",
+        "desc": "Kits frontend: Next.js 15+, React 19, shadcn/ui, Tailwind v4, MUI v7, TanStack Router, TanStack Query. Backend: Express, Node.js, Prisma.",
+        "source": "[[Repo — Claude Code Kit Skills por Stack]]"
+      },
+      {
+        "name": "claude-skills",
+        "slug": "jeffallan/claude-skills",
+        "tech": "Skill",
+        "desc": "Pastas: skills//SKILL.md com skills//references/ (aprofundamento carregado sob demanda), commands/, docs/, SKILLSGUIDE.md (lista, árvores de decisão), QUICKSTART.md, MODELCLAUDE.md.",
+        "source": "[[Repo — Jeff Allan Claude Skills Pacote Full Stack]]"
+      },
+      {
+        "name": "claude-video",
+        "slug": "bradautomates/claude-video",
+        "tech": "Skill",
+        "desc": "Projeto listado em Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos.",
+        "source": "[[Repo — Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos]]"
+      },
+      {
+        "name": "CLI-Anything",
+        "slug": "HKUDS/CLI-Anything",
+        "tech": "Python",
+        "desc": "Um método (plugin/skill de agente) em 7 fases para gerar, com um agente, um CLI em Python (cli-anything-<software>) para qualquer software ou repositório: análise, projeto, implementação, plano de testes.",
+        "source": "[[Repo — CLI-Anything Software Agent-Native por CLI]]"
+      },
+      {
+        "name": "codex-chatgpt-web",
+        "slug": "miuuyy/codex-chatgpt-web",
+        "tech": "MCP",
+        "desc": "Conecta o OpenAI Codex CLI ao ChatGPT Web para usar contas Pro sem consumir quota de trabalho.",
+        "source": "[[Repo — codex-chatgpt-web ChatGPT Web Pro como Modelo Nativo no Codex]]"
+      },
+      {
+        "name": "Codync",
+        "slug": "leepokai/Codync",
+        "tech": "Rust",
+        "desc": "Codync transforma agentes já instalados (Claude Code, Cursor, etc.) em bots interativos sem necessidade de migração.",
+        "source": "[[Repo — Repo — Codync para Transformação de Agentes em Bots]]"
+      },
+      {
+        "name": "coucou",
+        "slug": "Louis-CFM/coucou",
+        "tech": "Go",
+        "desc": "App de bandeja (o \"notch\" do Mac; no Windows e no Linux, o topo da tela) com um personagem, o Mochi, que acompanha sessões de agentes de código: Claude Code, Codex, Cursor, Gemini CLI, Antigravity.",
+        "source": "[[Repo — Coucou (monitor de agentes de código no notch)]]"
+      },
+      {
+        "name": "deckset-claude-skill",
+        "slug": "doudou1337/deckset-claude-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em Deckset Presentation Expert Slides em Markdown.",
+        "source": "[[Repo — Deckset Presentation Expert Slides em Markdown]]"
+      },
+      {
+        "name": "diorama",
+        "slug": "educlopez/diorama",
+        "tech": "Skill",
+        "desc": "Pacote de 4 skills para agentes compatíveis com Agent Skills que geram uma cena isométrica animada em um único HTML offline.",
+        "source": "[[Repo — Diorama — Skills de Cenas Isométricas Animadas]]"
+      },
+      {
+        "name": "dsh-blender-plugin",
+        "slug": "sixtysevenlf/dsh-blender-plugin",
+        "tech": "Blender",
+        "desc": "1.327 estrelas; plugin BSD-3-Clause e skill de modelagem MIT. Ponte específica DeepSeek Harness–Blender para Python persistente, visão da cena, revisão, exportação e jobs.",
+        "source": "[[Artigo — Sete Repositórios de 3D e Vídeo — Triagem da Lista Viral]]"
+      },
+      {
+        "name": "effectcraft",
+        "slug": "storytold/effectcraft",
+        "tech": "Rust",
+        "desc": "Rust. Ferramenta de motion graphics e compositing escrita do zero em Rust. Única da lista que é programa, não skill. Criada em 01/10/2026.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "ffmpeg-skill",
+        "slug": "kajisho5/ffmpeg-skill",
+        "tech": "MCP",
+        "desc": "Projeto listado em FFmpeg Skill.",
+        "source": "[[Repo — Repo — FFmpeg Skill]]"
+      },
+      {
+        "name": "floorplan",
+        "slug": "haydenschmitty/floorplan",
+        "tech": "Plugin",
+        "desc": "Plugin para Claude Code e Codex que usa o agente para ler o código e produzir um mapa interativo da aplicação em linguagem simples: partes, arquivos, endpoints, relações e serviços externos.",
+        "source": "[[Repo — Floorplan Mapa Interativo de Codebase]]"
+      },
+      {
+        "name": "get-shit-done",
+        "slug": "gsd-build/get-shit-done",
+        "tech": "Skill",
+        "desc": "Projeto listado em GSD Get Shit Done Stack de Planejamento e Execução.",
+        "source": "[[Repo — GSD Get Shit Done Stack de Planejamento e Execução]]"
+      },
+      {
+        "name": "Ghostex",
+        "slug": "maddada/Ghostex",
+        "tech": "Rust",
+        "desc": "· app nativo (Rust) com Claude/Codex/outros em terminais renderizados como chat; troca de conta ao acabar tokens; handoff Claude↔Codex; envio atrasado (\"quando todos os agentes terminarem, publique\").",
+        "source": "[[Vídeo — Vídeo — 4 Open Source Tools That Feel Illegal To Be Free (OrcDev)]]"
+      },
+      {
+        "name": "google-maps-scraper",
+        "slug": "gosom/google-maps-scraper",
+        "tech": "iOS",
+        "desc": "Sobre o gosom/google-maps-scraper de Georgios Komninos (MIT).",
+        "source": "[[Repo — Google Maps Scraper Kit com Claude Code]]"
+      },
+      {
+        "name": "google-maps-scraper-kit",
+        "slug": "Mahanaicoach/google-maps-scraper-kit",
+        "tech": "Skills e Claude Code",
+        "desc": "Mahanaicoach/google-maps-scraper-kit: repositório central da nota.",
+        "source": "[[Repo — Google Maps Scraper Kit com Claude Code]]"
+      },
+      {
+        "name": "huashu-art-motion",
+        "slug": "alchaincyf/huashu-art-motion",
+        "tech": "iOS",
+        "desc": "Skill com 35 estilos de arte e 9 gramáticas de explicação, animação por código.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "hyperresearch",
+        "slug": "jordan-gibbs/hyperresearch",
+        "tech": "Skills e Claude Code",
+        "desc": "Projeto MIT para Claude Code e Codex que organiza pesquisas em etapas: divide a pergunta, reúne fontes, redige o relatório e revisa as citações.",
+        "source": "[[Repo — Hyperresearch Pesquisa Profunda com Proveniência de Fontes]]"
+      },
+      {
+        "name": "hypit",
+        "slug": "hypit-ai/hypit",
+        "tech": "Go",
+        "desc": "Dá a agentes de código (Claude Code, Codex etc.) uma linguagem e um sistema para criar vídeo.",
+        "source": "[[Repo — Hypit (agente clona a estrutura de um vídeo)]]"
+      },
+      {
+        "name": "impeccable",
+        "slug": "pbakaus/impeccable",
+        "tech": "Skill",
+        "desc": "Polimento e Auditoria Visual.",
+        "source": "[[Repo — Impeccable Polimento e Auditoria Visual]]"
+      },
+      {
+        "name": "inference-optimisation-skill",
+        "slug": "sybil-solutions/inference-optimisation-skill",
+        "tech": "Skill",
+        "desc": "README, SKILL.md, gotchas, scripts, metadados da API).",
+        "source": "[[Repo — Inference Optimisation Skill — Acelerar Servidor de LLM Local]]"
+      },
+      {
+        "name": "kubai-icons",
+        "slug": "kubai087/kubai-icons",
+        "tech": "React",
+        "desc": "Três estilos visuais incluídos.",
+        "source": "[[Repo — Kubai Icons Biblioteca de Ícones Animados e Skill para Agentes de Frontend]]"
+      },
+      {
+        "name": "last30days-skill",
+        "slug": "mvanhorn/last30days-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em Last30Days Pesquisa de Discussões Recentes.",
+        "source": "[[Repo — Last30Days Pesquisa de Discussões Recentes]]"
+      },
+      {
+        "name": "logo-design-skill",
+        "slug": "kaankiziltug/logo-design-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em AI Factory Dellanio.",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "marketingskills",
+        "slug": "coreyhaines31/marketingskills",
+        "tech": "Skill",
+        "desc": "Post de @matheushunoff apresentando 5 plugins gratuitos e open-source para Claude Code, descritos como pouco conhecidos mas usados no dia a dia do autor.",
+        "source": "[[Repo — Marketing Skills de Corey Haines]]"
+      },
+      {
+        "name": "motion-design-skill",
+        "slug": "LottieFiles/motion-design-skill",
+        "tech": "iOS",
+        "desc": "Princípios universais de motion design para agentes: tempo, easing, coreografia, princípios da Disney adaptados a UI.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "oh-my-claudecode",
+        "slug": "Yeachan-Heo/oh-my-claudecode",
+        "tech": "Plugin",
+        "desc": "Plugin de Claude Code (MIT, ★39,7 mil em 2026-10-09, criado em jan/2026, releases quase diárias e muitos commits de bot).",
+        "source": "[[Repo — oh-my-claudecode Orquestração Multiagente para Claude Code]]"
+      },
+      {
+        "name": "oh-my-pi",
+        "slug": "can1357/oh-my-pi",
+        "tech": "Go",
+        "desc": "Projeto listado em Oh My Pi Agente de Código para Terminal.",
+        "source": "[[Repo — Oh My Pi Agente de Código para Terminal]]"
+      },
+      {
+        "name": "open-code-review",
+        "slug": "alibaba/open-code-review",
+        "tech": "iOS",
+        "desc": "A CLI em Go revisa diffs do Git ou arquivos inteiros e retorna comentários estruturados com a linha correspondente.",
+        "source": "[[Repo — OpenCodeReview da Alibaba — Revisão Híbrida de Código]]"
+      },
+      {
+        "name": "open-design",
+        "slug": "nexu-io/open-design",
+        "tech": "Skills e Claude Code",
+        "desc": "App local (daemon Node + Next.js + Electron, ~13 mil arquivos, Apache-2.0, ★100 mil, criado em abr/2026) que orquestra claude/codex para gerar design: web, mobile, decks, dashboards.",
+        "source": "[[Repo — open-design Alternativa Aberta ao Claude Design]]"
+      },
+      {
+        "name": "OpenDots",
+        "slug": "CopilotKit/OpenDots",
+        "tech": "Skills e Claude Code",
+        "desc": "O que é: template (não produto hospedado) para \"colegas de IA\" persistentes, cada um com nome, papel, instruções e ferramentas permitidas; computador próprio opcional (navegador e arquivos persistem, via.",
+        "source": "[[Artigo — Vigia de E-mail — Arquitetura de Baixo Custo]]"
+      },
+      {
+        "name": "pagecraft",
+        "slug": "matheusmongarde/pagecraft",
+        "tech": "Skill",
+        "desc": "Editor visual que abre dentro do Claude Code ou Codex com o comando /pagecraft, com edição por mouse (texto, mover, girar, alinhar, desfazer).",
+        "source": "[[Repo — PageCraft — Editor Visual de Landing Page para Agentes]]"
+      },
+      {
+        "name": "paul",
+        "slug": "ChristopherKahler/paul",
+        "tech": "iOS",
+        "desc": "Loop Plan Apply Unify.",
+        "source": "[[Repo — PAUL Loop Plan Apply Unify]]"
+      },
+      {
+        "name": "planning-with-files",
+        "slug": "OthmanAdi/planning-with-files",
+        "tech": "Skill",
+        "desc": "Projeto listado em Planning With Files Planos Persistentes em Arquivos.",
+        "source": "[[Repo — Planning With Files Planos Persistentes em Arquivos]]"
+      },
+      {
+        "name": "playwright-skill",
+        "slug": "lackeyjb/playwright-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em Playwright Skill Automação de Navegador Leve.",
+        "source": "[[Repo — Playwright Skill Automação de Navegador Leve]]"
+      },
+      {
+        "name": "reanimate",
+        "slug": "NiazMorshed2007/reanimate",
+        "tech": "iOS",
+        "desc": "Skill do Claude Code que faz engenharia reversa de qualquer animação quadro a quadro e prova que a cópia se move igual. Útil para um agente que assiste a um vídeo e replica o template.",
+        "source": "[[Biblioteca de Repositórios para Vídeo e Motion Design]]"
+      },
+      {
+        "name": "skills",
+        "slug": "anthropics/skills",
+        "tech": "React",
+        "desc": "O plugin document-skills contém skills/docx, skills/pdf, skills/pptx, skills/xlsx — as mesmas que alimentam a criação de arquivos no Claude.ai.",
+        "source": "[[Repo — Document Skills Pacote Oficial de Documentos]]"
+      },
+      {
+        "name": "skills",
+        "slug": "mattpocock/skills",
+        "tech": "Skill",
+        "desc": "Agente te entrevista antes de implementar, reduz briefing ruim.",
+        "source": "[[Repo — Git Guardrails Bloqueio de Comandos Git Perigosos]]"
+      },
+      {
+        "name": "skills",
+        "slug": "remotion-dev/skills",
+        "tech": "React",
+        "desc": "Sem licença no GitHub. Agent Skills oficiais do Remotion (vídeo programático em React).",
+        "source": "[[Repo — Remotion Best Practices Vídeo Programático]]"
+      },
+      {
+        "name": "skills",
+        "slug": "scenario-labs/skills",
+        "tech": "Godot",
+        "desc": "Skills para ferramentas locais (Blender 5.2 LTS, Godot 4.7, Unity 6.3, Unreal, Roblox, 3ds Max, Maya e ZBrush) que não dependem do MCP da Scenario.",
+        "source": "[[Repo — Scenario Agent Skills — 185 Skills de Mídia Generativa, Blender e Game Engines]]"
+      },
+      {
+        "name": "skills",
+        "slug": "trailofbits/skills",
+        "tech": "Skill",
+        "desc": "Trail of Bits Skills Auditoria de Segurança.",
+        "source": "[[Repo — Trail of Bits Skills Auditoria de Segurança]]"
+      },
+      {
+        "name": "skills",
+        "slug": "vercel-labs/skills",
+        "tech": "Skill",
+        "desc": "Documentação Claude Code plugins.",
+        "source": "[[Repo — Find Skills Descobrir Skills por Tarefa]]"
+      },
+      {
+        "name": "superpowers",
+        "slug": "obra/superpowers",
+        "tech": "React",
+        "desc": "Exemplo: \"vamos fazer uma lista de tarefas em React\" → dispara brainstorming antes de qualquer código.",
+        "source": "[[Repo — Superpowers Fluxo de Engenharia para Agentes]]"
+      },
+      {
+        "name": "swarm-cursors",
+        "slug": "DhvanilPatel/swarm-cursors",
+        "tech": "Skills e Claude Code",
+        "desc": "Não auditado nesta captura.",
+        "source": "[[Artigo — Swarm Rebuild Simulação Visual de Construção de Páginas]]"
+      },
+      {
+        "name": "tunnel-client",
+        "slug": "openai/tunnel-client",
+        "tech": "MCP",
+        "desc": "Usa o openai/tunnel-client oficial — túnel outbound, sem IP público exposto.",
+        "source": "[[Repo — codex-chatgpt-web ChatGPT Web Pro como Modelo Nativo no Codex]]"
+      },
+      {
+        "name": "ui-components",
+        "slug": "starc007/ui-components",
+        "tech": "MCP",
+        "desc": "Consumo exclusivo: profiles/designer/fabrica-profile.json e profiles/builder/fabrica-profile.json → skillsvendor: design/beui; ponte nas fases fabrica-design e fabrica-build. Sem alteração SOUL/default/MCP.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "ui-ux-pro-max-skill",
+        "slug": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em UI UX Pro Max Inteligência de Design.",
+        "source": "[[Repo — UI UX Pro Max Inteligência de Design]]"
+      },
+      {
+        "name": "universal-modder",
+        "slug": "rehan-remade/universal-modder",
+        "tech": "MCP",
+        "desc": "Repo rehan-remade/universal-modder (MIT, ~8,2k★, criado 30/09/2026). Funciona com Claude Code (plugin), Codex, Cursor, Gemini CLI, Copilot e OpenCode; skills no formato Agent Skills, CLI um e MCP da fal.ai.",
+        "source": "[[Repo — Universal Modder — Agente de IA para Criação de Mods em Jogos]]"
+      },
+      {
+        "name": "web-ocean",
+        "slug": "Noniv/web-ocean",
+        "tech": "WebGPU",
+        "desc": "Repo Noniv/web-ocean (MIT, ~232★, criado 16/10/2026). Demo.",
+        "source": "[[Repo — Web-Ocean — Renderizador de Oceano em WebGPU via Claude Code]]"
+      },
+      {
+        "name": "whisper-x-semantic-align",
+        "slug": "m-bain/whisper-x-semantic-align",
+        "tech": "Skill",
+        "desc": "Projeto listado em Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos.",
+        "source": "[[Repo — Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos]]"
+      },
+      {
+        "name": "wiggle-claude-skill",
+        "slug": "talknerdytome-labs/wiggle-claude-skill",
+        "tech": "Skill",
+        "desc": "Projeto listado em Wiggle Skill para Animar Logos.",
+        "source": "[[Repo — Wiggle Skill para Animar Logos]]"
+      },
+      {
+        "name": "yt-dlp",
+        "slug": "yt-dlp/yt-dlp",
+        "tech": "Skill",
+        "desc": "Projeto listado em Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos.",
+        "source": "[[Repo — Claude Video Skill Watch que Dá ao Agente a Habilidade de Assistir Vídeos]]"
+      }
+    ]
+  },
+  {
+    "name": "Scraping e automação",
+    "icon": "engrenagem",
+    "color": "azul",
+    "repos": [
+      {
+        "name": "chat-on-steroids",
+        "slug": "totec448-spec/chat-on-steroids",
+        "tech": "MCP",
+        "desc": "Projeto listado em Chat On Steroids ChatGPT com Ferramentas Locais.",
+        "source": "[[Repo — Chat On Steroids ChatGPT com Ferramentas Locais]]"
+      },
+      {
+        "name": "cli",
+        "slug": "firecrawl/cli",
+        "tech": "Skill",
+        "desc": "Automação/extração estruturada por CLI e serviço externo; não confundir com motor local de navegador. Nota histórica aponta conta/chave e API paga com franquia limitada; preço atual não revisado.",
+        "source": "[[Repo — Firecrawl Agent Scraping e Pesquisa Web]]"
+      },
+      {
+        "name": "core",
+        "slug": "openremote/core",
+        "tech": "Scraping e automação",
+        "desc": "Plataforma para conectar, monitorar e automatizar dispositivos IoT, com gerenciamento de dispositivos e provisionamento, tipos de ativos personalizados, regras, histórico, análise e dashboards.",
+        "source": "[[Repo — OpenRemote Plataforma de Gestão e Automação IoT]]"
+      },
+      {
+        "name": "crawlee",
+        "slug": "apify/crawlee",
+        "tech": "iOS",
+        "desc": "Projeto listado em Dez Repositórios Open Source para Web Scraping e Extração de Dados.",
+        "source": "[[Artigo — Artigo — Dez Repositórios Open Source para Web Scraping e Extração de Dados]]"
+      },
+      {
+        "name": "openremote",
+        "slug": "openremote/openremote",
+        "tech": "Scraping e automação",
+        "desc": "Plataforma para conectar, monitorar e automatizar dispositivos IoT, com gerenciamento de dispositivos e provisionamento, tipos de ativos personalizados, regras, histórico, análise e dashboards.",
+        "source": "[[Repo — OpenRemote Plataforma de Gestão e Automação IoT]]"
+      },
+      {
+        "name": "openreply",
+        "slug": "diwenne/openreply",
+        "tech": "iOS",
+        "desc": "Reel de @eduardojcruz, legenda \"Um Manychat de graça 🤯 — comenta 'auto' que eu mando o material\" (~2,5 mil comentários). A própria isca usa a automação que divulga.",
+        "source": "[[Post — OpenReply — Automação de Comentários e Directs Open Source para Instagram]]"
+      },
+      {
+        "name": "phonebox",
+        "slug": "ersinkoc/phonebox",
+        "tech": "Android",
+        "desc": "PhoneBox reaproveita um Android como painel de monitoramento e controle touch para Windows, Linux ou macOS.",
+        "source": "[[Repo — PhoneBox como Painel Android para Computador]]"
+      },
+      {
+        "name": "Scrapling",
+        "slug": "D4Vinci/Scrapling",
+        "tech": "iOS",
+        "desc": "Framework de scraping adaptativo que reencontra elementos quando o site muda de layout e continua coletando onde bloqueios de bot travam os outros. Substitui ScrapingBee.",
+        "source": "[[Post — 7 Repos Open Source que Substituem Ferramentas Pagas]]"
+      },
+      {
+        "name": "trypost",
+        "slug": "trypostit/trypost",
+        "tech": "MCP",
+        "desc": "TryPost é um agendador de redes sociais open source sob licença AGPL-3.0, com acesso por MCP ou API REST.",
+        "source": "[[Repo — TryPost — Agendamento de Redes Sociais por MCP e API]]"
+      }
+    ]
+  },
+  {
+    "name": "Agentes e orquestração",
+    "icon": "chip",
+    "color": "verde",
+    "repos": [
+      {
+        "name": "abacusai-bot",
+        "slug": "abacusai/abacusai-bot",
+        "tech": "Agentes e orquestração",
+        "desc": "AbacusAI Bot — Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "agency-agents",
+        "slug": "msitarzewski/agency-agents",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Biblioteca de 279 Personas de Agentes.",
+        "source": "[[Repo — agency-agents Biblioteca de 279 Personas de Agentes]]"
+      },
+      {
+        "name": "agency-agents-app",
+        "slug": "msitarzewski/agency-agents-app",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Agency Agents App Instalador Nativo de Personas de IA.",
+        "source": "[[Repo — Agency Agents App Instalador Nativo de Personas de IA]]"
+      },
+      {
+        "name": "Agent-Reach",
+        "slug": "Panniantong/Agent-Reach",
+        "tech": "Agentes e orquestração",
+        "desc": "README, docs/install.md, SECURITY.md, pyproject.toml).",
+        "source": "[[Repo — Repo — Agent Reach (Internet para Agentes)]]"
+      },
+      {
+        "name": "agenticos",
+        "slug": "vstorm-co/agenticos",
+        "tech": "Agentes e orquestração",
+        "desc": "Dellanio definiu o AgenticOS como plataforma para coordenar pessoas, projetos e agentes, com colaboração futura entre bots.",
+        "source": "[[AgenticOS — Plataforma de Gestão da Empresa]]"
+      },
+      {
+        "name": "agenticSeek",
+        "slug": "Fosowl/agenticSeek",
+        "tech": "Go",
+        "desc": "Agente AI 100% local que navega na web, escreve código e executa tarefas multi-step numa máquina só. Sem chave de API e sem assinatura.",
+        "source": "[[Post — 7 Repos Open Source que Substituem Ferramentas Pagas]]"
+      },
+      {
+        "name": "agentscope",
+        "slug": "agentscope-ai/agentscope",
+        "tech": "Python",
+        "desc": "DeepTutor é um tutor de estudos com inteligência artificial de código aberto.",
+        "source": "[[Repo — AgentScope 2.0 (Alibaba Tongyi) — Framework Python de Agentes]]"
+      },
+      {
+        "name": "Argus",
+        "slug": "Ray-lea/Argus",
+        "tech": "Rust",
+        "desc": "Gerenciador gratuito em Rust, licenciado sob AGPL-3.0, que reúne processos, desempenho, serviços, inicialização, rede e arquivos em uso.",
+        "source": "[[Repo — Argus — Gerenciador de Tarefas para Windows]]"
+      },
+      {
+        "name": "atomic-agent",
+        "slug": "AtomicBot-ai/atomic-agent",
+        "tech": "Agentes e orquestração",
+        "desc": "Documentação indicada pelo site.",
+        "source": "[[Repo — Atomic Agent — Agente Local para Desktop]]"
+      },
+      {
+        "name": "beli",
+        "slug": "onlinegill/beli",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "bothood",
+        "slug": "roqueribeiro/bothood",
+        "tech": "MCP",
+        "desc": "Stack: Nuxt 4 com SSR, Cloud Functions 2ª geração (funções ssr e api), Firestore em us-central1, Firebase Auth (Google), Zod; contrato único em shared/routes.ts gera REST, MCP (33 ferramentas na época) e.",
+        "source": "[[Bothood na Fábrica OpenBot]]"
+      },
+      {
+        "name": "buzz",
+        "slug": "block/buzz",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "central",
+        "slug": "matheusmongarde/central",
+        "tech": "MCP",
+        "desc": "Empresa operada por uma equipe de 7 chefes de IA (redes sociais, vendas, estratégia e operação), com todas as ações indo para uma fila de decisões que o dono aprova.",
+        "source": "[[Repo — Central — Equipe de Agentes de IA para a Empresa]]"
+      },
+      {
+        "name": "claude-pxl",
+        "slug": "crsolver/claude-pxl",
+        "tech": "TypeScript",
+        "desc": "Repo crsolver/claude-pxl (MIT, TypeScript, ~102★, criado 15/10/2026 — muito novo). Só Node ≥ 22.18, sem dependências.",
+        "source": "[[Repo — Claude Pxl — Pixel Art como Código para Agentes de IA]]"
+      },
+      {
+        "name": "corvo-nfse",
+        "slug": "corvo-technology/corvo-nfse",
+        "tech": "Agentes e orquestração",
+        "desc": "README, SELFHOSTING.md, docs/fiscal/limitations.md, metadados da API).",
+        "source": "[[Repo — Corvo NFS-e — API e MCP para Emitir Nota Fiscal de Serviço]]"
+      },
+      {
+        "name": "evolution-api",
+        "slug": "evolution-foundation/evolution-api",
+        "tech": "iOS",
+        "desc": "Projeto listado em Sócio IA — Agente Multiplayer no WhatsApp.",
+        "source": "[[Sócio IA — Agente Multiplayer no WhatsApp]]"
+      },
+      {
+        "name": "evolution-api",
+        "slug": "EvolutionAPI/evolution-api",
+        "tech": "iOS",
+        "desc": "Projeto listado em Sócio IA — Agente Multiplayer no WhatsApp.",
+        "source": "[[Sócio IA — Agente Multiplayer no WhatsApp]]"
+      },
+      {
+        "name": "foxmate",
+        "slug": "pooriaarab/foxmate",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "harness2",
+        "slug": "google-research/harness2",
+        "tech": "Python",
+        "desc": "Google-research/harness2: \"Recursive Agent Harnessing for an Open World\". Apache-2.0, Python, 16,8 mil estrelas, 1.553 forks, 116 issues abertas (a API conta PRs junto).",
+        "source": "[[Repo — Harness² (Google Research) agentes que melhoram o próprio harness]]"
+      },
+      {
+        "name": "Interpretable-Context-Methodology",
+        "slug": "RinDig/Interpretable-Context-Methodology",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em ICM — Método de Contexto por Etapas.",
+        "source": "[[Repo — ICM — Método de Contexto por Etapas]]"
+      },
+      {
+        "name": "invisible_dots",
+        "slug": "feder-cr/invisible_dots",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "joshu-oss",
+        "slug": "db-aeon/joshu-oss",
+        "tech": "Agentes e orquestração",
+        "desc": "Letta Agent — Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "legalize-br",
+        "slug": "danalec/legalize-br",
+        "tech": "Agentes e orquestração",
+        "desc": "Danalec/legalize-br: 198 mil leis federais (1988–2026) do LexML, no formato do projeto Legalize. Não abri.",
+        "source": "[[Repo — Leis do Brasil em Markdown (ctresb leis)]]"
+      },
+      {
+        "name": "mailcheap",
+        "slug": "marclou/mailcheap",
+        "tech": "MCP",
+        "desc": "Apresenta o MailCheap, uma aplicacao completa para gerenciar e enviar newsletters com suporte a API REST e MCP.",
+        "source": "[[Repo — Repo — MailCheap Newsletters com API e MCP]]"
+      },
+      {
+        "name": "mcp",
+        "slug": "phone-harness/mcp",
+        "tech": "MCP",
+        "desc": "Projeto listado em Phone Harness Avaliação para QA Mobile.",
+        "source": "[[Post — Post X — Phone Harness Avaliação para QA Mobile]]"
+      },
+      {
+        "name": "mika",
+        "slug": "senara-solutions/mika",
+        "tech": "Agentes e orquestração",
+        "desc": "Minds · HelloMinds — Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "moli",
+        "slug": "lexmount/moli",
+        "tech": "Rust",
+        "desc": "19,4 mil ★, 641 forks, criado em 10/08/2026, push em 18/10/2026, release v1.1.18 (17/10). Rust, licença Apache-2.0 ou MIT.",
+        "source": "[[Artigo — Repo — Moli Navegador Headless Leve em Rust para Agentes de IA]]"
+      },
+      {
+        "name": "murage",
+        "slug": "FerroxLabs/murage",
+        "tech": "Agentes e orquestração",
+        "desc": "Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "nanoclaw",
+        "slug": "nanocoai/nanoclaw",
+        "tech": "Agentes e orquestração",
+        "desc": "Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "nanoMuse",
+        "slug": "nano-muse/nanoMuse",
+        "tech": "Agentes e orquestração",
+        "desc": "Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "Octopus-SI-OS",
+        "slug": "miuuyy/Octopus-SI-OS",
+        "tech": "Rust",
+        "desc": "Projeto listado em Octopus SI OS — Arquitetura Experimental de Execução de Agentes.",
+        "source": "[[Repo — Octopus SI OS — Arquitetura Experimental de Execução de Agentes]]"
+      },
+      {
+        "name": "open-artifacts",
+        "slug": "openartifactsai/open-artifacts",
+        "tech": "Go",
+        "desc": "README e metadados lidos em 2026-12-06).",
+        "source": "[[Repo — Open Artifacts — Artefatos Editáveis para Agentes de Código]]"
+      },
+      {
+        "name": "OpenCrewBot",
+        "slug": "Studio1-OSS/OpenCrewBot",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "rome",
+        "slug": "rome-os/rome",
+        "tech": "Agentes e orquestração",
+        "desc": "Slashy — Visit Agent.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "rune",
+        "slug": "unstablebuild/rune",
+        "tech": "Agentes e orquestração",
+        "desc": "Documentação indicada pelo site.",
+        "source": "[[Post — Rune — Ambiente de Programação e Supervisão de Agentes]]"
+      },
+      {
+        "name": "runeicons",
+        "slug": "Runeicons/runeicons",
+        "tech": "React",
+        "desc": "Biblioteca aberta de ícones para produtos digitais (runeicons.com/icons, repositório , 924 estrelas e 59 forks em 2026-12-01, commit consultado 0da26cdcd739), construída sobre grid de 24 px.",
+        "source": "[[Artigo — Rune Icons — Biblioteca de Ícones em Cinco Estilos com MCP]]"
+      },
+      {
+        "name": "safe-anything",
+        "slug": "erkamyaman/safe-anything",
+        "tech": "Go",
+        "desc": "Projeto listado em Safe Anything, Scanner Estático de Código e Configurações de Agentes.",
+        "source": "[[Repo — Safe Anything, Scanner Estático de Código e Configurações de Agentes]]"
+      },
+      {
+        "name": "self-host",
+        "slug": "boxd-sh/self-host",
+        "tech": "Agentes e orquestração",
+        "desc": "Instalador apontado pelo fornecedor: — não clonado nem executado.",
+        "source": "[[Artigo — boxd MicroVMs Persistentes para Agentes]]"
+      },
+      {
+        "name": "TecAdRiseBot",
+        "slug": "tecadrise-ai/TecAdRiseBot",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "treg",
+        "slug": "superdesigndev/treg",
+        "tech": "Agentes e orquestração",
+        "desc": "O Treg se apresenta como “OpenRouter for agent tools”. Reúne dois produtos.",
+        "source": "[[Repo — Treg APIs e Ferramentas sob Demanda para Agentes]]"
+      },
+      {
+        "name": "vory",
+        "slug": "matt0975/vory",
+        "tech": "Agentes e orquestração",
+        "desc": "Projeto listado em Radar Scout Mapa de Nomes dos Agentes.",
+        "source": "[[Artigo — Radar Scout Mapa de Nomes dos Agentes]]"
+      },
+      {
+        "name": "youtube-automation-agent",
+        "slug": "darkzOGx/youtube-automation-agent",
+        "tech": "Hermes",
+        "desc": "Projeto listado em AgentTube Canal de YouTube Automatizado.",
+        "source": "[[Repo — AgentTube Canal de YouTube Automatizado]]"
+      }
+    ]
+  },
+  {
+    "name": "Infra, dev e self-hosted",
+    "icon": "servidor",
+    "color": "ocre",
+    "repos": [
+      {
+        "name": "android2linux",
+        "slug": "android2linux/android2linux",
+        "tech": "Android",
+        "desc": "Não é controle de Android por agente: o Android é substituído.",
+        "source": "[[Repo — Android2Linux — Android Virando Linux de Bolso]]"
+      },
+      {
+        "name": "asimov-1",
+        "slug": "asimovinc/asimov-1",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "Projeto de hardware indicado pela documentação.",
+        "source": "[[Artigo — Artigo — Robôs — Asimov 1 da Menlo Research]]"
+      },
+      {
+        "name": "baguette",
+        "slug": "tddworks/baguette",
+        "tech": "Android",
+        "desc": "Projeto listado em Controle de Simuladores e Celulares por Agente de IA.",
+        "source": "[[Repo — Controle de Simuladores e Celulares por Agente de IA]]"
+      },
+      {
+        "name": "box-plugin",
+        "slug": "simular-ai/box-plugin",
+        "tech": "Plugin",
+        "desc": "O repositório público simular-ai/box-plugin contém integrações e instalador; isso não comprova publicação de toda a infraestrutura ou autohospedagem do desktop. A página corporativa apresenta o Box como beta.",
+        "source": "[[Artigo — Box by Simular Desktop na Nuvem para Agentes]]"
+      },
+      {
+        "name": "boxlite",
+        "slug": "boxlite-ai/boxlite",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "BoxLite Cloud oferece microVMs Linux programáveis por API e SDK para builds, testes isolados e previews; pode preservar arquivos entre paradas e retomadas.",
+        "source": "[[Artigo — BoxLite e MicroVMs para Agentes]]"
+      },
+      {
+        "name": "clara",
+        "slug": "sherwinvishesh/clara",
+        "tech": "MCP",
+        "desc": "O Clara mantém o quadro em arquivos Markdown no próprio repositório, com histórico de acréscimos mesclado pelo Git e painel web local.",
+        "source": "[[Repo — Clara — Quadro em Markdown para Equipes com Agentes de Código]]"
+      },
+      {
+        "name": "cli-printing-press",
+        "slug": "mvanhorn/cli-printing-press",
+        "tech": "Skill",
+        "desc": "Projeto listado em Printing Press Sites e APIs Viram CLI para Agentes.",
+        "source": "[[Repo — Printing Press Sites e APIs Viram CLI para Agentes]]"
+      },
+      {
+        "name": "coolify",
+        "slug": "coollabsio/coolify",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "Vercel / Heroku / Netlify.",
+        "source": "[[Post — 7 Repos Open Source que Substituem Ferramentas Pagas]]"
+      },
+      {
+        "name": "datacat",
+        "slug": "replit/datacat",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "O DataCat reúne métricas, logs, rastreamento distribuído, painéis, mapa de hosts e alertas na infraestrutura do usuário.",
+        "source": "[[Repo — DataCat da Replit para Observabilidade Auto-Hospedada]]"
+      },
+      {
+        "name": "Deblank",
+        "slug": "anpl-code/Deblank",
+        "tech": "Rust",
+        "desc": "Anpl-code/Deblank: 23 estrelas, MIT, 03/2026. \"Minificador reversível de código para IA\": tira o formato do prompt e restaura na resposta. API Flask, Dockerfile, tree-sitter e Uncrustify (GPL, externo).",
+        "source": "[[Paper — Paper — The Hidden Cost of Readability]]"
+      },
+      {
+        "name": "DeskcommCRM",
+        "slug": "melgarafael/DeskcommCRM",
+        "tech": "TypeScript",
+        "desc": "CRM de vendas com IA, open source e self-hosted, focado em WhatsApp. Desenvolvido em parceria com a HostGator (há link de afiliado no README).",
+        "source": "[[Artigo — DeskcommCRM CRM Open Source com Agentes de IA e WhatsApp]]"
+      },
+      {
+        "name": "docker-android",
+        "slug": "HQarroum/docker-android",
+        "tech": "Android",
+        "desc": "Projeto listado em Docker Android Emulador em Container.",
+        "source": "[[Repo — Docker Android Emulador em Container]]"
+      },
+      {
+        "name": "garimpo",
+        "slug": "matheusmongarde/garimpo",
+        "tech": "iOS",
+        "desc": "Funil completo: encontra negócios no Google Maps, gera site-prévia com o nome de cada um, conversa por WhatsApp e cobra por Pix, Mercado Pago, Stripe ou Asaas.",
+        "source": "[[Repo — Garimpo — Prospecção do Google Maps ao Pix]]"
+      },
+      {
+        "name": "gsd-core",
+        "slug": "open-gsd/gsd-core",
+        "tech": "Skill",
+        "desc": "Situação atual: o README do repo diz \"GSD Has Moved\" — o repositório não é mais a casa ativa; o projeto continua como GSD Core em (10.359 estrelas, MIT, push em 2026-10-10, descrição \"Git. Ship. Done - Core\").",
+        "source": "[[Repo — GSD Get Shit Done Stack de Planejamento e Execução]]"
+      },
+      {
+        "name": "headroom",
+        "slug": "headroomlabs-ai/headroom",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "A fábrica usa hoje o Headroom (headroomlabs-ai/headroom, ~75k★, Apache-2.0) como proxy de economia de tokens.",
+        "source": "[[Avaliação do RTK na Economia de Tokens da Fábrica]]"
+      },
+      {
+        "name": "jev-social",
+        "slug": "socai-io/jev-social",
+        "tech": "iOS",
+        "desc": "Existem forks com o mesmo nome (por exemplo de usuários pessoais); o repositório de origem é socai-io/jev-social.",
+        "source": "[[Repo — Jev Social — Buscador de Pessoas e Redes Sociais]]"
+      },
+      {
+        "name": "jevgrep",
+        "slug": "dzhng/jevgrep",
+        "tech": "Go",
+        "desc": "CLI jg: o agente pergunta o que o código faz e recebe arquivos relevantes, pistas de leitura e trechos literais no stdout.",
+        "source": "[[Repo — jevgrep Busca Semântica de Código]]"
+      },
+      {
+        "name": "matrix",
+        "slug": "dellanio/matrix",
+        "tech": "iOS",
+        "desc": "Coletor inventarioservidor.py inclui o bloco matrix (processo, versão publicada × main, GitHub, autostart, nomes de env). Coletor confirmado; tela pendente (card t9f518732).",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "millionsend",
+        "slug": "MillionSend/millionsend",
+        "tech": "Docker",
+        "desc": "Plataforma autohospedável para e-mails transacionais e campanhas, executada com Docker e PostgreSQL e usando a conta Amazon SES do operador.",
+        "source": "[[Repo — MillionSend — Alternativa ao Resend com Amazon SES]]"
+      },
+      {
+        "name": "MiroFish",
+        "slug": "666ghj/MiroFish",
+        "tech": "iOS",
+        "desc": "Motor de inteligência de enxame para previsão de cenários através da simulação de sociedades virtuais com múltiplos agentes.",
+        "source": "[[Repo — MiroFish Motor de Inteligência de Enxame para Prever Qualquer Coisa via Agentes Simulando Sociedade]]"
+      },
+      {
+        "name": "omniget",
+        "slug": "OpenSelena/omniget",
+        "tech": "Rust",
+        "desc": "Aplicativo gratuito e aberto para Windows, macOS e Linux, construído com Tauri 2, Rust e Svelte. Reúne download, organização e ferramentas de estudo.",
+        "source": "[[Repo — OmniGet Downloads Organização e Estudo]]"
+      },
+      {
+        "name": "OpenBB",
+        "slug": "OpenBB-finance/OpenBB",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "Plataforma open de dados financeiros para analistas, quants e AI agents. Dados de mercado, fundamentalistas e alternativos num lugar só. Substitui terminal Bloomberg.",
+        "source": "[[Post — 7 Repos Open Source que Substituem Ferramentas Pagas]]"
+      },
+      {
+        "name": "OpenSpec",
+        "slug": "Fission-AI/OpenSpec",
+        "tech": "Skill",
+        "desc": "Repo inteiro com CLI em Node (@fission-ai/openspec, exige Node.js 20.19+): npm install -g @fission-ai/openspec@latest, depois openspec init no projeto.",
+        "source": "[[Repo — OpenSpec Spec Driven Development por Mudanças]]"
+      },
+      {
+        "name": "OpenWA",
+        "slug": "rmyndharis/OpenWA",
+        "tech": "TypeScript",
+        "desc": "\"API Gateway de WhatsApp grátis, open source e self-hosted\". 16 mil estrelas, 3.741 forks, MIT, TypeScript (NestJS, Node 22). Criado em 2026-02-02, commits diários (último em 21/10).",
+        "source": "[[Repo — OpenWA (gateway de WhatsApp não oficial)]]"
+      },
+      {
+        "name": "picoclaw",
+        "slug": "sipeed/picoclaw",
+        "tech": "Go",
+        "desc": "Repo sipeed/picoclaw: MIT, Go, ~30k★, criado fev/2026, push 15/10/2026 (muito ativo). Feito pela Sipeed (fabricante chinesa de placas RISC-V/câmeras).",
+        "source": "[[Repo — PicoClaw — Assistente de IA em Go para Placas de US$ 10]]"
+      },
+      {
+        "name": "pinky",
+        "slug": "DIYgod/pinky",
+        "tech": "Android",
+        "desc": "Pinky propõe conectar agentes compatíveis com MCP a celulares Android e iPhone para observar a tela, tocar, digitar e navegar.",
+        "source": "[[Repo — Pinky Operador de Celular por Agente e MCP]]"
+      },
+      {
+        "name": "preflight",
+        "slug": "preflightsh/preflight",
+        "tech": "Go",
+        "desc": "CLI em Go sob licença MIT (v1.2.0, 97 estrelas em 2026-11-30) que verifica prontidão para produção antes do deploy.",
+        "source": "[[Repo — Preflight.sh — Checklist Estático e de Rede Pré-Deploy]]"
+      },
+      {
+        "name": "TokenEconomizer",
+        "slug": "microsoft/TokenEconomizer",
+        "tech": "iOS",
+        "desc": "Plugin TokenEconomizer de controle de custo por sessão em repositórios de código.",
+        "source": "[[Repo — TokenEconomizer — Economia em Agentes de Código]]"
+      },
+      {
+        "name": "understudy",
+        "slug": "arvoreeducacao/understudy",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "Framework open-source pra criar 'coworkers de IA' que vivem num PC Linux inteiro, aprendem tarefas por observação, e executam 24/7 de forma autônoma.",
+        "source": "[[Repo — Understudy Agentes que Aprendem Te Observando]]"
+      },
+      {
+        "name": "vaultwarden",
+        "slug": "dani-garcia/vaultwarden",
+        "tech": "Infra, dev e self-hosted",
+        "desc": "Cofre de senhas Vaultwarden auto-hospedado no MiniPC, acessível por HTTPS via Tailscale Serve somente na tailnet, sem exposição pública por Funnel.",
+        "source": "[[Vaultwarden — Cofre de Senhas Local no MiniPC]]"
+      },
+      {
+        "name": "Vela",
+        "slug": "PimpinPumpkin/Vela",
+        "tech": "Android",
+        "desc": "App Android de mapas e navegação sem Google Play Services (\"o NewPipe do Google Maps\"). O mapa de fundo é aberto (OpenFreeMap + MapLibre).",
+        "source": "[[Repo — Vela Mapas Android sem Google (MapLibre)]]"
+      },
+      {
+        "name": "xtool",
+        "slug": "xtool-org/xtool",
+        "tech": "Swift",
+        "desc": "Ferramenta CLI open source (MIT) para construir, assinar e instalar aplicativos iOS a partir de projetos SwiftPM.",
+        "source": "[[Repo — Repo — xtool de Construção de Apps iOS por Agentes]]"
+      }
+    ]
+  },
+  {
+    "name": "Segurança e eng. reversa",
+    "icon": "escudo",
+    "color": "coral",
+    "repos": [
+      {
+        "name": "angr",
+        "slug": "angr/angr",
+        "tech": "iOS",
+        "desc": "Plataforma de análise binária, incluindo execução simbólica.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "Apktool",
+        "slug": "iBotPeaches/Apktool",
+        "tech": "iOS",
+        "desc": "Decodificação de recursos de APK e reconstrução do pacote.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "ARTEX",
+        "slug": "Autumn-27/ARTEX",
+        "tech": "Segurança e eng. reversa",
+        "desc": "O endereço do projeto original retornou HTTP 404 na consulta à API do GitHub em 2026-11-29.",
+        "source": "[[Repo — ARTEX Original Autumn-27 Registro Histórico]]"
+      },
+      {
+        "name": "ARTEX",
+        "slug": "BaaRai/ARTEX",
+        "tech": "Segurança e eng. reversa",
+        "desc": "O repositório citado na nota de outubro retornou 404 em 27/11/2026; o da BaaRai se apresenta como continuação comunitária do projeto original.",
+        "source": "[[Repo — ARTEX da BaaRai — Continuação Comunitária e Termos de Uso]]"
+      },
+      {
+        "name": "ARTEX",
+        "slug": "trhhubsd/ARTEX",
+        "tech": "Go",
+        "desc": "O repositório citado na nota de outubro retornou 404 em 27/11/2026; o da BaaRai se apresenta como continuação comunitária do projeto original.",
+        "source": "[[Repo — ARTEX da BaaRai — Continuação Comunitária e Termos de Uso]]"
+      },
+      {
+        "name": "awesome-ai-reverse-engineering",
+        "slug": "zhuyansen/awesome-ai-reverse-engineering",
+        "tech": "iOS",
+        "desc": "Catálogo de ferramentas de IA para engenharia reversa. A descrição do repositório anuncia 122 repos lidos e classificados; quantidade e avaliações são declarações do curador, não auditoria independente.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "awesome-reverse-engineering",
+        "slug": "morluto/awesome-reverse-engineering",
+        "tech": "iOS",
+        "desc": "Seleção do projeto morluto, organizada por tarefa: binários, apps, firmware, formatos e protocolos.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "bla",
+        "slug": "qybaihe/bla",
+        "tech": "Python",
+        "desc": "CLI + servidor MCP (npm bla-agents, licença MIT, TypeScript) que \"envenena\" artefatos distribuídos — JS de navegador, Electron (.asar), Python, WebAssembly, .dex, .dll, ELF, Safetensors/GGUF, SQLite.",
+        "source": "[[Repo — BLA — Defesa Contra Engenharia Reversa por IA]]"
+      },
+      {
+        "name": "cmdwatch",
+        "slug": "dellanio/cmdwatch",
+        "tech": "Segurança e eng. reversa",
+        "desc": "O README do é o padrão que eu copiaria. O que ele faz certo, na ordem.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "Decepticon",
+        "slug": "BitterSecurity/Decepticon",
+        "tech": "Go",
+        "desc": "Decepticon é um agente autônomo de Red Team (ataque simulado autorizado) de código aberto.",
+        "source": "[[2026-12-08-repo-decepticon-agente-autonomo-de-red-team]]"
+      },
+      {
+        "name": "dnSpy",
+        "slug": "dnSpyEx/dnSpy",
+        "tech": "iOS",
+        "desc": "DnSpyEx — continuação comunitária do dnSpy, com depuração e edição de assemblies .NET.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "face-liveness-python",
+        "slug": "gpscorreia/face-liveness-python",
+        "tech": "Python",
+        "desc": "O que é: um jogo/MVP em Python que abre a webcam e pede desafios aleatórios (\"PISQUE\", virar a cabeça) com 15 s por rodada, somando pontos. É um projeto de estudo, não um produto.",
+        "source": "[[Repo — face-liveness-python Prova de Vida com Desafios Faciais]]"
+      },
+      {
+        "name": "fingerprintjs",
+        "slug": "fingerprintjs/fingerprintjs",
+        "tech": "TypeScript",
+        "desc": "Biblioteca TypeScript client-side (pacote @fingerprintjs/fingerprintjs, 28,8 mil estrelas em 2026-11-30) que calcula um visitorId a partir de atributos do navegador, sem cookies nem localStorage.",
+        "source": "[[Repo — FingerprintJS — Identificação de Navegador sem Cookies e Limites Reais]]"
+      },
+      {
+        "name": "frida",
+        "slug": "frida/frida",
+        "tech": "iOS",
+        "desc": "Instrumentação dinâmica para observar/intervir em processos em execução.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "ghidra",
+        "slug": "NationalSecurityAgency/ghidra",
+        "tech": "iOS",
+        "desc": "Framework de engenharia reversa, incluindo desmontagem e decompilação.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "GhidraMCP",
+        "slug": "LaurieWired/GhidraMCP",
+        "tech": "iOS",
+        "desc": "Servidor MCP para operar o Ghidra a partir de agentes.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "google-qr-sms-helper",
+        "slug": "havenicec/google-qr-sms-helper",
+        "tech": "Segurança e eng. reversa",
+        "desc": "Projeto listado em Google QR SMS Helper — verificação QR do Google volta para SMS.",
+        "source": "[[Repo — Google QR SMS Helper — verificação QR do Google volta para SMS]]"
+      },
+      {
+        "name": "higgsfield",
+        "slug": "higgsfield-ai/higgsfield",
+        "tech": "Segurança e eng. reversa",
+        "desc": "Repo higgsfield-ai/higgsfield (Apache-2.0, ~6k★). Projeto open source da empresa hoje conhecida pelo app de vídeo com IA Higgsfield.",
+        "source": "[[Repo — Higgsfield Avaliação e Descarte para Treino Distribuído]]"
+      },
+      {
+        "name": "ida-pro-mcp",
+        "slug": "mrexodia/ida-pro-mcp",
+        "tech": "iOS",
+        "desc": "Integração MCP entre agentes e IDA Pro; não fornece licença do IDA.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "ILSpy",
+        "slug": "icsharpcode/ILSpy",
+        "tech": "iOS",
+        "desc": "Decompilador e navegador de assemblies .NET.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "ImHex",
+        "slug": "WerWolv/ImHex",
+        "tech": "iOS",
+        "desc": "Editor hexadecimal com linguagem de padrões para interpretar estruturas de dados.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "jadx",
+        "slug": "skylot/jadx",
+        "tech": "iOS",
+        "desc": "Decompilação de DEX para representação Java; não garante recuperar o projeto original.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "lynis",
+        "slug": "cisofy/lynis",
+        "tech": "Segurança e eng. reversa",
+        "desc": "Lynis é uma ferramenta de auditoria local para Linux, macOS, BSD e outros sistemas UNIX. Examina o sistema e fornece alertas e recomendações para reforçar a segurança (hardening).",
+        "source": "[[Repo — Lynis — Auditoria de Segurança e Hardening de Sistemas]]"
+      },
+      {
+        "name": "memory-bridge",
+        "slug": "dellanio/memory-bridge",
+        "tech": "Hermes",
+        "desc": "Código público em (branch main), GitHub Pages servindo docs/ em (política de privacidade em /privacy.html, exigida pela loja).",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "mitmproxy",
+        "slug": "mitmproxy/mitmproxy",
+        "tech": "iOS",
+        "desc": "Proxy interativo de inspeção de tráfego HTTP/HTTPS; depende da configuração e confiança de certificados dos clientes.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "n8n-workflows",
+        "slug": "Zie619/n8n-workflows",
+        "tech": "n8n",
+        "desc": "Provável origem (não confirmada como a do post): (~55,8 mil estrelas). Licença e segurança dos fluxos não verificadas; não importar sem revisão.",
+        "source": "[[Post — Post X — Coleção de 2053 Workflows n8n]]"
+      },
+      {
+        "name": "omi",
+        "slug": "BasedHardware/omi",
+        "tech": "Android",
+        "desc": "Plataforma com aplicativo de celular (Flutter, Android/iOS), aplicativos de desktop, wearable e backend. O projeto declara captura de tela e conversas, transcrição, resumos, tarefas e consulta por chat.",
+        "source": "[[Repo — Omi — Acompanhamento da Vida Pessoal e Captura para o Second Brain]]"
+      },
+      {
+        "name": "OpenUU",
+        "slug": "onekb/OpenUU",
+        "tech": "Segurança e eng. reversa",
+        "desc": "O OpenUU permite exibir uma única janela remota ao lado dos aplicativos locais e oferece também um modo de tela cheia.",
+        "source": "[[Post — OpenUU para Acesso Remoto a Uma Janela]]"
+      },
+      {
+        "name": "pentagi",
+        "slug": "vxcontrol/pentagi",
+        "tech": "iOS",
+        "desc": "Sistema open source e self-hosted de agentes para testes de intrusão autorizados. O usuário define alvo e objetivo; agentes planejam, executam ferramentas, analisam resultados e produzem relatórios.",
+        "source": "[[Repo — PentAGI Pentest Multiagente]]"
+      },
+      {
+        "name": "radare2",
+        "slug": "radareorg/radare2",
+        "tech": "iOS",
+        "desc": "Framework e ferramentas de engenharia reversa pelo terminal.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "raddebugger",
+        "slug": "EpicGames/raddebugger",
+        "tech": "iOS",
+        "desc": "RAD Debugger — depurador gráfico nativo de modo usuário.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "rea",
+        "slug": "morluto/rea",
+        "tech": "Android",
+        "desc": "Reverse Engineer Anything — CLI/MCP que conecta agentes a motores de análise de binários, aplicativos e runtime. Não inclui automaticamente todos os motores.",
+        "source": "[[Artigo — REA — Análise de APK Android com Evidências]]"
+      },
+      {
+        "name": "rea-video",
+        "slug": "JuneYaooo/rea-video",
+        "tech": "Segurança e eng. reversa",
+        "desc": "Repo JuneYaooo/rea-video conferido em 2026-11-06: 3005 estrelas, Apache-2.0, criado 29/10, push 06/11, sem release.",
+        "source": "[[Post — Post X — REA-Video e Craft Anything para Engenharia Reversa de Vídeo e Web]]"
+      },
+      {
+        "name": "rizin",
+        "slug": "rizinorg/rizin",
+        "tech": "iOS",
+        "desc": "Framework de engenharia reversa, derivado do radare2.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      },
+      {
+        "name": "robin",
+        "slug": "apurvsinghgautam/robin",
+        "tech": "Python",
+        "desc": "Ferramenta Python de pesquisa OSINT que usa LLM para refinar consultas, filtrar resultados e sintetizar informações coletadas.",
+        "source": "[[Repo — Robin Para Pesquisa OSINT na Dark Web]]"
+      },
+      {
+        "name": "roqueos-shield",
+        "slug": "roqueribeiro/roqueos-shield",
+        "tech": "Segurança e eng. reversa",
+        "desc": "Varredura contínua, triagem IA e AI Fix Bundle; investigação opcional. Apache-2.0, alpha; modelos/infraestrutura podem custar. Só documentação, não instalado/testado.",
+        "source": "[[Repo — RoqueShield Segurança Contínua e AI Fix Bundle]]"
+      },
+      {
+        "name": "rtk",
+        "slug": "rtk-ai/rtk",
+        "tech": "Rust",
+        "desc": "Repo rtk-ai/rtk, ~83k★, criado jan/2026, muito ativo. Binário único em Rust, 100+ comandos suportados, < 10 ms de overhead.",
+        "source": "[[Avaliação do RTK na Economia de Tokens da Fábrica]]"
+      },
+      {
+        "name": "x64dbg",
+        "slug": "x64dbg/x64dbg",
+        "tech": "iOS",
+        "desc": "Depurador de modo usuário para Windows.",
+        "source": "[[Índice de Ferramentas de Engenharia Reversa REA]]"
+      }
+    ]
+  },
+  {
+    "name": "Memória, OCR e Second Brain",
+    "icon": "livro",
+    "color": "azul",
+    "repos": [
+      {
+        "name": "basic-memory",
+        "slug": "basicmachines-co/basic-memory",
+        "tech": "MCP",
+        "desc": "Markdown e acesso por MCP.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "Code-Format-Transformer",
+        "slug": "pdfCN/Code-Format-Transformer",
+        "tech": "Rust",
+        "desc": "PdfCN/Code-Format-Transformer: versão original do paper, 6 estrelas, sem licença. Uncrustify e YAPF. O paper diz 100% de equivalência de AST no McEval e 76 ms por amostra.",
+        "source": "[[Paper — Paper — The Hidden Cost of Readability]]"
+      },
+      {
+        "name": "cognee",
+        "slug": "topoteretes/cognee",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Memória conectada e grafos.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "documenso",
+        "slug": "documenso/documenso",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Assinatura de contratos com trilha de auditoria completa. Roda num servidor só, sem taxa por usuário. Substitui DocuSign.",
+        "source": "[[Repo — Documenso Assinatura Eletrônica e API de Documentos]]"
+      },
+      {
+        "name": "escola-no-zap",
+        "slug": "dellanio/escola-no-zap",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Documentos do produto: docs/PRODUTO.md, docs/PLANO.md, docs/ISOLAMENTO.md.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "FERAL-AI",
+        "slug": "FERAL-AI/FERAL-AI",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Assistente pessoal local com memória SQLite, modelos locais ou remotos e integração de ferramentas e dispositivos. Repositório: Licença Apache-2.0 consultada.",
+        "source": "[[Repo — FERAL AI Assistente Pessoal Local e Memória Sincronizada]]"
+      },
+      {
+        "name": "graphiti",
+        "slug": "getzep/graphiti",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Relações e evolução temporal.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "helix-foundry",
+        "slug": "HelixDB/helix-foundry",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Veredito: monitorar; não instalar na fábrica agora, nem trocar Mem0/Supermemory/vault ou arquitetura do DataChat.",
+        "source": "[[Helix Foundry Second Brain para Empresas]]"
+      },
+      {
+        "name": "investimento-imobiliario",
+        "slug": "dellanio/investimento-imobiliario",
+        "tech": "TypeScript",
+        "desc": "Verificar remoto: gh api repos/dellanio/investimento-imobiliario/branches --paginate; testes no ambiente: node nodemodules/typescript/bin/tsc --noEmit --incremental false e DATABASEURL=pglite:memory node.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "karakeep",
+        "slug": "karakeep-app/karakeep",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Captura e biblioteca pessoal.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "kensaku",
+        "slug": "yjid/kensaku",
+        "tech": "MCP",
+        "desc": "Buscador e launcher local para Windows, macOS e Linux. Indexa nomes e conteúdo de documentos, código e texto de screenshots por OCR, combinando busca textual, fuzzy e semântica.",
+        "source": "[[Artigo — Repo — Kensaku Busca Local com OCR e MCP]]"
+      },
+      {
+        "name": "leis",
+        "slug": "ctresb/leis",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Criado em 2026-10-15, ativo (push em 21/10), 454 estrelas, 53 forks, 0 issues. Cerca de 1,8 GB só de textos. Os 27 GB de HTML e PDF de origem ficam fora do repositório.",
+        "source": "[[Repo — Leis do Brasil em Markdown (ctresb leis)]]"
+      },
+      {
+        "name": "LightRAG",
+        "slug": "HKUDS/LightRAG",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Recuperação com grafos e vetores.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "linkwarden",
+        "slug": "linkwarden/linkwarden",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Preservação de páginas.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "markitdown",
+        "slug": "microsoft/markitdown",
+        "tech": "Python",
+        "desc": "Ferramenta Python da Microsoft para converter documentos em Markdown destinado a LLMs e pipelines de análise. Busca preservar títulos, listas, tabelas e links, mas não reproduzir fielmente o layout visual.",
+        "source": "[[Repo — MarkItDown para Conversão de Documentos em Markdown]]"
+      },
+      {
+        "name": "meilisearch",
+        "slug": "meilisearch/meilisearch",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "mem0",
+        "slug": "mem0ai/mem0",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Memória persistente.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "MemOS",
+        "slug": "MemTensor/MemOS",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "MinerU",
+        "slug": "opendatalab/MinerU",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Extração de documentos complexos.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "neo4j",
+        "slug": "neo4j/neo4j",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "opendataloader-bench",
+        "slug": "opendataloader-project/opendataloader-bench",
+        "tech": "iOS",
+        "desc": "Benchmark dos próprios autores.",
+        "source": "[[Repo — OpenDataLoader PDF — Extração Estruturada e Acessibilidade]]"
+      },
+      {
+        "name": "opendataloader-pdf",
+        "slug": "opendataloader-project/opendataloader-pdf",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em OpenDataLoader PDF — Extração Estruturada e Acessibilidade.",
+        "source": "[[Repo — OpenDataLoader PDF — Extração Estruturada e Acessibilidade]]"
+      },
+      {
+        "name": "PageIndex",
+        "slug": "VectifyAI/PageIndex",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Navegação hierárquica em documentos.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "paperless-ngx",
+        "slug": "paperless-ngx/paperless-ngx",
+        "tech": "OCR",
+        "desc": "Arquivo documental e OCR.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "pgvector",
+        "slug": "pgvector/pgvector",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Busca vetorial no Postgres.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "RAG-Anything",
+        "slug": "HKUDS/RAG-Anything",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Repo HKUDS/RAG-Anything (MIT, ~23,7k★, ativo em out/2026), da equipe do LightRAG (Universidade de Hong Kong).",
+        "source": "[[Repo — RAG-Anything e Ideia de Negócio de Conferência de Contratos em Saúde]]"
+      },
+      {
+        "name": "restic",
+        "slug": "restic/restic",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "second-brain",
+        "slug": "dellanio/second-brain",
+        "tech": "Go",
+        "desc": "Verificado: conferi o mesclado e presente na main remota.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "second-brain-agent",
+        "slug": "kuanhoong/second-brain-agent",
+        "tech": "Python",
+        "desc": "Repo: (MIT, 1★, um commit em 05/09/2026, ~520 linhas Python — demo de palestra).",
+        "source": "[[Artigo — Your Second Brain Should Maintain Itself]]"
+      },
+      {
+        "name": "second-brain-sync",
+        "slug": "dellanio/second-brain-sync",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Aprovado e implementado no produtor · Mem0: o foi mesclado. O produtor passou a identificar a origem Mem0 quando há evidência, base para a tag mem0 no fluxo de novas notas.",
+        "source": "[[Notebook Dell-ryzen — Inventário]]"
+      },
+      {
+        "name": "semantica",
+        "slug": "semantica-agi/semantica",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Monta um grafo de conhecimento a partir de documentos, PDFs, bancos SQL (inclui Oracle), Databricks/Snowflake/SAP, Git e e-mail, guardando a origem de cada fato (W3C PROV-O).",
+        "source": "[[Repo — Semantica — Grafo de Conhecimento Auditável]]"
+      },
+      {
+        "name": "sqlite-vec",
+        "slug": "asg017/sqlite-vec",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Busca vetorial no SQLite.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "supermemory",
+        "slug": "supermemoryai/supermemory",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Investigação consultou , aberta, com relatos de falhas nativas em 0.0.8. É evidência de classe relacionada, NÃO confirmação da causa do nosso ExitCode132 nem justificativa para alterar flags de GC/memória.",
+        "source": "[[MiniFabrica — Goal de Migração de Serviços]]"
+      },
+      {
+        "name": "syncthing",
+        "slug": "syncthing/syncthing",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Projeto listado em Vinte Ferramentas para Memória Conectada e Second Brain.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "tencentdb-agent-memory",
+        "slug": "TencentCloud/tencentdb-agent-memory",
+        "tech": "Hermes",
+        "desc": "Projeto listado em TencentDB Agent Memory Hub de Memória por Proxy para Agentes.",
+        "source": "[[Repo — TencentDB Agent Memory Hub de Memória por Proxy para Agentes]]"
+      },
+      {
+        "name": "unstructured",
+        "slug": "Unstructured-IO/unstructured",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Extração estruturada.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      },
+      {
+        "name": "watchfiles",
+        "slug": "samuelcolvin/watchfiles",
+        "tech": "Memória, OCR e Second Brain",
+        "desc": "Detecção de alterações.",
+        "source": "[[Artigo — Vinte Ferramentas para Memória Conectada e Second Brain]]"
+      }
+    ]
+  }
+]

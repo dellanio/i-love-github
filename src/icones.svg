@@ -1,0 +1,29 @@
+<symbol id="rose" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.3"/><path d="m12 1.6 2.3 8.1 7.8 2.3-7.8 2.2-2.3 8.1-2.3-8.1L2 12l7.7-2.3Z"/><path d="m12 4 0 8 2-2M20 12h-8l2 2M12 20v-8l-2 2M4 12h8l-2-2"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="m2.5 5 6-2.5 7 3 6-2.5v16l-6 2.5-7-3-6 2.5zM8.5 2.5v16m7-13v16"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 20 3.8 12.3C-1.2 6.6 6.2-.3 12 6.8c5.8-7.1 13.2-.2 8.2 5.5Z"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="2.3"/></symbol>
+<symbol id="plusicon" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="minusicon" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M9 4H4v16h16v-5M13 3h8v8m0-8L10 14"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path d="M8 12V6a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 1 1 3 0v7-6a1.5 1.5 0 0 1 3 0v7-3a1.5 1.5 0 0 1 3 0v6c0 3-2 6-5 7H10c-2-1-3-3-4-4l-3-4a1.6 1.6 0 0 1 2.5-2z"/></symbol>
+<symbol id="rede" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.6"/><circle cx="5" cy="18" r="2.6"/><circle cx="19" cy="18" r="2.6"/><path d="m10.8 7.4-4.6 8.2m7-8.2 4.6 8.2M8 18h8"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 1h5"/></symbol>
+<symbol id="cubo" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 10 9-5m-9 5L3 7m9 5v10m-5-17 9 5"/></symbol>
+<symbol id="pena" viewBox="0 0 24 24"><path d="m3 21 3-9L17 2l5 5-10 11zM6 12l6 6m-9 3 6-6m6-11 5 5"/></symbol>
+<symbol id="escudo" viewBox="0 0 24 24"><path d="m12 2 8 3v6q-.5 7-8 11Q4.5 18 4 11V5zM8 12l3 3 5-6"/></symbol>
+<symbol id="livro" viewBox="0 0 24 24"><path d="M2 4q5-2 10 2 5-4 10-2v15q-6-2-10 2-4-4-10-2zm10 2v15M5 8l4 1m6 0 4-1"/></symbol>
+<symbol id="onda" viewBox="0 0 24 24"><path d="M2 11v2m4-6v10m4-15v20m4-17v14m4-11v8m4-5v2"/></symbol>
+<symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M8 2v3m8-3v3M8 19v3m8-3v3M2 8h3m-3 8h3m14-8h3m-3 8h3"/></symbol>
+<symbol id="engrenagem" viewBox="0 0 24 24"><path d="M4 6h11l-3-3m3 3-3 3m8 9H9l3 3m-3-3 3-3M3 9v5m18-4v5"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="6" r="2"/></symbol>
+<symbol id="servidor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="1.6"/><rect x="3" y="14" width="18" height="7" rx="1.6"/><path d="M6 6.5h2m-2 11h2m4-11h6m-6 11h6"/></symbol>
+<symbol id="camadas" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zm-9 10 9 5 9-5m-18 5 9 5 9-5"/></symbol>
+<symbol id="bussola" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="m16.8 7.2-3.2 6.4-6.4 3.2 3.2-6.4Z"/></symbol>
+
+<symbol id="engraved-heart" viewBox="0 0 44 38">
+ <path class="heart-ink" d="M22 35.2C17.7 32.3 5.9 24.2 2.7 15.7.1 9.3 2.5 3.6 8.5 2.2c5-1.2 10.1 1.4 13.4 7C25.1 4.1 29.7.9 35.1 2.1c5.8 1.1 8.4 6.1 7.1 11.5-1.8 7.2-12.3 16.1-20.2 21.6Z"/>
+ <g class="heart-etch"><path d="M24 30.5c6.7-4.4 11.2-9.6 13.3-14.1m-8.6 8.8c4.2-3.6 7-7.4 8.6-11.2m-7.2 7.5c3.3-3 5.3-6.1 6.5-9.3m-3.9 4.4c1.5-1.9 2.4-3.6 3-5.4M8.2 18.6c1.9 3.9 5.7 7.6 10.2 10.7m-6.7-5c1.1 1.6 2.6 3 4.3 4.2"/></g>
+ <path class="heart-light" d="M5.5 11.4c0-3.6 1.8-6 4.8-6.2m2.3.1 1.9.7"/>
+</symbol>
