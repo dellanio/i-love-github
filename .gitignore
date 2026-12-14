@@ -40,7 +40,7 @@ Desktop.ini
 
 # 5. Capturas de verificacao, planejamentos internos e rascunhos
 verificacao/
-docs/
+docs/superpowers/
 ilustracao.png
 mapa-refinado.png
 *-paises.png
@@ -50,3 +50,6 @@ mapa-refinado.png
 mundo-paises.png
 src/verificar.cjs
 src/verificar-movimento.cjs
+!docs/screenshots/world-center.png
+!docs/screenshots/country-grid.png
+!docs/screenshots/repo-card.png
