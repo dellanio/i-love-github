@@ -27,3 +27,38 @@
  <g class="heart-etch"><path d="M24 30.5c6.7-4.4 11.2-9.6 13.3-14.1m-8.6 8.8c4.2-3.6 7-7.4 8.6-11.2m-7.2 7.5c3.3-3 5.3-6.1 6.5-9.3m-3.9 4.4c1.5-1.9 2.4-3.6 3-5.4M8.2 18.6c1.9 3.9 5.7 7.6 10.2 10.7m-6.7-5c1.1 1.6 2.6 3 4.3 4.2"/></g>
  <path class="heart-light" d="M5.5 11.4c0-3.6 1.8-6 4.8-6.2m2.3.1 1.9.7"/>
 </symbol>
+<linearGradient id="wood-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c69054"/><stop offset="52%" stop-color="#9b6332"/><stop offset="100%" stop-color="#754620"/></linearGradient>
+<symbol id="anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.2V21M8 10h8M5 14a7 7 0 0 0 14 0m-14 0 2-1.5M19 14l-2-1.5"/></symbol>
+<symbol id="sound-on" viewBox="0 0 24 24"><path d="M4 9.5h4.2L13.5 5v14l-5.3-4.5H4z"/><path d="M16.8 8.8a4.5 4.5 0 0 1 0 6.4M19.5 6.3a8.2 8.2 0 0 1 0 11.4"/></symbol>
+<symbol id="sound-off" viewBox="0 0 24 24"><path d="M4 9.5h4.2L13.5 5v14l-5.3-4.5H4zM16.5 9.5l5 5m0-5-5 5"/></symbol>
+<symbol id="wood-boat" viewBox="0 0 96 86">
+ <g class="boat-wake-lines" fill="none" stroke="#385451" stroke-linecap="round">
+  <path d="M10 73q14-4 28 0t28 0t20-2" stroke-width="1.5" opacity=".55"/>
+  <path d="M18 79q15-3 30 0t28-1" stroke-width="1.2" opacity=".4"/>
+ </g>
+ <path d="M48 11V58" stroke="#4a2c14" stroke-width="3.2" stroke-linecap="round"/>
+ <path d="M48 10c7 1 11-2 16 1-4 4-9 4-16 5Z" fill="#bd6449" stroke="#3b2314" stroke-width="1.3" stroke-linejoin="round"/>
+ <path d="M50 18c15 6 23 19 25 35-9-2-18-1-25 1Z" fill="#fff7e2" stroke="#173d3c" stroke-width="1.6" stroke-linejoin="round"/>
+ <path d="M53 26c9 4 15 11 17 22M52 36c8 2 14 6 18 12" fill="none" stroke="#bb8b42" stroke-width="1" opacity=".65"/>
+ <path d="M45 21C32 28 24 38 22 52c8-2 16-2 23 1Z" fill="#f7ebd0" stroke="#173d3c" stroke-width="1.5" stroke-linejoin="round"/>
+ <path d="M58 37c-1.8-2.2-5-.5-3.4 2.1 1 1.6 3.4 3.2 3.4 3.2s2.4-1.6 3.4-3.2c1.6-2.6-1.6-4.3-3.4-2.1Z" fill="#bd6449" stroke="#593c32" stroke-width=".9"/>
+ <path d="M15 54h66l-7 16c-13 4-39 4-52 0Z" fill="#9a5f32" stroke="#2d1a0d" stroke-width="1.8" stroke-linejoin="round"/>
+ <path d="M17 59c18 3 44 3 62 0M20 65c16 2.6 40 2.6 56 0" fill="none" stroke="#4d2c13" stroke-width="1.2"/>
+ <path d="M14 54c19 3 49 3 68 0" fill="none" stroke="#d5a365" stroke-width="1.6" stroke-linecap="round"/>
+ <circle cx="31" cy="61.5" r="2.1" fill="#f6d69c" stroke="#3b2314" stroke-width="1"/>
+ <circle cx="48" cy="62.5" r="2.1" fill="#f6d69c" stroke="#3b2314" stroke-width="1"/>
+ <circle cx="65" cy="61.5" r="2.1" fill="#f6d69c" stroke="#3b2314" stroke-width="1"/>
+ <path d="M77 52l9-5" stroke="#4a2c14" stroke-width="2.2" stroke-linecap="round"/>
+ <circle cx="85" cy="48" r="2.3" fill="#f6d69c" stroke="#593c32" stroke-width="1"/>
+</symbol>
+<symbol id="compass-rose-big" viewBox="0 0 120 120">
+ <circle cx="60" cy="60" r="46" fill="none" stroke="#805620" stroke-width="1.1" stroke-dasharray="3 4" opacity=".55"/>
+ <circle cx="60" cy="60" r="38" fill="none" stroke="#385451" stroke-width=".9" opacity=".4"/>
+ <path d="M60 10 L66 52 L110 60 L66 68 L60 110 L54 68 L10 60 L54 52 Z" fill="#f6e5c0" stroke="#173d3c" stroke-width="1.3" stroke-linejoin="round"/>
+ <path d="M60 10 L66 52 L60 60 Z M110 60 L66 68 L60 60 Z M60 110 L54 68 L60 60 Z M10 60 L54 52 L60 60 Z" fill="#173d3c" opacity=".78"/>
+ <path d="M27 27 L56 54 L60 60 L54 56 Z M93 27 L66 56 L60 60 L64 54 Z M93 93 L64 66 L60 60 L66 64 Z M27 93 L54 64 L60 60 L56 66 Z" fill="#bd6449" stroke="#173d3c" stroke-width=".9"/>
+ <circle cx="60" cy="60" r="4.5" fill="#f6d69c" stroke="#173d3c" stroke-width="1.2"/>
+</symbol>
+<symbol id="helm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.8"/><path d="M12 2.5v4m0 11v4M2.5 12h4m11 0h4M5.3 5.3l2.8 2.8m7.8 7.8 2.8 2.8M18.7 5.3l-2.8 2.8m-7.8 7.8-2.8 2.8"/></symbol>
+<symbol id="shell" viewBox="0 0 24 24"><path d="M12 19c-4.8 0-8.5-3.4-8.5-7.6C3.5 7 7.3 4 12 4s8.5 3 8.5 7.4C20.5 15.6 16.8 19 12 19Z"/><path d="M12 19V4.5M12 19 7.2 6.2M12 19l4.8-12.8M12 19 4.5 10.2M12 19l7.5-8.8M9 20.5h6"/></symbol>
+<symbol id="wave-crest" viewBox="0 0 24 24"><path d="M2 15c2.2-4 5.2-6 8.3-6 2.3 0 3.7 1.3 3.7 3 0 1.4-1.1 2.2-2.4 2.2-1 0-1.7-.6-1.7-1.5"/><path d="M2 18.5q4-2.5 8 0t8 0t4-1"/></symbol>

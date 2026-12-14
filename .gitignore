@@ -1,10 +1,52 @@
+# 1. Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+*.kdbx
+credentials*
+service-account*.json
+
+# 2. Build e artefatos gerados
 i-love-github.html
-i-love-github-site.zip
+i-love-github-*.zip
 site/
+out/
+dist/
+node_modules/
+__pycache__/
+*.pyc
+
+# 3. Dados locais e logs
+*.log
+*.tmp
 *.bak
+*.sqlite
+*.db
+cruzamento-*.json
+
+# 4. IDE, agentes e SO
+.vs/
+.vscode/
+.idea/
+.claude/
+.gemini/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 5. Capturas de verificacao, planejamentos internos e rascunhos
+verificacao/
+docs/
+ilustracao.png
+mapa-refinado.png
 *-paises.png
 *-navegando.png
 *-categoria.png
 *-transicao.png
 mundo-paises.png
-cruzamento-*.json
+src/verificar.cjs
+src/verificar-movimento.cjs
