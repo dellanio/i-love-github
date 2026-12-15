@@ -96,10 +96,9 @@ octocat-cartografo.png ───────────────────
 | `src/montar.py` | Zero-dependency Python packager that outputs `i-love-github.html`. |
 | `src/verificar-mundo.cjs` | Automated headless Chromium verification suite (15 checks). |
 
-## How to use
+## Installation
 
-- **Online:** open [https://ilovegithub.dellanio.com](https://ilovegithub.dellanio.com).
-- **Locally:** clone the repository, run `python src/montar.py`, and open `i-love-github.html` directly in any modern browser.
+Nothing to install to browse the atlas online. To build it locally you only need Python 3.10+:
 
 ```bash
 git clone https://github.com/dellanio/i-love-github.git
@@ -108,6 +107,11 @@ python src/montar.py
 ```
 
 No `npm install`, bundler, or server is required to build or run the atlas.
+
+## How to use
+
+- **Online:** open [https://ilovegithub.dellanio.com](https://ilovegithub.dellanio.com).
+- **Locally:** after the [installation](#installation), open `i-love-github.html` directly in any modern browser.
 
 ## Honest limitations
 
@@ -125,7 +129,7 @@ No `npm install`, bundler, or server is required to build or run the atlas.
 
 ## Build and automated tests
 
-Requirements: Python 3.10+ for the build; Node.js 18+ and Google Chrome or Microsoft Edge for automated browser tests.
+Requirements: Python 3.10+ for the build; Node.js 22+ and Google Chrome or Microsoft Edge for automated browser tests.
 
 ```bash
 python src/montar.py

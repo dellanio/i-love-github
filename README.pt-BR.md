@@ -96,10 +96,9 @@ octocat-cartografo.png ───────────────────
 | `src/montar.py` | Empacotador em Python puro que gera `i-love-github.html`. |
 | `src/verificar-mundo.cjs` | Suíte automatizada em Chromium headless com 15 validações. |
 
-## Como usar
+## Instalação
 
-- **Online:** acesse [https://ilovegithub.dellanio.com](https://ilovegithub.dellanio.com).
-- **Localmente:** clone o repositório, gere o HTML com `python src/montar.py` e abra `i-love-github.html` no navegador.
+Para navegar no atlas online não é preciso instalar nada. Para gerar o HTML localmente, basta o Python 3.10+:
 
 ```bash
 git clone https://github.com/dellanio/i-love-github.git
@@ -108,6 +107,11 @@ python src/montar.py
 ```
 
 Não é necessário rodar `npm install`, empacotador JS nem servidor para gerar ou abrir o atlas.
+
+## Como usar
+
+- **Online:** acesse [https://ilovegithub.dellanio.com](https://ilovegithub.dellanio.com).
+- **Localmente:** depois da [instalação](#instalação), abra `i-love-github.html` no navegador.
 
 ## Limitações honestas
 
@@ -125,7 +129,7 @@ Não é necessário rodar `npm install`, empacotador JS nem servidor para gerar 
 
 ## Build e testes automatizados
 
-Requisitos: Python 3.10+ para gerar o HTML; Node.js 18+ e Google Chrome ou Microsoft Edge para a verificação automatizada.
+Requisitos: Python 3.10+ para gerar o HTML; Node.js 22+ e Google Chrome ou Microsoft Edge para a verificação automatizada.
 
 ```bash
 python src/montar.py
