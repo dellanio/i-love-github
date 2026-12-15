@@ -253,16 +253,17 @@ function drawSignposts(){
  signEl.append(leftCluster,rightCluster);
 }
 
-/* 12 países fictícios com grade 4x4 paginada e temática marinha */
+function pageSize(){return mq.matches?5:16}
+/* 12 países fictícios com grade 4x4 paginada (desktop) ou 1x5 (mobile) e temática marinha */
 function renderCountryPage(i){
  const sec=regionEls[i],g=data[i];if(!sec||!g)return;
- const total=g.repos.length,pages=Math.max(1,Math.ceil(total/PAGE_SIZE));
+ const ps=pageSize(),total=g.repos.length,pages=Math.max(1,Math.ceil(total/ps));
  const page=Math.max(0,Math.min(pages-1,countryPages[i]||0));
  countryPages[i]=page;
  sec.classList.toggle('paged',pages>1);
  const leaves=sec.querySelector('.leaves'),pager=sec.querySelector('.country-pager');
  leaves.replaceChildren();
- const start=page*PAGE_SIZE,end=Math.min(total,start+PAGE_SIZE);
+ const start=page*ps,end=Math.min(total,start+ps);
  for(let k=start;k<end;k++){
   const r=g.repos[k],b=node('button','leaf');
   const lh=node('span','leaf-head');
@@ -314,7 +315,7 @@ function drawGroups(){
  });
 }
 
-function homeBoatPoint(){return{x:W/2+205,y:H/2+215}}
+function homeBoatPoint(){return mq.matches?{x:W/2+225,y:H/2-58}:{x:W/2+205,y:H/2+215}}
 function countryCenter(i){const s=regionEls[i];return s?{x:s.offsetLeft+s.offsetWidth/2,y:s.offsetTop+s.offsetHeight/2}:{x:W/2,y:H/2}}
 function portOf(i){
  const s=regionEls[i];if(!s)return homeBoatPoint();
@@ -338,11 +339,10 @@ function renderBoat(){
 }
 function syncBackButton(){
  const away=dockedCountry>=0||Math.hypot(panX,panY)>460||Math.abs(zoom-1)>0.45;
- backBtn.hidden=mq.matches||!away;
+ backBtn.hidden=!away;
 }
 
 function drawRoutes(trailPath){
- if(mq.matches)return;
  const R=$('routes');R.setAttribute('viewBox','0 0 '+W+' '+H);
  const cx=W/2,cy=H/2,home=homeBoatPoint();
  const els=[svg('ellipse',{class:'route-orbit',cx,cy,rx:270,ry:222})];
@@ -372,7 +372,7 @@ function drawRoutes(trailPath){
 }
 
 function spawnWake(x,y){
- const R=$('routes');if(!R||mq.matches)return;
+ const R=$('routes');if(!R)return;
  const ring=svg('circle',{class:'wake-ring',cx:x.toFixed(1),cy:y.toFixed(1),r:'5'});
  R.append(ring);
  const t0=performance.now();
@@ -446,9 +446,10 @@ function sailTo(i){
  i=Number(i);const s=regionEls[i];if(!s)return;
  closeCard();if(tab==='list')switchView('map');
  $('jump').value=String(i);
- if(mq.matches){s.scrollIntoView({block:'center',behavior:'instant'});return}
  const cc=countryCenter(i),port=portOf(i);
- const fitZoom=Math.min(1.06,Math.max(0.82,Math.min((view.clientWidth-84)/(s.offsetWidth+74),(view.clientHeight-118)/(s.offsetHeight+68))/base));
+ const fitZoom=mq.matches
+  ?Math.min(1.45,Math.max(0.88,Math.min((view.clientWidth-24)/(s.offsetWidth+42),(view.clientHeight-132)/(s.offsetHeight+56))/base))
+  :Math.min(1.06,Math.max(0.82,Math.min((view.clientWidth-84)/(s.offsetWidth+74),(view.clientHeight-118)/(s.offsetHeight+68))/base));
  const targetCam={zoom:fitZoom,panX:(W/2-cc.x)*base*fitZoom,panY:(H/2-cc.y)*base*fitZoom};
  dockedCountry=i;updateDockedUI();
  say('Navegando para '+nameOf(i)+', '+data[i].repos.length+' repositórios');
@@ -458,7 +459,6 @@ function sailTo(i){
 function sailHome(){
  closeCard();if(tab==='list')switchView('map');
  $('jump').value='';
- if(mq.matches){view.scrollTo(0,0);return}
  const home=homeBoatPoint();
  activeRouteKey=null;
  const wasAway=dockedCountry>=0||Math.hypot(boatPos.x-home.x,boatPos.y-home.y)>30;
@@ -468,9 +468,8 @@ function sailHome(){
 }
 
 function layout(){
- if(mq.matches){view.style.height='';world.style.transform='';gridAt(0,-view.scrollTop,75);syncBackButton();return}
  if(view.scrollTop)view.scrollTop=0;
- base=Math.min(1,Math.max(.85,view.clientWidth/1520));
+ base=mq.matches?Math.min(0.75,Math.max(0.46,view.clientWidth/730)):Math.min(1,Math.max(.85,view.clientWidth/1520));
  if(!base)return;
  W=9400;H=6400;world.style.width=W+'px';world.style.height=H+'px';
  regionEls.forEach((s,i)=>{
@@ -486,7 +485,6 @@ function layout(){
 }
 
 function camera(){
- if(mq.matches){gridAt(0,-view.scrollTop,75);return}
  const vw=view.clientWidth,vh=view.clientHeight,s=base*zoom;
  const bx=Math.max(0,(W*s-vw)/2)+vw*.25,by=Math.max(0,(H*s-vh)/2)+vh*.25;
  panX=Math.max(-bx,Math.min(bx,panX));panY=Math.max(-by,Math.min(by,panY));
@@ -506,19 +504,53 @@ function camera(){
 }
 
 function zoomTo(z,px=0,py=0){stopVoyage();closeCard();const next=Math.min(2.2,Math.max(.14,z)),ratio=next/zoom;panX=px-(px-panX)*ratio;panY=py-(py-panY)*ratio;zoom=next;camera()}
-function reset(){stopVoyage();closeCard();dockedCountry=-1;activeRouteKey=null;zoom=1;panX=panY=0;$('jump').value='';if(mq.matches)view.scrollTo(0,0);boatPos=homeBoatPoint();boatFacing=1;renderBoat();drawRoutes();updateDockedUI();camera()}
+function reset(){stopVoyage();closeCard();dockedCountry=-1;activeRouteKey=null;zoom=1;panX=panY=0;$('jump').value='';boatPos=homeBoatPoint();boatFacing=1;renderBoat();drawRoutes();updateDockedUI();camera()}
 function jump(i){sailTo(i)}
 $('jump').onchange=e=>sailTo(e.target.value);
 $('plus').onclick=()=>zoomTo(zoom+.2);
 $('minus').onclick=()=>zoomTo(zoom-.2);
 $('home').onclick=sailHome;
 backBtn.onclick=sailHome;
-view.addEventListener('wheel',e=>{if(mq.matches||!(e.ctrlKey||e.metaKey))return;e.preventDefault();const v=view.getBoundingClientRect();zoomTo(zoom*(e.deltaY<0?1.12:1/1.12),e.clientX-v.left-v.width/2,e.clientY-v.top-v.height/2)},{passive:false});
-view.onpointerdown=e=>{if(mq.matches||e.button!==0||e.target.closest('button'))return;stopVoyage();closeCard();drag={x:e.clientX,y:e.clientY,px:panX,py:panY,id:e.pointerId};view.setPointerCapture(e.pointerId);view.classList.add('drag')};
-view.onpointermove=e=>{if(drag&&drag.id===e.pointerId){panX=drag.px+e.clientX-drag.x;panY=drag.py+e.clientY-drag.y;camera()}else if(!mq.matches&&e.pointerType==='mouse'){const b=view.getBoundingClientRect();par((e.clientX-b.left)/b.width*2-1,(e.clientY-b.top)/b.height*2-1)}};
-function endDrag(e){if(!drag)return;if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>4)suppressClick=Date.now()+80;drag=null;view.classList.remove('drag');if(view.hasPointerCapture(e.pointerId))view.releasePointerCapture(e.pointerId)}
+view.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const v=view.getBoundingClientRect();zoomTo(zoom*(e.deltaY<0?1.12:1/1.12),e.clientX-v.left-v.width/2,e.clientY-v.top-v.height/2)},{passive:false});
+const ptrs=new Map();let pinch=null;
+function startPinch(){
+ const [a,b]=[...ptrs.values()];const v=view.getBoundingClientRect();
+ pinch={dist:Math.hypot(b.x-a.x,b.y-a.y)||1,mx:(a.x+b.x)/2-v.left-v.width/2,my:(a.y+b.y)/2-v.top-v.height/2,zoom,px:panX,py:panY};
+ drag=null;
+}
+view.onpointerdown=e=>{
+ if((e.pointerType==='mouse'&&e.button!==0)||e.target.closest('button,a,input,select'))return;
+ stopVoyage();closeCard();
+ ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ try{view.setPointerCapture(e.pointerId)}catch{}
+ if(ptrs.size===2){startPinch()}
+ else if(ptrs.size===1){pinch=null;drag={x:e.clientX,y:e.clientY,px:panX,py:panY,id:e.pointerId};view.classList.add('drag')}
+};
+view.onpointermove=e=>{
+ if(ptrs.has(e.pointerId))ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(ptrs.size===2&&pinch){
+  const [a,b]=[...ptrs.values()];const v=view.getBoundingClientRect();
+  const dist=Math.hypot(b.x-a.x,b.y-a.y)||1;
+  const mx=(a.x+b.x)/2-v.left-v.width/2,my=(a.y+b.y)/2-v.top-v.height/2;
+  const next=Math.min(2.2,Math.max(.14,pinch.zoom*(dist/pinch.dist))),ratio=next/pinch.zoom;
+  zoom=next;panX=mx-(pinch.mx-pinch.px)*ratio;panY=my-(pinch.my-pinch.py)*ratio;
+  camera();return;
+ }
+ if(drag&&drag.id===e.pointerId){
+  panX=drag.px+e.clientX-drag.x;panY=drag.py+e.clientY-drag.y;camera();
+  if(e.pointerType!=='mouse')par(Math.max(-1,Math.min(1,(e.clientX-drag.x)/180)),Math.max(-1,Math.min(1,(e.clientY-drag.y)/180)));
+ }else if(e.pointerType==='mouse'){const b=view.getBoundingClientRect();par((e.clientX-b.left)/b.width*2-1,(e.clientY-b.top)/b.height*2-1)}
+};
+function endDrag(e){
+ ptrs.delete(e.pointerId);
+ if(drag&&drag.id===e.pointerId){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>4)suppressClick=Date.now()+80;drag=null}
+ if(ptrs.size<2)pinch=null;
+ if(ptrs.size===1){const [id,p]=[...ptrs.entries()][0];drag={x:p.x,y:p.y,px:panX,py:panY,id}}
+ else{view.classList.remove('drag');if(e.pointerType!=='mouse')par(0,0)}
+ if(view.hasPointerCapture(e.pointerId))view.releasePointerCapture(e.pointerId);
+}
 view.onpointerup=endDrag;view.onpointercancel=endDrag;view.onpointerleave=()=>par(0,0);
-view.onkeydown=e=>{if(e.target!==view||mq.matches)return;if(e.key==='Home'){sailHome();e.preventDefault();return}const d={ArrowLeft:[75,0],ArrowRight:[-75,0],ArrowUp:[0,75],ArrowDown:[0,-75]}[e.key];if(d){stopVoyage();e.preventDefault();panX+=d[0];panY+=d[1];camera()}if(e.key==='+'||e.key==='=')zoomTo(zoom+.2);if(e.key==='-')zoomTo(zoom-.2)};
+view.onkeydown=e=>{if(e.target!==view)return;if(e.key==='Home'){sailHome();e.preventDefault();return}const d={ArrowLeft:[75,0],ArrowRight:[-75,0],ArrowUp:[0,75],ArrowDown:[0,-75]}[e.key];if(d){stopVoyage();e.preventDefault();panX+=d[0];panY+=d[1];camera()}if(e.key==='+'||e.key==='=')zoomTo(zoom+.2);if(e.key==='-')zoomTo(zoom-.2)};
 
 function renderLists(){const q=norm($('q').value.trim()),filter=$('filter').value;const list=$('list-results');list.replaceChildren();let n=0;
 data.forEach((g,i)=>{const found=g.repos.filter(r=>(filter===''||String(i)===filter)&&(!favorites||saved.has(r.slug))&&(!q||norm([r.name,r.slug,r.tech,r.desc,r.readme||'',g.name,COUNTRIES[i]?.title||''].join(' ')).includes(q)));if(!found.length)return;n+=found.length;const s=node('section','list-group'),h=node('h2');h.append(node('small',null,idx(i)),document.createTextNode(g.name));s.append(h);
@@ -544,5 +576,5 @@ if(!pending.length){$('import-msg').textContent='Esses repositórios já estão 
 
 drawGroups();drawSignposts();switchView('map');reset();
 new ResizeObserver(()=>{layout();if(anchor)placeCard()}).observe(view);
-mq.addEventListener('change',()=>switchView(tab));
+mq.addEventListener('change',()=>{data.forEach((_,i)=>renderCountryPage(i));layout();if(anchor)placeCard()});
 window.addEventListener('resize',()=>{layout();if(anchor)placeCard()});

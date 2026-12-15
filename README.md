@@ -72,7 +72,7 @@ Developer bookmarks and starred-repository lists grow into hundreds of unsearcha
 - **Instant search (`Ctrl+K` / `Cmd+K`):** search across repository names, slugs, technologies, and descriptions from the **Explorar** drawer.
 - **Local favorites and link import:** bookmark repositories or paste new GitHub URLs (one per line, optional `| description`) stored in browser `localStorage`.
 - **Synthetic nautical audio:** Web Audio API wind, hull, and wave cues toggled from the bottom toolbar (zero external audio files).
-- **Keyboard and mobile support:** arrow keys, `+`/`-`, `Home`, `Tab`, `Enter`, and `Escape` work on desktop; viewports at or below `740px` switch to a linear mobile list with no horizontal overflow.
+- **Keyboard and touch support:** arrow keys, `+`/`-`, `Home`, `Tab`, `Enter`, and `Escape` work on desktop; touch screens (`<= 740px`) keep the full nautical world map, Octocat center, 12 wooden signposts, boat voyage, 1-finger pan, 2-finger pinch-to-zoom, and 1x5 paginated country islands.
 
 ## Architecture and data flow
 
@@ -114,7 +114,7 @@ No `npm install`, bundler, or server is required to build or run the atlas.
 - **Static curation, not live GitHub sync:** the 403-repository count and README summaries are curated snapshots stored in `src/catalogo.json`. The app does not query the GitHub API for live stars, commits, or newly archived repositories.
 - **Browser-local user state:** favorites and links added through **Explorar** live only in `localStorage` of the browser where you opened the page. Clearing site data or switching devices does not carry them over.
 - **External icon URLs:** repository logos and owner avatars load from external URLs recorded in `src/catalogo.json`. Offline usage or strict image blockers fall back gracefully without breaking the layout.
-- **Desktop-first world map:** the full pan/zoom nautical map is designed for desktop and tablet screens; screens `<= 740px` switch to a simplified list view.
+- **Mobile pagination density:** on screens `<= 740px`, each country island switches from a 4x4 grid (16 cards/page) to a single-column island layout (5 cards/page) to keep cards legible while preserving the world map and boat navigation.
 - **Single-file payload size:** embedding the central PNG illustration and 6 WebP sea monsters makes `i-love-github.html` roughly **4.44 MB** uncompressed (served with gzip over HTTP).
 
 ## Security and privacy

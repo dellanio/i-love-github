@@ -72,7 +72,7 @@ O **I Love GitHub** reúne um catálogo curado de **403 repositórios ativos do 
 - **Busca imediata (`Ctrl+K` / `Cmd+K`):** pesquisa por nome, slug, tecnologia e descrição dentro do painel **Explorar**.
 - **Favoritos e importação local:** marque repositórios ou cole novas URLs do GitHub (uma por linha, com `| resumo` opcional), salvos no `localStorage` do navegador.
 - **Áudio náutico sintético:** efeitos de vento, casco e mar gerados em tempo real via Web Audio API, com botão de ligar/desligar na barra inferior (sem arquivos de áudio externos).
-- **Teclado e celular:** setas, `+`/`-`, `Home`, `Tab`, `Enter` e `Escape` funcionam no desktop; telas com largura `<= 740px` alternam para uma lista vertical sem rolagem horizontal.
+- **Teclado e toque:** setas, `+`/`-`, `Home`, `Tab`, `Enter` e `Escape` funcionam no desktop; telas móveis (`<= 740px`) mantêm a carta náutica completa, o Octocat central, o barquinho, as 12 placas de madeira, navegação marítima animada, pan com 1 dedo, pinch-to-zoom com 2 dedos e ilhas paginadas em 1x5.
 
 ## Arquitetura e fluxo de dados
 
@@ -114,7 +114,7 @@ Não é necessário rodar `npm install`, empacotador JS nem servidor para gerar 
 - **Curadoria estática, sem sincronização ao vivo:** os 403 repositórios e os resumos de README são fotografias curadas em `src/catalogo.json`. A página não consulta a API do GitHub para atualizar estrelas, commits ou repositórios arquivados.
 - **Estado do usuário apenas no navegador atual:** favoritos e links adicionados em **Explorar** ficam somente no `localStorage` do navegador onde foram salvos. Limpar os dados do navegador ou trocar de dispositivo não sincroniza essas alterações.
 - **Ícones externos:** logos e avatares dos repositórios são carregados das URLs registradas em `src/catalogo.json`. Sem internet ou com bloqueio de imagens externas, os cartões usam fallback sem quebrar o layout.
-- **Mapa pensado para desktop:** a navegação completa em mapa-múndi é otimizada para desktop e tablet; telas `<= 740px` exibem uma lista simplificada.
+- **Paginação adaptada no celular:** em telas `<= 740px`, cada país alterna da grade 4x4 (16 cartões/página) para coluna única (5 cartões/página) dentro da ilha, preservando legibilidade, feras marinhas e navegação pelo mapa.
 - **Tamanho do arquivo único:** por embutir a ilustração central em PNG e as 6 feras em WebP, `i-love-github.html` tem cerca de **4,44 MB** sem compressão (entregue com gzip via HTTP).
 
 ## Segurança e privacidade

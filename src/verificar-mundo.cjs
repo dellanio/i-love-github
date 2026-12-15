@@ -248,11 +248,28 @@ async function run() {
     await sleep(120);
     await b.shot('verificacao/mundo-geral.png');
 
-    // Mobile 390x844 limpo
+    // Mobile 390x844 com visão completa do Octocat, barquinho, 12 placas e navegação real
     await b.dim(390, 844, true);
-    await sleep(100);
-    check('Mobile 390x844 sem rolagem horizontal e sem placas/barco sobrepostos',
-      await b.ev(`document.documentElement.scrollWidth <= innerWidth && getComputedStyle(document.getElementById('boat')).display === 'none'`));
+    await b.ev('reset()');
+    await sleep(220);
+    await b.shot('verificacao/mobile-centro.png');
+    check('Mobile 390x844 exibe Octocat, barquinho e 12 placas de madeira sem rolagem horizontal',
+      await b.ev(`(() => {
+        const boat = document.getElementById('boat').getBoundingClientRect();
+        const signs = [...document.querySelectorAll('.signpost')];
+        const visibleSigns = signs.filter(s => { const r = s.getBoundingClientRect(); return r.width > 120 && r.height > 20 && r.left >= 0 && r.right <= innerWidth + 2 && r.bottom <= innerHeight; });
+        return document.documentElement.scrollWidth <= innerWidth && boat.width > 30 && boat.top > 0 && boat.right <= innerWidth && visibleSigns.length === 12;
+      })()`));
+
+    await b.ev(`document.querySelector('.signpost').click()`);
+    for (let i = 0; i < 40; i++) {
+      await sleep(100);
+      if (await b.ev(`!voyageRaf && dockedCountry === 0`)) break;
+    }
+    await sleep(180);
+    await b.shot('verificacao/mobile-pais.png');
+    check('Mobile 390x844 navega o barquinho até o país 0, enquadra ilha com fera e exibe botão Voltar',
+      await b.ev(`dockedCountry === 0 && !document.getElementById('back-center').hidden && document.querySelectorAll('.region.country[data-country="0"] .leaf').length === 5 && getComputedStyle(document.querySelector('.region.country[data-country="0"] .sea-beast')).display !== 'none'`));
 
     const unexpectedRemote = b.remote.filter(r => r.type !== 'Image');
     if (unexpectedRemote.length) console.log('UNEXPECTED NON-IMAGE REMOTE:', unexpectedRemote.slice(0, 10));
