@@ -106,7 +106,9 @@ async function launch() {
   }
   async function shot(relPath) {
     const r = await rpc('Page.captureScreenshot', { format: 'png', fromSurface: true });
-    fs.writeFileSync(path.join(root, relPath), Buffer.from(r.data, 'base64'));
+    const destino = path.join(root, relPath);
+    fs.mkdirSync(path.dirname(destino), { recursive: true });
+    fs.writeFileSync(destino, Buffer.from(r.data, 'base64'));
   }
 
   return { chrome, ws, rpc, ev, dim, move, clickAt, shot, err, consoleErr, remote };
