@@ -1,0 +1,15 @@
+# Exceptions for findings that live only in old commits.
+# Public history is not rewritten; renew or drop these on expiry.
+waivers:
+- id: personal-data.email
+  file: README.md
+  line: 29
+  reason: Contact address in an old README version, already removed; public history is not rewritten
+  author: Dellanio
+  expires_on: 2027-03-15
+# Commit messages have no file, so this rule can only be waived for the whole repository.
+- id: ai-traces.agent-trailer
+  scope: repository
+  reason: Agent trailer in the license commit and its PR branch; public history is not rewritten
+  author: Dellanio
+  expires_on: 2027-03-15
