@@ -4,11 +4,11 @@
 
 # I Love GitHub
 
-**Interactive nautical atlas of 403 curated GitHub repositories across 12 fictional countries, compiled into a single self-contained HTML file**
+**Interactive nautical atlas of 469 curated GitHub repositories across 12 fictional countries, compiled into a single self-contained HTML file**
 
 [![Live](https://img.shields.io/badge/Live-ilovegithub.dellanio.com-1f5b55.svg?style=flat)](https://ilovegithub.dellanio.com)
-[![Bundle](https://img.shields.io/badge/Bundle-Single%20HTML%20(4.44%20MB)-8c5a2b.svg?style=flat)](#build-and-automated-tests)
-[![Catalog](https://img.shields.io/badge/Catalog-403%20Repos%20%7C%2012%20Countries-2f6b5f.svg?style=flat)](#architecture-and-data-flow)
+[![Bundle](https://img.shields.io/badge/Bundle-Single%20HTML%20(4.49%20MB)-8c5a2b.svg?style=flat)](#build-and-automated-tests)
+[![Catalog](https://img.shields.io/badge/Catalog-469%20Repos%20%7C%2012%20Countries-2f6b5f.svg?style=flat)](#architecture-and-data-flow)
 [![Stack](https://img.shields.io/badge/Stack-Vanilla%20JS%20%7C%20CSS%20%7C%20Python%203.10+-3776AB.svg?style=flat)](#architecture-and-data-flow)
 [![Tests](https://img.shields.io/badge/Headless%20Chromium-15%2F15%20Checks-2e7d32.svg?style=flat)](#build-and-automated-tests)
 
@@ -58,7 +58,7 @@ Developer bookmarks and starred-repository lists grow into hundreds of unsearcha
 
 ## The solution
 
-**I Love GitHub** packs a curated catalog of **403 live GitHub repositories** into one portable HTML file (`i-love-github.html`) styled as an interactive nautical world map:
+**I Love GitHub** packs a curated catalog of **469 live GitHub repositories** into one portable HTML file (`i-love-github.html`) styled as an interactive nautical world map:
 
 1. **12 fictional countries:** repositories are grouped by domain (Hermes ecosystem, Skills & Claude Code, Agents & orchestration, Video/audio/motion, Games/3D/VFX, Security & reverse engineering, Memory/OCR/Second Brain, Local AI & GPU, Infra & self-hosted, Design & UI, Scraping & automation, Catalogs & utilities).
 2. **Guided nautical navigation:** 12 wooden signposts around the center display each country's count and distance in nautical miles. Clicking a signpost sails the wooden boat across the sea with optional Web Audio API nautical sound effects and zooms cleanly into that country's 4x4 grid.
@@ -79,15 +79,15 @@ Developer bookmarks and starred-repository lists grow into hundreds of unsearcha
 `src/montar.py` reads the editable sources and embeds every asset (base64 data URIs + inline CSS/JS/JSON) into `i-love-github.html`:
 
 ```text
-src/catalogo.json (403 repos, 12 countries) ──┐
-src/base.html + src/atlas.css + src/atlas.js ─┼──▶ python src/montar.py ──▶ i-love-github.html (4.44 MB)
+src/catalogo.json (469 repos, 12 countries) ──┐
+src/base.html + src/atlas.css + src/atlas.js ─┼──▶ python src/montar.py ──▶ i-love-github.html (4.49 MB)
 src/icones.svg + src/feras/*.webp ────────────┤
 octocat-cartografo.png ───────────────────────┘
 ```
 
 | Path | Role |
 |---|---|
-| `src/catalogo.json` | 12 countries and 403 repositories (`name`, `slug`, `tech`, `desc`, `readme`, `icon`, `avatar`). |
+| `src/catalogo.json` | 12 countries and 469 repositories (`name`, `slug`, `tech`, `desc`, `readme`, `icon`, `avatar`). |
 | `src/base.html` | Document skeleton, `#world` map layers, detail `#card`, `#importer` dialog, and `<noscript>` fallback. |
 | `src/atlas.css` | Full-bleed chart layout, 4x4 country grids, wooden signposts, sea beasts, and mobile styles. |
 | `src/atlas.js` | Pan/zoom camera, parallax, boat sailing animation, Web Audio synthesizer, pagination, search, and `localStorage` persistence. |
@@ -115,11 +115,11 @@ No `npm install`, bundler, or server is required to build or run the atlas.
 
 ## Honest limitations
 
-- **Static curation, not live GitHub sync:** the 403-repository count and README summaries are curated snapshots stored in `src/catalogo.json`. The app does not query the GitHub API for live stars, commits, or newly archived repositories.
+- **Static curation, not live GitHub sync:** the 469-repository count and README summaries are curated snapshots stored in `src/catalogo.json`. The app does not query the GitHub API for live stars, commits, or newly archived repositories.
 - **Browser-local user state:** favorites and links added through **Explorar** live only in `localStorage` of the browser where you opened the page. Clearing site data or switching devices does not carry them over.
 - **External icon URLs:** repository logos and owner avatars load from external URLs recorded in `src/catalogo.json`. Offline usage or strict image blockers fall back gracefully without breaking the layout.
 - **Mobile pagination density:** on screens `<= 740px`, each country island switches from a 4x4 grid (16 cards/page) to a single-column island layout (5 cards/page) to keep cards legible while preserving the world map and boat navigation.
-- **Single-file payload size:** embedding the central PNG illustration and 6 WebP sea monsters makes `i-love-github.html` roughly **4.44 MB** uncompressed (served with gzip over HTTP).
+- **Single-file payload size:** embedding the central PNG illustration and 6 WebP sea monsters makes `i-love-github.html` roughly **4.49 MB** uncompressed (served with gzip over HTTP).
 
 ## Security and privacy
 
@@ -137,7 +137,7 @@ node src/verificar-mundo.cjs
 ```
 
 `src/verificar-mundo.cjs` launches headless Chromium via DevTools Protocol and verifies **15 assertions**, including:
-- All 403 repositories across 12 countries render in 4x4 pages with icons and `Problema/Objetivo` text;
+- All 469 repositories across 12 countries render in 4x4 pages with icons and `Problema/Objetivo` text;
 - All 12 wooden signposts appear without text truncation and 12 sea monsters load with animation;
 - Zero territory overlap between countries and active parallax with no edge gaps;
 - Boat sailing coordinates, Web Audio initialization, comfortable arrival zoom (`>= 78%`), pagination, detail popup with `Resumo do README`, return-to-center button, and sound toggle;

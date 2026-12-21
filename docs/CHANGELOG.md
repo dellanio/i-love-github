@@ -1,5 +1,10 @@
 # Release history
 
+## 2026-12-21
+
+- Weekly second-brain update: catalog grew from **403 to 469 live GitHub repositories** (66 new public repositories across the 12 fictional countries, each citing its second-brain source note; private/internal, archived, dead and redirect-duplicate candidates stayed out).
+- README counts and the headless verifier updated to 469.
+
 ## 2026-12-14 (commit `4c928a4`)
 
 - Curated catalog cleaned to **403 live GitHub repositories** across **12 fictional countries** (removed 404s, redirect duplicates, and private/internal projects).

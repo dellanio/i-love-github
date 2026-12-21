@@ -25,6 +25,26 @@
         "source": "GitHub"
       },
       {
+        "name": "Crew",
+        "slug": "macd2/Crew",
+        "tech": "Python / Hermes",
+        "desc": "Plugin do Hermes em que uma mensagem /crew vira trabalho verificado no quadro kanban.",
+        "readme": "Um coordenador acompanha cada cartão até a prova passar, com perfis e painel na sidebar. A nota registra a instalação e a reativação do plugin na máquina virtual da fábrica.",
+        "icon": "https://avatars.githubusercontent.com/u/30157354?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/30157354?v=4&s=128",
+        "source": "[[AI Factory Dellanio]]"
+      },
+      {
+        "name": "echo-hermes-bridge",
+        "slug": "Naod6473/echo-hermes-bridge",
+        "tech": "Python / Hermes",
+        "desc": "Ponte para falar com o Hermes Agent por voz num Echo antigo, sem Home Assistant.",
+        "readme": "Usa um Echo gravado com o echo-dot-assist como satélite de voz do Hermes. É uma das pontes citadas na nota do Echo Dot como satélite para agentes.",
+        "icon": "https://avatars.githubusercontent.com/u/263630219?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/263630219?v=4&s=128",
+        "source": "[[Repo — Echo Dot Assist — Echo Dot como Satélite de Voz para Agentes]]"
+      },
+      {
         "name": "heartbeat2",
         "slug": "electricsheephq/heartbeat2",
         "tech": "Python",
@@ -222,6 +242,16 @@
     "color": "ocre",
     "repos": [
       {
+        "name": "anime",
+        "slug": "juliangarnier/anime",
+        "tech": "JavaScript",
+        "desc": "Anime.js: engine de animação JavaScript para interface e motion na web.",
+        "readme": "Biblioteca de animação leve e expressiva para elementos de página. Entrou pela galeria de animações dos 14 repositórios do Creative System, onde aparece entre os mais ricos para interface.",
+        "icon": "https://avatars.githubusercontent.com/u/1268691?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/1268691?v=4&s=128",
+        "source": "[[Repo — Galeria de Animações de 14 Repos do Creative System]]"
+      },
+      {
         "name": "Claude-Fable-5.2-HTML-Files",
         "slug": "MiaAI-Lab/Claude-Fable-5.2-HTML-Files",
         "tech": "HTML / CSS",
@@ -280,6 +310,16 @@
         "icon": "https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance-src/main/.github/img/modern-web-guidance.svg",
         "avatar": "https://avatars.githubusercontent.com/u/1778935?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "motion",
+        "slug": "motiondivision/motion",
+        "tech": "TypeScript",
+        "desc": "Motion: biblioteca moderna de animação para React e JavaScript.",
+        "readme": "Animações declarativas e gestos para interface web, sucessora do Framer Motion. Entrou pela galeria de animações dos 14 repositórios do Creative System.",
+        "icon": "https://avatars.githubusercontent.com/u/84441432?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/84441432?v=4&s=128",
+        "source": "[[Repo — Galeria de Animações de 14 Repos do Creative System]]"
       },
       {
         "name": "open-design",
@@ -417,6 +457,16 @@
         "icon": "https://raw.githubusercontent.com/sapozhkov/ascii-lab-public/main/11-heart-matrix/gallery.webp",
         "avatar": "https://avatars.githubusercontent.com/u/7508608?s=128&u=cc8af113968604c8dc9b177144820f10bc3351a6&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "astra-animation-styles",
+        "slug": "anstapnever/astra-animation-styles",
+        "tech": "Prompts",
+        "desc": "Coleção de 12 prompts de estilo de animação: copie, troque a ideia e gere a animação em código.",
+        "readme": "Cada prompt pede um único index.html com Canvas 2D determinístico e loop de 6 segundos, exportável em MP4 a 60 fps com ffmpeg. O repositório só tem texto e prévias, sem código de render.",
+        "icon": "https://avatars.githubusercontent.com/u/195030769?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/195030769?v=4&s=128",
+        "source": "[[Repo — Astra Animation Styles — 12 Prompts de Estilo de Animação]]"
       },
       {
         "name": "audiocraft",
@@ -659,6 +709,16 @@
         "source": "GitHub"
       },
       {
+        "name": "openfilm",
+        "slug": "openfilm/openfilm",
+        "tech": "JavaScript",
+        "desc": "Agente de vídeo open source que transforma qualquer agente de código em agente de vídeo.",
+        "readme": "Gera e edita vídeos com editores para ajustar tudo o que o agente produz. Entrou pela avaliação de repositórios e skills da Fábrica Hermes.",
+        "icon": "https://avatars.githubusercontent.com/u/336853193?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/336853193?v=4&s=128",
+        "source": "[[Fábrica Hermes — Repos e Skills Avaliados]]"
+      },
+      {
         "name": "openjutsu",
         "slug": "D3voz/openjutsu",
         "tech": "Next.js / ComfyUI",
@@ -687,6 +747,16 @@
         "icon": "https://raw.githubusercontent.com/myshell-ai/OpenVoice/main/resources/openvoicelogo.jpg",
         "avatar": "https://avatars.githubusercontent.com/u/127754094?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "paperX",
+        "slug": "limin112/paperX",
+        "tech": "JavaScript",
+        "desc": "PaperX: vídeos de teatro de papel gerados a partir de cenas e personagens recortados.",
+        "readme": "Projeto de vídeo em estilo paper theatre anotado no second brain como referência de motion com estética de papel.",
+        "icon": "https://avatars.githubusercontent.com/u/1990398?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/1990398?v=4&s=128",
+        "source": "[[Repo — PaperX para Vídeos de Teatro de Papel]]"
       },
       {
         "name": "persona-voice",
@@ -749,6 +819,16 @@
         "source": "GitHub"
       },
       {
+        "name": "spotify-downloader",
+        "slug": "spotDL/spotify-downloader",
+        "tech": "Python",
+        "desc": "Baixa playlists e músicas do Spotify com capa, letra e metadados, a partir do YouTube quando há correspondência.",
+        "readme": "Ferramenta de linha de comando que monta a biblioteca local com metadados completos. A nota registra o SpotDL como referência de download de playlists.",
+        "icon": "https://avatars.githubusercontent.com/u/71949218?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/71949218?v=4&s=128",
+        "source": "[[Repo — SpotDL — Baixar Playlists do Spotify com Capa, Letra e Metadados]]"
+      },
+      {
         "name": "stable-audio-tools",
         "slug": "Stability-AI/stable-audio-tools",
         "tech": "Python",
@@ -787,6 +867,16 @@
         "icon": "https://avatars.githubusercontent.com/u/833082?s=128&u=e2593902f231007b4d4fb77678f3e32d29b6553d&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/833082?s=128&u=e2593902f231007b4d4fb77678f3e32d29b6553d&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "video-explainer",
+        "slug": "petergyang/video-explainer",
+        "tech": "Python",
+        "desc": "Transforma tema, documento, código ou URL em vídeo explicativo curto, em estilo motion, ilustrado ou 3D.",
+        "readme": "Pipeline com agentes e skills para roteirizar e montar o vídeo explicativo de cerca de um minuto. A nota registra o clone local no inventário de ferramentas de vídeo.",
+        "icon": "https://avatars.githubusercontent.com/u/2383268?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/2383268?v=4&s=128",
+        "source": "[[Inventário de Ferramentas de Vídeo do Dellanio]]"
       },
       {
         "name": "video-shotcraft",
@@ -966,6 +1056,26 @@
         "source": "GitHub"
       },
       {
+        "name": "koboldcpp",
+        "slug": "LostRuins/koboldcpp",
+        "tech": "C++",
+        "desc": "Roda modelos GGUF localmente com interface KoboldAI, num único arquivo e sem instalação.",
+        "readme": "Runner local de LLMs com interface própria, voltado a uso simples em CPU e GPU. Entrou pelo catálogo de modelos e apps locais sem censura.",
+        "icon": "https://avatars.githubusercontent.com/u/39025047?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/39025047?v=4&s=128",
+        "source": "[[Artigo — Uncensored AI for Your PC — 20 Modelos e Apps Locais sem Censura]]"
+      },
+      {
+        "name": "llama.cpp",
+        "slug": "ggml-org/llama.cpp",
+        "tech": "C++",
+        "desc": "Inferência de LLMs em C/C++, o runner local por linha de comando mais conhecido do ecossistema GGUF.",
+        "readme": "Roda modelos locais com muitas opções de linha de comando e suporte amplo a hardware. Entrou pelo catálogo de modelos e apps locais sem censura anotado no second brain.",
+        "icon": "https://avatars.githubusercontent.com/u/134263123?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/134263123?v=4&s=128",
+        "source": "[[Artigo — Uncensored AI for Your PC — 20 Modelos e Apps Locais sem Censura]]"
+      },
+      {
         "name": "llm-checker",
         "slug": "signerless/llm-checker",
         "tech": "JavaScript",
@@ -974,6 +1084,16 @@
         "icon": "https://raw.githubusercontent.com/signerless/llm-checker/main/assets/llm-checker-logo.gif",
         "avatar": "https://avatars.githubusercontent.com/u/109688848?s=128&u=cd452224314d4a249b8dff99724ab7141ae75932&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "llm.asm",
+        "slug": "alesha-pro/llm.asm",
+        "tech": "Assembly / UEFI",
+        "desc": "LLM rodando em bare metal UEFI, sem sistema operacional e sem CUDA, em assembly x86-64.",
+        "readme": "Executável UEFI em NASM com kernels de GPU escritos à mão em SASS para Ampere, capaz de subir um modelo Qwen de um pendrive numa RTX 3090. A nota lê a análise do post e o README, sem executar nada.",
+        "icon": "https://avatars.githubusercontent.com/u/68546545?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/68546545?v=4&s=128",
+        "source": "[[Repo — llm.asm — LLM em Bare Metal UEFI sem Sistema Operacional e sem CUDA]]"
       },
       {
         "name": "llmfit",
@@ -1004,6 +1124,16 @@
         "icon": "https://avatars.githubusercontent.com/u/133052465?s=128&u=c1db0fe5b4b94c9949a0135136e43ca2469e39e2&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/133052465?s=128&u=c1db0fe5b4b94c9949a0135136e43ca2469e39e2&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "open-webui",
+        "slug": "open-webui/open-webui",
+        "tech": "Svelte / Python",
+        "desc": "Interface web amigável para modelos locais, com suporte a Ollama e APIs compatíveis com OpenAI.",
+        "readme": "Painel de chat auto-hospedado para rodar e conversar com LLMs locais. A nota ressalva que é interface, não runner de modelo, e exige Python 3.11.",
+        "icon": "https://avatars.githubusercontent.com/u/158137808?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/158137808?v=4&s=128",
+        "source": "[[Artigo — Uncensored AI for Your PC — 20 Modelos e Apps Locais sem Censura]]"
       },
       {
         "name": "Restaurant-Table-Occupancy-Detection",
@@ -1041,6 +1171,16 @@
         "icon": "https://avatars.githubusercontent.com/u/184076081?s=128&u=40e04decaef5e83780e1df82f41d8367652c460e&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/184076081?s=128&u=40e04decaef5e83780e1df82f41d8367652c460e&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "barbu",
+        "slug": "tcoppex/barbu",
+        "tech": "C++",
+        "desc": "Playground de simulação de cabelo e barba na GPU.",
+        "readme": "Demo interativa de fios com física acelerada por GPU. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/1629689?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/1629689?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
       },
       {
         "name": "blender-plugin",
@@ -1083,6 +1223,36 @@
         "source": "GitHub"
       },
       {
+        "name": "cn.unity.hairfx.core",
+        "slug": "Unity-China/cn.unity.hairfx.core",
+        "tech": "C# / Unity",
+        "desc": "HairFX: sistema de cabelo por fios para Unity, baseado no TressFX.",
+        "readme": "Pacote da Unity China para renderizar e simular mechas em jogos Unity. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/110219727?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/110219727?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "com.unity.demoteam.hair",
+        "slug": "Unity-Technologies/com.unity.demoteam.hair",
+        "tech": "C# / Unity",
+        "desc": "Pacote oficial de fios da Unity: autoria, importação, simulação e renderização de cabelo.",
+        "readme": "Solução integrada do time de demos da Unity para cabelo em tempo real. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/426196?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/426196?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "Digital-Salon",
+        "slug": "digital-salon/Digital-Salon",
+        "tech": "C++",
+        "desc": "Ferramenta de cabelo 3D com IA e física para grooming e simulação de fios.",
+        "readme": "Implementação oficial do trabalho Digital Salon, de modelagem e simulação de cabelo guiadas por IA e física. Referência da lista de cabelos 3D para games.",
+        "icon": "https://avatars.githubusercontent.com/u/178319390?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/178319390?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
         "name": "dioramas",
         "slug": "blendi-remade/dioramas",
         "tech": "Three.js",
@@ -1103,6 +1273,16 @@
         "source": "GitHub"
       },
       {
+        "name": "EffekseerForGodot4",
+        "slug": "effekseer/EffekseerForGodot4",
+        "tech": "C++ / Godot",
+        "desc": "Plugin do Effekseer, ferramenta de efeitos visuais, para o Godot 4.",
+        "readme": "Leva os efeitos de partículas do Effekseer para dentro do Godot. A nota confere as cinco ferramentas do reel de jogos com Godot e separa o que é do engine do que é biblioteca independente.",
+        "icon": "https://avatars.githubusercontent.com/u/5723431?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/5723431?v=4&s=128",
+        "source": "[[Post — Cinco Ferramentas Grátis para o Claude Code Montar Jogos com Godot]]"
+      },
+      {
         "name": "FastNoise2",
         "slug": "Auburn/FastNoise2",
         "tech": "C++",
@@ -1113,6 +1293,46 @@
         "source": "GitHub"
       },
       {
+        "name": "frostbitten-hair-webgpu",
+        "slug": "Scthe/frostbitten-hair-webgpu",
+        "tech": "TypeScript / WebGPU",
+        "desc": "Rasterização de fios de cabelo por software com OIT em WebGPU, inspirada no sistema da Frostbite.",
+        "readme": "Desenha mechas com antialiasing analítico e transparência ordenada independente, seguindo o artigo Every Strand Counts. Referência da lista de cabelos 3D.",
+        "icon": "https://avatars.githubusercontent.com/u/9325337?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/9325337?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "GaussianHaircut",
+        "slug": "eth-ait/GaussianHaircut",
+        "tech": "Python",
+        "desc": "Reconstrução de cabelo humano com Gaussianas 3D alinhadas aos fios.",
+        "readme": "Trabalho de pesquisa que reconstrói cabelo a partir de imagens usando 3D Gaussians orientadas pela direção dos fios. Referência da lista de cabelos 3D para games.",
+        "icon": "https://avatars.githubusercontent.com/u/18530356?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/18530356?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "Gelatin",
+        "slug": "IanCadle/Gelatin",
+        "tech": "JavaScript / WebGPU",
+        "desc": "Engine 3D WebGPU sem dependências, feita para desenvolvedores e agentes de IA.",
+        "readme": "Suporta WebGPU, WebGL 2, renderização por software e WASM num pacote enxuto pensado para agentes escreverem cenas 3D. A nota detalha a engine e os projetos derivados, como a ilha Ultra Water.",
+        "icon": "https://avatars.githubusercontent.com/u/257292434?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/257292434?v=4&s=128",
+        "source": "[[Repo — Gelatin — Engine 3D WebGPU sem Dependências Feita para Agentes]]"
+      },
+      {
+        "name": "gelatin-ultra-water-native",
+        "slug": "IanCadle/gelatin-ultra-water-native",
+        "tech": "JavaScript / WebGPU",
+        "desc": "Ilha interativa em WebGPU com oceano, cachoeiras, recife de coral e jet ski dirigível.",
+        "readme": "Tudo num HTML standalone, sem nenhum GLB importado: geometria e posicionamento vêm de código e o áudio espacial é sintetizado. Voo contínuo por 71 pontos de vista, com caverna de maré e espuma costeira.",
+        "icon": "https://avatars.githubusercontent.com/u/257292434?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/257292434?v=4&s=128",
+        "source": "[[Repo — Gelatin Ultra Water — Ilha WebGPU com Oceano, Cachoeiras e Jet Ski]]"
+      },
+      {
         "name": "glsl-studies",
         "slug": "gokayfem/glsl-studies",
         "tech": "GLSL",
@@ -1121,6 +1341,16 @@
         "icon": "https://avatars.githubusercontent.com/u/88277926?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/88277926?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "godot-jolt",
+        "slug": "godot-jolt/godot-jolt",
+        "tech": "C++ / Godot",
+        "desc": "Extensão que integra o motor de física Jolt ao Godot.",
+        "readme": "Substitui a física padrão do Godot pelo Jolt Physics, biblioteca independente de engine. A nota confere as ferramentas do reel de jogos com Godot uma a uma nos repositórios.",
+        "icon": "https://avatars.githubusercontent.com/u/117927056?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/117927056?v=4&s=128",
+        "source": "[[Post — Cinco Ferramentas Grátis para o Claude Code Montar Jogos com Godot]]"
       },
       {
         "name": "godot_voxel",
@@ -1143,6 +1373,46 @@
         "source": "GitHub"
       },
       {
+        "name": "hair-fur-sim",
+        "slug": "evanlask/hair-fur-sim",
+        "tech": "TypeScript / WebGPU",
+        "desc": "Simulação de cabelo e pelagem por fios na GPU, com fios-guia, em three.js WebGPU.",
+        "readme": "Renderiza e simula fios em tempo real no navegador usando WebGPU e TSL. A nota aponta como o mais parecido com a técnica do nekofur entre os itens da lista.",
+        "icon": "https://avatars.githubusercontent.com/u/5704026?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/5704026?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "HairStep",
+        "slug": "GAP-LAB-CUHK-SZ/HairStep",
+        "tech": "Python",
+        "desc": "Modelagem de cabelo 3D a partir de uma foto, com mapas de fio e de profundidade.",
+        "readme": "Implementação do HairStep, trabalho de CVPR que transfere aprendizado de dados sintéticos para reais usando mapas de orientação dos fios e profundidade. Referência da lista de cabelos 3D.",
+        "icon": "https://avatars.githubusercontent.com/u/103518136?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/103518136?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "hairymess_web",
+        "slug": "patrickFuerst/hairymess_web",
+        "tech": "TypeScript / WebGPU",
+        "desc": "Porte WebGPU do HairyMess: simulação de cabelo e pelagem com compute shaders no navegador.",
+        "readme": "Roda a simulação de fios na GPU via WebGPU, direto na página. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/655428?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/655428?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "handcraft",
+        "slug": "kevintngo/handcraft",
+        "tech": "JavaScript",
+        "desc": "64 movimentos de mão para jogos 3D, com prévia e exportação no navegador.",
+        "readme": "Animações das duas mãos a 60 fps, utilizáveis também via bibliotecas para Blender, glTF e Unreal Engine. A nota registra o pacote de movimentos do Kevin Ngo.",
+        "icon": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "source": "[[Repo — Handcraft — 64 Movimentos de Mão para Jogos 3D]]"
+      },
+      {
         "name": "haylen",
         "slug": "haylen-org/haylen",
         "tech": "C++ / Lua",
@@ -1151,6 +1421,16 @@
         "icon": "https://raw.githubusercontent.com/haylen-org/haylen/main/extras/images/symbol.svg",
         "avatar": "https://avatars.githubusercontent.com/u/334946582?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "humanoit",
+        "slug": "azakhary/humanoit",
+        "tech": "JavaScript / Three.js",
+        "desc": "Editor 3D de personagens no navegador: esculpe corpo e rosto, cabelo por fios e roupa por moldes 2D.",
+        "readme": "Roda com Three.js, simula tecido das roupas e exporta GLB e OBJ. Código MIT, com modelos e materiais de terceiros sob termos próprios por componente, segundo a nota.",
+        "icon": "https://avatars.githubusercontent.com/u/2115888?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/2115888?v=4&s=128",
+        "source": "[[Repo — Humanoit — Editor 3D de Personagens no Navegador]]"
       },
       {
         "name": "img2threejs",
@@ -1173,6 +1453,16 @@
         "source": "GitHub"
       },
       {
+        "name": "JS_Hair_GPGPU_PBD",
+        "slug": "Afshari/JS_Hair_GPGPU_PBD",
+        "tech": "JavaScript / GPGPU",
+        "desc": "Simulação de cabelo e pelagem em JavaScript com GPGPU, física PBD e three.js.",
+        "readme": "Simula estruturas raiz-fio em tempo real na GPU e renderiza com three.js, rodando a mais de 30 FPS direto no navegador. Referência da lista de cabelos 3D para games.",
+        "icon": "https://avatars.githubusercontent.com/u/4952868?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/4952868?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
         "name": "kam_remake",
         "slug": "reyandme/kam_remake",
         "tech": "Pascal",
@@ -1181,6 +1471,26 @@
         "icon": "https://avatars.githubusercontent.com/u/5173273?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/5173273?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "KvantWig",
+        "slug": "keijiro/KvantWig",
+        "tech": "C# / Unity",
+        "desc": "Simulação de cabelo não realista, em estilo animado, para Unity.",
+        "readme": "Projeto do Keijiro de cabelo estilizado com física simples, de 2018 e parado desde então. Referência da lista de cabelos 3D para games.",
+        "icon": "https://avatars.githubusercontent.com/u/343936?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/343936?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "libWetHair",
+        "slug": "raymondyfei/libWetHair",
+        "tech": "C++",
+        "desc": "Modelo multiescala de interação entre líquido e cabelo, para cabelo molhado em simulação.",
+        "readme": "Trabalho de pesquisa sobre fios molhados, acoplando fluido e mechas. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/5384915?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/5384915?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
       },
       {
         "name": "lingbot-map",
@@ -1223,6 +1533,16 @@
         "source": "GitHub"
       },
       {
+        "name": "ml-flito",
+        "slug": "apple-aiml-research/ml-flito",
+        "tech": "Python",
+        "desc": "FLiTo: imagem para modelo 3D rápido, em Mac ou GPU, com pesos abertos.",
+        "readme": "A nota registra a geração de um .glb a partir de uma imagem na GPU gratuita do Kaggle, depois de tentativas sem resultado no AutoDL. Instalação demorada, mas geração e decode da malha em segundos com o servidor no ar.",
+        "icon": "https://avatars.githubusercontent.com/u/321491504?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/321491504?v=4&s=128",
+        "source": "[[FLiTo — Imagem para 3D de Graça na GPU do Kaggle]]"
+      },
+      {
         "name": "Motion2MixamoRig",
         "slug": "MaxLiu22/Motion2MixamoRig",
         "tech": "Python / Blender",
@@ -1233,6 +1553,26 @@
         "source": "GitHub"
       },
       {
+        "name": "nightglass-afterstrike",
+        "slug": "kevintngo/nightglass-afterstrike",
+        "tech": "JavaScript / Three.js",
+        "desc": "Seis ataques com VFX procedurais em Three.js, da série Nightglass.",
+        "readme": "Efeitos de combate gerados por código, sem assets externos, para cenas Three.js. Faz parte do pipeline de VFX em tempo real do Kevin Ngo anotado no second brain.",
+        "icon": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "source": "[[Repo — Nightglass II Afterstrike — Seis Ataques VFX Procedurais em Three.js]]"
+      },
+      {
+        "name": "nightglass-kestrel",
+        "slug": "kevintngo/nightglass-kestrel",
+        "tech": "JavaScript / Three.js",
+        "desc": "Animações de ataque e efeitos de combate procedurais para Three.js.",
+        "readme": "Movimentos e efeitos da série Nightglass gerados por keyframes e código, para jogos web. A nota detalha o pipeline de VFX em tempo real do autor.",
+        "icon": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/345203353?v=4&s=128",
+        "source": "[[Repo — Nightglass Kestrel — Animações de Ataque e Efeitos de Combate para Three.js]]"
+      },
+      {
         "name": "ohmygame",
         "slug": "WhiteTowerAI/ohmygame",
         "tech": "TypeScript",
@@ -1241,6 +1581,16 @@
         "icon": "https://avatars.githubusercontent.com/u/188963868?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/188963868?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "openember",
+        "slug": "opencodepers/openember",
+        "tech": "Rust",
+        "desc": "Simulador de fogo e fumaça em tempo real em Rust, com grafo de nós e solver em GPU.",
+        "readme": "Open source, com visual de estúdio, ponte para Blender e renderização headless em lote. A nota registra o simulador de efeitos de fogo anotado em dezembro.",
+        "icon": "https://avatars.githubusercontent.com/u/325691870?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/325691870?v=4&s=128",
+        "source": "[[Repo — OpenEmber — Simulador de Fogo e Fumaça em Tempo Real em Rust]]"
       },
       {
         "name": "ozz-animation",
@@ -1263,6 +1613,16 @@
         "source": "GitHub"
       },
       {
+        "name": "polyhavenassets",
+        "slug": "Poly-Haven/polyhavenassets",
+        "tech": "Python / Blender",
+        "desc": "Add-on do Blender que integra os assets CC0 da Poly Haven ao navegador de assets.",
+        "readme": "Texturas, HDRIs e modelos livres acessíveis de dentro do Blender. Citado na nota da Poly Haven, com API aberta e cliente local.",
+        "icon": "https://avatars.githubusercontent.com/u/77623997?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/77623997?v=4&s=128",
+        "source": "[[Artigo — Poly Haven — Texturas, HDRIs e Modelos CC0 com API Aberta e Cliente Local]]"
+      },
+      {
         "name": "postprocessing",
         "slug": "pmndrs/postprocessing",
         "tech": "Three.js",
@@ -1271,6 +1631,16 @@
         "icon": "https://avatars.githubusercontent.com/u/45790596?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/45790596?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "Public-API",
+        "slug": "Poly-Haven/Public-API",
+        "tech": "TypeScript",
+        "desc": "API pública da Poly Haven, a mesma usada pelo site, para terceiros consultarem o acervo CC0.",
+        "readme": "Expõe texturas, HDRIs e modelos livres para integração em ferramentas e pipelines 3D. Citada na nota da Poly Haven junto do cliente local.",
+        "icon": "https://avatars.githubusercontent.com/u/77623997?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/77623997?v=4&s=128",
+        "source": "[[Artigo — Poly Haven — Texturas, HDRIs e Modelos CC0 com API Aberta e Cliente Local]]"
       },
       {
         "name": "react-postprocessing",
@@ -1313,6 +1683,16 @@
         "source": "GitHub"
       },
       {
+        "name": "ShellFurURP",
+        "slug": "jiaozi158/ShellFurURP",
+        "tech": "HLSL / Unity",
+        "desc": "Pelagem por camadas (shell texturing) para o pipeline URP da Unity.",
+        "readme": "Shader de fur baseado em geometria e múltiplas passadas de shell para o Universal Render Pipeline. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/62869447?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/62869447?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
         "name": "Terrain3D",
         "slug": "TokisanGames/Terrain3D",
         "tech": "C++ / Godot",
@@ -1341,6 +1721,16 @@
         "icon": "https://avatars.githubusercontent.com/u/734200?s=128&u=f169e56702743d90524c3bb0cc2c17f57f9b7aca&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/734200?s=128&u=f169e56702743d90524c3bb0cc2c17f57f9b7aca&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "Three-Hair",
+        "slug": "AEspinosaDev/Three-Hair",
+        "tech": "TypeScript / WebGL",
+        "desc": "Demo de renderização de cabelo com cartões (hair cards) em WebGL.",
+        "readme": "Renderiza cabelo em tempo real no navegador usando cartões texturizados, técnica comum em jogos para aproximar fios com baixo custo de GPU. Entrou na lista de cabelos 3D e pelagem para games do second brain.",
+        "icon": "https://avatars.githubusercontent.com/u/79087129?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/79087129?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
       },
       {
         "name": "three.quarks",
@@ -1393,6 +1783,26 @@
         "source": "GitHub"
       },
       {
+        "name": "video2rig",
+        "slug": "canitcode/video2rig",
+        "tech": "Python / Blender",
+        "desc": "Transforma um vídeo de IA do seu modelo 3D em animação do seu próprio rig no Blender.",
+        "readme": "Um gerador image-to-video anima a partir de uma imagem do modelo rigado e a ferramenta reconstrói o movimento no esqueleto, gerando uma Action editável e exportável em glTF/FBX. Treina um joint reader pequeno por criatura sobre DINOv2-small.",
+        "icon": "https://avatars.githubusercontent.com/u/346896370?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/346896370?v=4&s=128",
+        "source": "[[Repo — Video2rig — Vídeo de IA do Seu Modelo Vira Animação do Seu Rig no Blender]]"
+      },
+      {
+        "name": "vkhr",
+        "slug": "CaffeineViking/vkhr",
+        "tech": "C++ / Vulkan",
+        "desc": "Renderização híbrida de cabelo em tempo real com Vulkan.",
+        "readme": "Projeto de pesquisa e demo de hair rendering híbrido usando a API Vulkan. É uma das referências da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/5418661?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/5418661?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
         "name": "web-ocean",
         "slug": "Noniv/web-ocean",
         "tech": "WebGPU / WGSL",
@@ -1401,6 +1811,46 @@
         "icon": "https://raw.githubusercontent.com/Noniv/web-ocean/main/docs/front.jpg",
         "avatar": "https://avatars.githubusercontent.com/u/80125277?s=128&u=669398449b66d462782ecace136feadc84ddc396&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "webgl-fur",
+        "slug": "keaukraine/webgl-fur",
+        "tech": "JavaScript / WebGL",
+        "desc": "Demo antiga de pelagem em WebGL 2.0 no navegador.",
+        "readme": "Demonstração clássica de fur rendering em WebGL, mantida como referência histórica na lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/414072?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/414072?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "WebGL-RealTimeFur-SEDDI",
+        "slug": "AEspinosaDev/WebGL-RealTimeFur-SEDDI",
+        "tech": "JavaScript / WebGL",
+        "desc": "Pelagem em tempo real em WebGL com sombreamento pelo método de Kajiya.",
+        "readme": "Implementa fur shading em WebGL seguindo o modelo de Kajiya, voltado a pelagem interativa no navegador. Faz parte da lista de referências de cabelo e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/79087129?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/79087129?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "WebHairSim",
+        "slug": "SiTronXD/WebHairSim",
+        "tech": "TypeScript / WebGPU",
+        "desc": "Simulação e renderização interativa de cabelo no navegador com WebGPU e WGSL.",
+        "readme": "Demo de fios em tempo real rodando na página, escrita em TypeScript. Referência da lista de cabelos 3D e pelagem para games.",
+        "icon": "https://avatars.githubusercontent.com/u/47039664?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/47039664?v=4&s=128",
+        "source": "[[Lista de repositórios de cabelos 3D e pelagem para games]]"
+      },
+      {
+        "name": "WeedsJS",
+        "slug": "maxliebscher/WeedsJS",
+        "tech": "JavaScript / Three.js",
+        "desc": "Grama, plantações, vinhedos e flores silvestres procedurais para Three.js e WebGPU.",
+        "readme": "Vegetação gerada por código para cenas 3D no navegador, com habitats de ervas e flores. Referência de cenário procedural anotada no second brain.",
+        "icon": "https://avatars.githubusercontent.com/u/61903182?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/61903182?v=4&s=128",
+        "source": "[[Repo — WeedsJS — Grama e Vegetação Procedural para Three.js]]"
       }
     ]
   },
@@ -1420,6 +1870,56 @@
         "source": "GitHub"
       },
       {
+        "name": "Arke",
+        "slug": "Koimsurai/Arke",
+        "tech": "Rust",
+        "desc": "Explorador de arquivos rápido e bonito para Windows, feito em Rust com GPUI.",
+        "readme": "Promete nunca fazer o usuário esperar, sem congelamentos na navegação de pastas. A nota registra também a instalação pelo Scoop, com bucket próprio.",
+        "icon": "https://avatars.githubusercontent.com/u/132542914?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/132542914?v=4&s=128",
+        "source": "[[Repo — Arke — Explorador de Arquivos para Windows]]"
+      },
+      {
+        "name": "Atlas",
+        "slug": "Atlas-OS/Atlas",
+        "tech": "PowerShell",
+        "desc": "Modificação aberta e leve do Windows, para desempenho, privacidade e usabilidade.",
+        "readme": "Hoje se instala pelo Atlas Manager, que em instalação nova cria uma ISO do Windows 11 para reinstalar o sistema. Exige edição e versão suportadas do Windows 11, segundo a nota.",
+        "icon": "https://avatars.githubusercontent.com/u/78708182?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/78708182?v=4&s=128",
+        "source": "[[2026-12-20-repos-winutil-bulk-crap-uninstaller-e-atlasos-para-acelerar-windows-antigo]]"
+      },
+      {
+        "name": "awesome",
+        "slug": "sindresorhus/awesome",
+        "tech": "Listas",
+        "desc": "Índice das listas curadas Awesome, sobre praticamente qualquer tema.",
+        "readme": "O repositório central do sindresorhus que reúne as listas Awesome da comunidade. A nota o registra como índice de listas curadas.",
+        "icon": "https://avatars.githubusercontent.com/u/170270?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/170270?v=4&s=128",
+        "source": "[[Repo — Awesome de sindresorhus — Índice de Listas Curadas]]"
+      },
+      {
+        "name": "Bulk-Crap-Uninstaller",
+        "slug": "BCUninstaller/Bulk-Crap-Uninstaller",
+        "tech": "C#",
+        "desc": "Desinstalador em lote que remove muitos programas com pouca interação e limpa sobras.",
+        "readme": "Detecta aplicativos órfãos, limpa arquivos e registro e lida com apps da Microsoft Store e da Steam. A nota registra a troca de dono do repositório e o aviso de procura por mantenedores.",
+        "icon": "https://avatars.githubusercontent.com/u/291887161?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/291887161?v=4&s=128",
+        "source": "[[2026-12-20-repos-winutil-bulk-crap-uninstaller-e-atlasos-para-acelerar-windows-antigo]]"
+      },
+      {
+        "name": "ch57x-keyboard-tool",
+        "slug": "kriomant/ch57x-keyboard-tool",
+        "tech": "Rust",
+        "desc": "Utilitário para programar mini teclados ch57x, gravando camadas e macros por HID.",
+        "readme": "Ferramenta aberta da qual veio o formato de mensagens usado para gravar o mini teclado Sextante no Dell-Ryzen. A nota registra a gravação na camada 1 pela interface HID.",
+        "icon": "https://avatars.githubusercontent.com/u/494406?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/494406?v=4&s=128",
+        "source": "[[Sextante — Mini Teclado no Dell-Ryzen]]"
+      },
+      {
         "name": "Coopanion",
         "slug": "Pal-AI-Lab/Coopanion",
         "tech": "TypeScript",
@@ -1428,6 +1928,16 @@
         "icon": "https://avatars.githubusercontent.com/u/325463426?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/325463426?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "droidpod",
+        "slug": "HyunSeob/droidpod",
+        "tech": "Java / Android",
+        "desc": "Transforma um celular Android sobrando em servidor MCP remoto para agentes, sem PC e sem root.",
+        "readme": "Um APK expõe ferramentas de tela, entrada, apps e notificações para o agente, que responde em mensageiros e abre apps reais. A nota registra só a leitura da página e dos metadados, sem instalar.",
+        "icon": "https://avatars.githubusercontent.com/u/6940487?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/6940487?v=4&s=128",
+        "source": "[[Repo — DroidPod — Celular Android como Ferramenta MCP para Agentes]]"
       },
       {
         "name": "free-my-tv",
@@ -1490,6 +2000,16 @@
         "source": "GitHub"
       },
       {
+        "name": "scoop-bucket",
+        "slug": "Koimsurai/scoop-bucket",
+        "tech": "Scoop",
+        "desc": "Bucket do Scoop para instalar o explorador de arquivos Arke no Windows.",
+        "readme": "Permite adicionar o repositório com scoop bucket add e instalar o Arke pela linha de comando. Citado na nota do Arke como caminho de instalação.",
+        "icon": "https://avatars.githubusercontent.com/u/132542914?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/132542914?v=4&s=128",
+        "source": "[[Repo — Arke — Explorador de Arquivos para Windows]]"
+      },
+      {
         "name": "Vela",
         "slug": "PimpinPumpkin/Vela",
         "tech": "Kotlin",
@@ -1508,6 +2028,16 @@
         "icon": "https://avatars.githubusercontent.com/u/160153840?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/160153840?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "winutil",
+        "slug": "ChrisTitusTech/winutil",
+        "tech": "PowerShell",
+        "desc": "Utilitário do Chris Titus Tech para Windows: instalar programas, aplicar ajustes e configurar o Windows Update.",
+        "readme": "Roda como administrador em PowerShell, com presets aplicáveis por linha de comando e o config/preset.json mostrando o que cada um faz. A nota o registra entre os três repos para acelerar um Windows antigo, sem ter testado.",
+        "icon": "https://avatars.githubusercontent.com/u/7896101?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/7896101?v=4&s=128",
+        "source": "[[2026-12-20-repos-winutil-bulk-crap-uninstaller-e-atlasos-para-acelerar-windows-antigo]]"
       }
     ]
   },
@@ -2157,6 +2687,26 @@
         "source": "GitHub"
       },
       {
+        "name": "skills",
+        "slug": "emilkowalski/skills",
+        "tech": "Skills",
+        "desc": "Skills para designers e engenheiros, incluindo a skill animate para animações de interface.",
+        "readme": "Repositório de skills de Emil Kowalski, designer-engenheiro, com foco em animação e acabamento de interface. A nota lê o README e o SKILL.md da skill animate, sem instalar nada.",
+        "icon": "https://avatars.githubusercontent.com/u/36730035?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/36730035?v=4&s=128",
+        "source": "[[Repo — emilkowalski skills — Skill Animate para Animações de Interface]]"
+      },
+      {
+        "name": "Skills",
+        "slug": "MengTo/Skills",
+        "tech": "Skills",
+        "desc": "Skills de VFX, rig e realismo para jogos em Three.js, do pacote Alderford.",
+        "readme": "Agent skills para designers e construtores usando Codex, Claude, Cursor e outros agentes, com foco em visual de jogo. A nota registra o pacote Alderford de skills para ARPG em Three.js.",
+        "icon": "https://avatars.githubusercontent.com/u/1065452?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/1065452?v=4&s=128",
+        "source": "[[Repo — MengTo Skills Alderford — Skills de VFX, Rig e Realismo para Jogos em Three.js]]"
+      },
+      {
         "name": "Spec-Driven-Development",
         "slug": "FredAntB/Spec-Driven-Development",
         "tech": "Skills / Python",
@@ -2225,6 +2775,26 @@
         "icon": "https://avatars.githubusercontent.com/u/62935664?s=128&u=5ba32f2041e38d313d2febd7c66f7f2e2ae696bc&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/62935664?s=128&u=5ba32f2041e38d313d2febd7c66f7f2e2ae696bc&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "vibe-coding-toolkit",
+        "slug": "soumatheusgomes/vibe-coding-toolkit",
+        "tech": "JavaScript",
+        "desc": "Toolkit de vibe coding com plugins do Claude Code, orquestração de subagentes e portões de qualidade.",
+        "readme": "Coleção curada e testada em produção, com prompts prontos para copiar. A nota o cita como inspiração do code review por lentes do agente de segurança da fábrica.",
+        "icon": "https://avatars.githubusercontent.com/u/11700039?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/11700039?v=4&s=128",
+        "source": "[[Agente de Segurança da Fábrica]]"
+      },
+      {
+        "name": "virality-skills",
+        "slug": "Intelfy-Co/virality-skills",
+        "tech": "Skills / Python",
+        "desc": "Agent Skills de VFX e viralidade para jogos Roblox: efeitos, gameplay, miniaturas e UI.",
+        "readme": "Pacote MIT de skills para Claude Code e outros agentes, com busca de efeitos por intenção de jogo e integração no Roblox Studio ou Rojo. A nota registra também o rbx-headless, do mesmo grupo.",
+        "icon": "https://avatars.githubusercontent.com/u/352973689?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/352973689?v=4&s=128",
+        "source": "[[Repo — Intelfy Virality Skills — VFX e Skills para Jogos Roblox]]"
       },
       {
         "name": "wiggle-claude-skill",
@@ -2372,6 +2942,16 @@
         "icon": "https://avatars.githubusercontent.com/u/20604835?s=128&u=09b7c5077ccfe08e9d863f07bfa60fa0168d0061&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/20604835?s=128&u=09b7c5077ccfe08e9d863f07bfa60fa0168d0061&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "sellbird",
+        "slug": "ethanplusai/sellbird",
+        "tech": "Python",
+        "desc": "Plataforma open source de prospecção por cold email rodando no seu plano Claude ou ChatGPT, sem chave de API.",
+        "readme": "Encontra empresas, detecta sinais de compra, acha quem decide, verifica o e-mail, escreve e envia a sequência e trata as respostas. Por padrão, todo e-mail de saída espera aprovação na Outbox, com comando para pausar o envio.",
+        "icon": "https://avatars.githubusercontent.com/u/249879463?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/249879463?v=4&s=128",
+        "source": "[[Repo — Sellbird — Prospecção de Vendas por Cold Email no Seu Plano Claude ou ChatGPT]]"
       },
       {
         "name": "trypost",
@@ -2571,6 +3151,16 @@
         "source": "GitHub"
       },
       {
+        "name": "cortecho",
+        "slug": "aformusatii/cortecho",
+        "tech": "TypeScript",
+        "desc": "Cérebro para Echo Dot com root virar assistente de voz de IA, sem Home Assistant.",
+        "readme": "Fala com o echo-dot-assist pela API ESPHome e combina transcrição e síntese de voz da OpenAI ou ElevenLabs com um agente LLM com ferramentas e conectores MCP. É a ponte citada na nota do Echo Dot como satélite de voz para agentes.",
+        "icon": "https://avatars.githubusercontent.com/u/4026670?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/4026670?v=4&s=128",
+        "source": "[[Repo — Echo Dot Assist — Echo Dot como Satélite de Voz para Agentes]]"
+      },
+      {
         "name": "craft-anything",
         "slug": "storytold/craft-anything",
         "tech": "Rust",
@@ -2619,6 +3209,16 @@
         "icon": "https://avatars.githubusercontent.com/u/42897904?s=128&u=36f15d6ae81a8de3afb87e3a1f5a6457a5a388d5&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/42897904?s=128&u=36f15d6ae81a8de3afb87e3a1f5a6457a5a388d5&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "freefall",
+        "slug": "walidboulanouar/freefall",
+        "tech": "Python",
+        "desc": "Alternativa open source ao OpenAI Skydive: você fala e o agente clica, para macOS e qualquer modelo.",
+        "readme": "Agente de voz e tela que opera o computador a partir de comandos falados. A nota compara Freefall e Opensky como alternativas ao Skydive.",
+        "icon": "https://avatars.githubusercontent.com/u/72222865?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/72222865?v=4&s=128",
+        "source": "[[Repo — Comparativo Skydive da OpenAI com Freefall e Opensky]]"
       },
       {
         "name": "future-agi",
@@ -2821,6 +3421,16 @@
         "source": "GitHub"
       },
       {
+        "name": "opensky",
+        "slug": "saadkamal/opensky",
+        "tech": "JavaScript",
+        "desc": "Alternativa aberta ao OpenAI Skydive: controla o desktop por voz ou texto com ChatGPT ou Gemini Live.",
+        "readme": "Agente de tela para macOS, Windows e Linux, com modo offline usando Ollama e Whisper. A nota compara Opensky e Freefall como alternativas ao Skydive.",
+        "icon": "https://avatars.githubusercontent.com/u/4406511?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/4406511?v=4&s=128",
+        "source": "[[Repo — Opensky — Alternativa Aberta ao OpenAI Skydive]]"
+      },
+      {
         "name": "orca-ensemble",
         "slug": "DueGin/orca-ensemble",
         "tech": "TypeScript / Orca",
@@ -2879,6 +3489,16 @@
         "icon": "https://raw.githubusercontent.com/rome-os/rome/main/docs/assets/rome-3d.png",
         "avatar": "https://avatars.githubusercontent.com/u/279501698?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "skills",
+        "slug": "AgentPhone-AI/skills",
+        "tech": "Skills / Claude Code",
+        "desc": "Plugin e skill que dão ao agente um número de telefone real, com ligações, SMS e voz.",
+        "readme": "O serviço AgentPhone expõe número real via API REST ou MCP hospedado, e este repositório é o plugin para Claude Code. A nota registra preços, ausência de número brasileiro e exigências como o registro 10DLC para SMS nos EUA.",
+        "icon": "https://avatars.githubusercontent.com/u/263814981?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/263814981?v=4&s=128",
+        "source": "[[Repo — AgentPhone — Número de Telefone, SMS e Voz para Agentes de IA]]"
       },
       {
         "name": "TecAdRiseBot",
@@ -3186,6 +3806,16 @@
         "icon": "https://avatars.githubusercontent.com/u/316712439?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/316712439?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "NoModem",
+        "slug": "jonathanmuller/NoModem",
+        "tech": "C / ESP32-S3",
+        "desc": "LTE 4G num ESP32-S3 sem chip modem nem SIM físico: o rádio Wi-Fi vira telefone definido por software.",
+        "readme": "A pilha LTE foi escrita para o S3 com partes do srsRAN e SoftSIM, entregando IP real e sockets UDP e TCP. Segundo a nota, os testes recentes conectaram em célula de laboratório, e há um scanner só de recepção.",
+        "icon": "https://avatars.githubusercontent.com/u/2054002?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/2054002?v=4&s=128",
+        "source": "[[Repo — NoModem — LTE 4G em ESP32-S3 sem Chip Modem nem SIM Físico]]"
       },
       {
         "name": "open-code-review",
@@ -3625,6 +4255,16 @@
         "source": "GitHub"
       },
       {
+        "name": "OpenHack",
+        "slug": "openhackai/OpenHack",
+        "tech": "TypeScript",
+        "desc": "Harness open source de pentest com IA para testes de invasão assistidos por agentes.",
+        "readme": "Estrutura agentes para conduzir etapas de pentest de forma aberta e auditável. A nota registra o harness como referência de segurança ofensiva com IA.",
+        "icon": "https://avatars.githubusercontent.com/u/244944567?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/244944567?v=4&s=128",
+        "source": "[[Repo — OpenHack — Harness Open Source de Pentest com IA]]"
+      },
+      {
         "name": "pentagi",
         "slug": "vxcontrol/pentagi",
         "tech": "Go",
@@ -3715,6 +4355,16 @@
         "source": "GitHub"
       },
       {
+        "name": "security-audit-skill",
+        "slug": "cloudflare/security-audit-skill",
+        "tech": "Skill / JavaScript",
+        "desc": "Skill da Cloudflare para auditoria de segurança de código com agentes, em fases e com achados verificados.",
+        "readme": "Usa agentes de IA para achar erros de lógica, como falhas de login e permissão, com achados legíveis por máquina e verificação independente. A nota registra o uso planejado na VPS da InstaBox, com regras de não publicar relatório com falhas abertas.",
+        "icon": "https://avatars.githubusercontent.com/u/314135?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/314135?v=4&s=128",
+        "source": "[[Auditoria de Código com IA na VPS da InstaBox]]"
+      },
+      {
         "name": "x64dbg",
         "slug": "x64dbg/x64dbg",
         "tech": "C++",
@@ -3800,6 +4450,16 @@
         "icon": "https://avatars.githubusercontent.com/u/189895202?s=128&v=4",
         "avatar": "https://avatars.githubusercontent.com/u/189895202?s=128&v=4",
         "source": "GitHub"
+      },
+      {
+        "name": "hindsight",
+        "slug": "hindsightai/hindsight",
+        "tech": "Python",
+        "desc": "Servidor de memória de longo prazo para agentes, apresentado como plugin para o Hermes.",
+        "readme": "Oferece retenção e recuperação de contexto para agentes, com licença MIT. A nota registra instalação e verificação de retain e recall no mini PC, sem substituir o second brain.",
+        "icon": "https://avatars.githubusercontent.com/u/255575677?v=4&s=128",
+        "avatar": "https://avatars.githubusercontent.com/u/255575677?v=4&s=128",
+        "source": "[[Post — Hindsight como Memória de Longo Prazo no Hermes]]"
       },
       {
         "name": "karakeep",

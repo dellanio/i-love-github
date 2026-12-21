@@ -127,14 +127,14 @@ async function run() {
     await b.rpc('Page.navigate', { url: htmlUrl });
     for (let i = 0; i < 60; i++) {
       await sleep(80);
-      if (await b.ev('document.readyState==="complete" && repos.length === 403 && document.querySelectorAll(".leaf").length > 0')) break;
+      if (await b.ev('document.readyState==="complete" && repos.length === 469 && document.querySelectorAll(".leaf").length > 0')) break;
     }
     await sleep(150);
 
     // Captura inicial do centro (Octocat + 12 placas de madeira + barquinho)
     await b.shot('verificacao/mundo-centro.png');
 
-    check('403 repositórios distribuídos em 12 países (máx. 16 por página 4x4) com ícone URL, Problema/Objetivo e tema marinho',
+    check('469 repositórios distribuídos em 12 países (máx. 16 por página 4x4) com ícone URL, Problema/Objetivo e tema marinho',
       await b.ev(`(() => {
         const countries = [...document.querySelectorAll('.region.country')];
         const allOk = countries.every(c => {
@@ -147,7 +147,7 @@ async function run() {
         });
         const own = repos.filter(r => ['dellanio','planoplus'].includes(r.slug.split('/')[0].toLowerCase())).map(r => r.slug).sort();
         const uniqueSlugs = new Set(repos.map(r => r.slug.toLowerCase()));
-        return repos.length === 403 && uniqueSlugs.size === 403 && own.join(',') === 'dellanio/bot-room,dellanio/cmdwatch,dellanio/memory-bridge' && countries.length === 12 && document.querySelectorAll('.region.country .country-land').length === 12 && allOk;
+        return repos.length === 469 && uniqueSlugs.size === 469 && own.join(',') === 'dellanio/bot-room,dellanio/cmdwatch,dellanio/memory-bridge' && countries.length === 12 && document.querySelectorAll('.region.country .country-land').length === 12 && allOk;
       })()`));
 
     check('12 placas de madeira visíveis no centro com distância em milhas, sem truncamento, e botão Voltar oculto',
