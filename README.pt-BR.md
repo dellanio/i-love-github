@@ -4,11 +4,11 @@
 
 # I Love GitHub
 
-**Atlas náutico interativo com 403 repositórios curados do GitHub distribuídos em 12 países fictícios, empacotado em um único arquivo HTML autônomo**
+**Atlas náutico interativo com 469 repositórios curados do GitHub distribuídos em 12 países fictícios, empacotado em um único arquivo HTML autônomo**
 
 [![No ar](https://img.shields.io/badge/No%20ar-ilovegithub.dellanio.com-1f5b55.svg?style=flat)](https://ilovegithub.dellanio.com)
-[![Formato](https://img.shields.io/badge/Formato-HTML%20Único%20(4.44%20MB)-8c5a2b.svg?style=flat)](#build-e-testes-automatizados)
-[![Acervo](https://img.shields.io/badge/Acervo-403%20Repos%20%7C%2012%20Países-2f6b5f.svg?style=flat)](#arquitetura-e-fluxo-de-dados)
+[![Formato](https://img.shields.io/badge/Formato-HTML%20Único%20(4.49%20MB)-8c5a2b.svg?style=flat)](#build-e-testes-automatizados)
+[![Acervo](https://img.shields.io/badge/Acervo-469%20Repos%20%7C%2012%20Países-2f6b5f.svg?style=flat)](#arquitetura-e-fluxo-de-dados)
 [![Stack](https://img.shields.io/badge/Stack-JS%20Puro%20%7C%20CSS%20%7C%20Python%203.10+-3776AB.svg?style=flat)](#arquitetura-e-fluxo-de-dados)
 [![Testes](https://img.shields.io/badge/Chromium%20Headless-15%2F15%20Checks-2e7d32.svg?style=flat)](#build-e-testes-automatizados)
 
@@ -58,7 +58,7 @@ Listas de favoritos e estrelas no GitHub crescem rapidamente até virarem centen
 
 ## A solução
 
-O **I Love GitHub** reúne um catálogo curado de **403 repositórios ativos do GitHub** em um único arquivo HTML portátil (`i-love-github.html`), desenhado como uma carta náutica interativa:
+O **I Love GitHub** reúne um catálogo curado de **469 repositórios ativos do GitHub** em um único arquivo HTML portátil (`i-love-github.html`), desenhado como uma carta náutica interativa:
 
 1. **12 países fictícios:** os repositórios ficam organizados por domínio (Ecossistema Hermes, Skills e Claude Code, Agentes e orquestração, Vídeo/áudio/motion, Jogos/3D/VFX, Segurança e engenharia reversa, Memória/OCR/Second Brain, Modelos locais/IA/GPU, Infra/dev/self-hosted, Design e interfaces, Scraping e automação, Catálogos e utilitários).
 2. **Navegação náutica guiada:** 12 placas de madeira ao redor do centro mostram o total de projetos e a distância em milhas até cada país. Ao clicar em uma placa, o barquinho navega pelo mar com áudio sintético opcional (Web Audio API) e enquadra a grade 4x4 do destino.
@@ -79,15 +79,15 @@ O **I Love GitHub** reúne um catálogo curado de **403 repositórios ativos do 
 O script `src/montar.py` lê os arquivos editáveis e empacota todos os recursos (data URIs em base64 + CSS, JS e JSON inline) no arquivo `i-love-github.html`:
 
 ```text
-src/catalogo.json (403 repos, 12 países) ─────┐
-src/base.html + src/atlas.css + src/atlas.js ─┼──▶ python src/montar.py ──▶ i-love-github.html (4.44 MB)
+src/catalogo.json (469 repos, 12 países) ─────┐
+src/base.html + src/atlas.css + src/atlas.js ─┼──▶ python src/montar.py ──▶ i-love-github.html (4.49 MB)
 src/icones.svg + src/feras/*.webp ────────────┤
 octocat-cartografo.png ───────────────────────┘
 ```
 
 | Arquivo | Papel |
 |---|---|
-| `src/catalogo.json` | 12 países e 403 repositórios (`name`, `slug`, `tech`, `desc`, `readme`, `icon`, `avatar`). |
+| `src/catalogo.json` | 12 países e 469 repositórios (`name`, `slug`, `tech`, `desc`, `readme`, `icon`, `avatar`). |
 | `src/base.html` | Esqueleto da página, camadas de `#world`, ficha `#card`, diálogo `#importer` e fallback `<noscript>`. |
 | `src/atlas.css` | Layout em tela cheia, grades 4x4 dos países, placas de madeira, feras marinhas e modo responsivo. |
 | `src/atlas.js` | Câmera pan/zoom, parallax, navegação do barquinho, áudio Web Audio API, paginação, busca e `localStorage`. |
@@ -115,7 +115,7 @@ Não é necessário rodar `npm install`, empacotador JS nem servidor para gerar 
 
 ## Limitações honestas
 
-- **Curadoria estática, sem sincronização ao vivo:** os 403 repositórios e os resumos de README são fotografias curadas em `src/catalogo.json`. A página não consulta a API do GitHub para atualizar estrelas, commits ou repositórios arquivados.
+- **Curadoria estática, sem sincronização ao vivo:** os 469 repositórios e os resumos de README são fotografias curadas em `src/catalogo.json`. A página não consulta a API do GitHub para atualizar estrelas, commits ou repositórios arquivados.
 - **Estado do usuário apenas no navegador atual:** favoritos e links adicionados em **Explorar** ficam somente no `localStorage` do navegador onde foram salvos. Limpar os dados do navegador ou trocar de dispositivo não sincroniza essas alterações.
 - **Ícones externos:** logos e avatares dos repositórios são carregados das URLs registradas em `src/catalogo.json`. Sem internet ou com bloqueio de imagens externas, os cartões usam fallback sem quebrar o layout.
 - **Paginação adaptada no celular:** em telas `<= 740px`, cada país alterna da grade 4x4 (16 cartões/página) para coluna única (5 cartões/página) dentro da ilha, preservando legibilidade, feras marinhas e navegação pelo mapa.
@@ -137,7 +137,7 @@ node src/verificar-mundo.cjs
 ```
 
 O script `src/verificar-mundo.cjs` executa Chromium headless via DevTools Protocol e valida **15 critérios**, incluindo:
-- Renderização dos 403 repositórios em 12 países (páginas 4x4) com ícones e texto `Problema/Objetivo`;
+- Renderização dos 469 repositórios em 12 países (páginas 4x4) com ícones e texto `Problema/Objetivo`;
 - 12 placas de madeira sem corte de texto e 12 feras marinhas carregadas e animadas;
 - Ausência de sobreposição entre territórios e parallax ativo sem frestas nas bordas;
 - Navegação do barquinho em coordenadas válidas, áudio Web Audio API, enquadramento na chegada (`>= 78%`), paginação, ficha com `Resumo do README`, botão de retorno ao centro e alternância de som;
