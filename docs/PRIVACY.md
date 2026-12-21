@@ -8,7 +8,7 @@ I Love GitHub runs entirely in your browser from a single static HTML file. Ther
 - **Custom imported links:** URLs added through the **Explorar** dialog are stored only in `localStorage`.
 - **Sound and parallax preferences:** UI toggles stay local to your browser.
 
-Clearing browser storage removes those local entries and restores the initial 403-repository catalog.
+Clearing browser storage removes those local entries and restores the initial 469-repository catalog.
 
 ## External network requests
 
